@@ -1,0 +1,1076 @@
+=== 431 ===
+GIAMPAOLO ZANARDI
+Istituto Universitario di Economia e Commercio “Ca’ Foscari”, Venezia
+
+DELLA ASIMMETRIA CONDIZIONATA DELLE CURVE DI CONCENTRAZIONE
+LO SCENTRAMENTO
+
+Sommario
+
+I. L'asimmetria delle curve di concentrazione.
+
+1) Posizione del problema. 2) Caratteristiche e proprietà della curva di concentrazione. 3) Diverso orientamento della curva di concentrazione. 4) Concetto di simmetria matematica, di simmetria statistica, di centramento.
+
+II. Lo scentramento. Come le misure di alcuni segmenti possono fornire indici di scentramento della curva di concentrazione.
+
+1) L'indice relativo di scentramento ₁S′. 2) L'indice assoluto di scentramento ₁S. 3) L'indice relativo condizionato di scentramento ₁S′ SA. 4) La rappresentazione grafica degli indici ₁S′ e ₁S′ SA. 5) L'indice relativo di scentramento ₂S′. 6) Rappresentazione grafica dell'indice ₂S′. 7) La condizione di centramento della curva di concentrazione e l'indice assoluto di scentramento ₂S. 8) L'indice relativo condizionato di scentramento ₂S′ SA. 9) Prospetto dei risultati ottenuti. 10) Significato economico degli indici descritti. 11) Come si procede praticamente al calcolo degli stessi. 12) Applicazione.
+
+Capitolo I
+L'ASIMMETRIA DELLE CURVE DI CONCENTRAZIONE
+
+1. È noto che le distribuzioni statistiche possono essere rappresentate anche da curve di concentrazione. Queste, per uno stesso fenomeno, possono assumere forme mutevoli nello spazio e nel tempo, allo stesso modo che forme mutevoli possono assumere le altre curve rappresentative delle distribuzioni statistiche.
+
+=== 432 ===
+Non ci sembra perciò priva di interesse l'impostazione di una teoria che permetta di studiare la forma della curva di concentrazione al fine”
+di descrivere correttamente e compiutamente le caratteristiche di una distribuzione statistica.
+
+Già altri autori (1) hanno preso in” considerazione questo problema.
+ma, come vedremo parlando della asimmetria statistica della curva di concentrazione, i risultati ottenuti non sono sempre soddisfacenti.
+
+“Prima di entrare nel-vivo-della- questione ci sembra non superflua la sommaria descrizione delle caratteristiche e delle proprietà fondamentali. della curva di concentrazione. .
+
+2. «Data una distribuzione statistica è noto che se si indica con 4
+la frazione minima dell'ammontare totale del carattere che corrisponde ad una frazione p del numero totale degli elementi della distribuzione, questa definisce 4. come funzione univoca, coritinua e crescente di p.
+Se si assumono le p come ascisse e le 4g. come ordinate di un sistema
+| cartesiano ortogonale, il punto (2, 4) descrive sul piano rappresentativo,
+‘‘al.variare di p, una curva, detta curva di concentrazione, che giace tutta nel triangolo rettangolo (0, 0), (1, o), (1,1) e rivolge la concavità verso l’alto » (2). ì
+
+Se il carattere può assumere con continuità tutti i valori di un certo intervallo c1+4 22 (0< cr. < c.), indicato con x il valore. generico del carattere; con f(x) 4x la sua frequenza relativa quando assume i valori compresi tra x e x + dx, la curva di concentrazione resta definita parametricamente dalle equazioni: :
+
+% 4 3
+p=.] fa) da a= sf (8) de [n lx (i i CA DA i i con: J {@dz= 1 eu J sf()de = A [2]
+
+essendo A la media aritmetica.
+
+(1) G. PanIZzon, La concentrazione della proprietà fondiaria it Tighia, in «Ri
+
+cetche economiche », Anno IX, n. 5, sett-ott..1955, pag. I.
+G. GrurovICH, Su un indice approssimato di asimmetria della curva di concenfrazione, in « Statistica », Anno XIX,..n..2,aprile-giugno. 1959, pag. 463.
+
+(2) V. CasteLLANO, Sulle relazioni tra curve di frequenza e curve di concentrazione e sui rapporti di concentrazione corrispondenti a determinate distribuzioni, in.
+« Metron », Vol. X, n. 4, 1933, Pagg. 4 € 5. | .
+
+=== 433 ===
+Indicata con 4g = c{p) l'equazione della curva di concentrazione che si deduce dalle [1] eliminando il parametro x; si passa alla equazione della tangente a detta curva derivando rispetto a p la c (p): Indicata con g {p)
+| l'equazione della tangente nel punto generico p, potremo scrivere:
+
+i I
+— x f (x see E
+dp f (8) A
+ossia la g(p), definita nell'intervallo o 1, esprime la funzione di graduazione delle intensità relative del carattere x.
+
+Si prenda ora in considerazione la fig. 3) nella quale la curva OPB
+rappresenta la ‘curva di concentrazione di un generico carattere x che varia con continuità. Per un punto qualunque P di detta curva si tiri l’ordinata P, P' sino ad incontrare la retta di equidistribuzione. Poiché è per costruzione P, P' = OP, = peP,P=CQ,=c (1), indicata con —q la misura del segmento PP' = P, P'—P, P, potremo scrivere:
+
+— g=p—c(p) E [4]
+
+Il valore massimo di —g 7 corrisponderà a quel valore di Li per il
+‘quale sarà zero la derivata prima:
+
+e ORE ts]
+
+ossia per quel valore di p per chi ‘si ha: g(p) = 1.
+Indicato: con pa detto valore si deduce immediatamente che, nel
+
+‘punto di coordinate p= Pa gd = € (0). la tangente alla curva di concentrazione è parallela alla retta ‘di equidistribuzione.
+D'altra parte, essendo £(p) = x/A, in detto punto potremo scrivere:
+
+x
+
+A SE cr
+
+bel
+
+e ricavare il corrispondente valore della x: x = A.
+
+Se ne deduce immediatamente che il valore pa al quale corrisponde per la curva di concentrazione una tangente parallela all'asse di equidistribuzione, è quel valore per il quale la variabile x assume il valore
+
+della media aritmetica ‘e la variabile —g assume e il suo valore massimo:
+max(—q) = Pa — de
+
+=== 434 ===
+In un altro lavoro (3) abbiamo fatto vedere che l’espressione dello scarto. semplice medio assoluto dalla quantità. x = A g(p) riferito. al doppio della media aritmetica è data da: I
+
+Didi RETTE (7
+
+la quale per fp = pa, £ (da) = I, x = A. diventa:
+
+So -
+
+2A = Pa — Ya = °° da. ci 8]
+e per p= 1/2, g (1/2) = M/A, x= M, diventa:
+| FAT IAT IM, o [o]
+essendo M il valore mediano. . ST
+Ad analoghi risultati, ma per .altra via, giunse il Pietra nel 1914, che poté così concludere: 0
+.. «il rapporto dello scostamento semplice medio dalla media aritmetica al doppio della» medesima è uguale alla differenza fra l’ascissa e
+. lordinata del punto di tangenza alla curva di concentrazione della parallela ‘all’asse di equidistribuzione »; a IE
+‘.«il rapporto dello scostamento semplice medio dalla mediana al doppio della media aritmetica è uguale alla differenza fra l’ascissa e l’ordinata del punto di mezzo della curva di concentrazione » (4).
+Nella fig. 3 i valori Su/2A, Sw/zA sono dati rispettivamente dai segmenti AA’ e MG, co n :
+©. Nella fig. 3 si osserva ancora che la curva di concentrazione incontra l’asse CG nel punto H di coordinate di » @ per le quali si ha:
+
+= th cb
+. In detto punto la [7] assume il valore:
+
+(3) G. Zanarpi, Le curve degli scostamenti ‘semplici: medi, in « Memorie della
+Accademia Patavina di S.LA.», Vol. LXXV (1962-63), formula II, pag. 340,:
+“— (4) G. Prerra, Delle relazioni tra gli indici di variabilità e di concentrazione;
+in.« Atti del R. Istituto Veneto S. L. A. », anno acc. 1914-1917 5, tomo LXXIV, Parte. II
+
+(Venezia, Ferrari, 1915), riprodotto ini « Studi di Siatistica metodologica », Milano, -
+Dott. A. Giuffrè editore, 1948; pag. 79 è segg. .
+
+=== 435 ===
+e ricavando p, :
+
+z a PA
+
+Perciò, se, nello studio dell’asimmetria della curva di concentrazione, si
+‘pone come condizione l’immobilità del. punto H, tale condizione sarà rispettata a patto che il rapporto S,/(x, + 4) rimanga costante.
+
+Èu == (al h + :) [12]
+
+“ 3. Per studiare l’asimmetria ortogonale di una curva di concentrazione si è naturalmente condotti a dare a tale curva un orientamento diverso dal consueto, portando la retta di equidistribuzione sull’asse delle ascisse come è indicato nella fig. 1 (5). Esaminiamo più da vicino il significato di tale rappresentazione.
+
+Si prenda sulla retta di equidistribuzione - ‘OB un punto genetico
+G, e si conduca da G; il segmerito G, C; perpendicolare ad OB. Indicato con H, il punto di incontro del segmento G; C, con la curva di concen-.
+trazione, dette p; e 4; ‘le coordinate di #1, si ha:
+
+db + a = 00= Va 06, Ds]
+da cui! I | 0
+OG, = (pi + qa) /V 2 [14]
+D'altra parte, essendo: i si trova: n
+
+Si può così concludere che la rappresentazione della fig. 1° equivale a riportare sull’asse delle ascisse-i valori di (p+9/Vz.€ sull’ asse delle ordinate i valori di (p — g/i 2.
+Questa proprietà della curva di concentrazione è molto importante perché permetterà di risolvere il problema della ricerca di un indice di asimmetria. matematica della curva di concentrazione.
+
+4. Ciò detto passiamo a considerare le varie forme della curva di concentrazione.
+
+Una curva di. concentrazione può essere simmetrica e/o asimmetrica. Sorgono così due ordini di problemi: 1) definire che cosa si in-
+
+(5) C. GinI, Memorie di metodologia statistica, Vol. I, Roma 1955, pag. 662.
+
+=== 436 ===
+tende per asimmetria di una curva di concentrazione e, in generale, di una distribuzione statistica; 2) misurare, se ciò è possibile, detta asimmetria. i
+
+Non vogliamo qui entrare in una lunga discussione, che troverà posto in altro lavoro, riguardo al concetto di asimmetria, ma non possiamo
+
+non sottolineare l'opportunità di sostituire l’espressione « misure di. asim-
+
+- metria » con le diciture « indici di asimmetria » 0 « indizi di asimmetria ».
+
+La questione non è soltanto formale: Gliè-che “gli indici di asim-
+
+“inetria finora costruiti non riescono a cogliere tutte le note essenziali del
+
+concetto. di ‘asimmetria, ma solo aspetti particolari di esso. Possiamo
+
+‘quindi affermare che, attualmente, l’asimmetria non può essere considerata una grandezza, cioè una quantità suscettibile. di misura.
+
+Dal concetto. di asimmetria discendono i concetti di asimmetria màatematica, di asimmetria statistica .e di scentramento; che colgono soltanto particolari aspetti. dell’asimmetria. i
+
+Secondo il Gini (6) una distribuzione gode di simmetria matematica quando risulta nullo l'indice di dissomiglianza tra scostamenti positivi e scostamenti negativi presi in valore assoluto dalla mediana. Se tale indice di dissomiglianza è maggiore di zero _la distribuzione è mate maticamente asimmetrica. sE
+
+“. Secondo il Bonferroni, il Vianelli, il De Vergottini (7) ed altri autori una distribuzione gode di simmetria matematica quando è nulla la variabilità dei centri di simmetria. Quando esiste una variabilità di detti centri la distribuzione è matematicamente asimmetrica. ” ì
+
+Per il momento accettiamo entrambe queste’ definizioni di. simmetria e asimmetria matematica e riserviamo ad altro lavoto ‘il compito di modificarle o sostituirle ‘utilmente. se °
+|. Secondo il De Vergottini (8) una distribuzione gode di simzzetria
+
+statistica quando esiste perfetta compensazione tra- determinate costanti
+
+statistiche relative alla parte destra ed a quella sinistra della distribuzione.
+Se tale compensazione non esiste od è incompleta, la distribuzione sarà statisticamente asimmetrica. « In altre parole — osserva il De Vergottini — mentre ‘nella simmetria ‘matematica l’equilibrio del gruppo si ot-
+
+(6) C. Gini, Asimmetria e Anormalità delle distribuzioni statistiche, in « Metron », Vol. XVI, n. 1-2, 1951, pag. 9.
+.. ‘..(7) E. BoneerRONI, Elementi di Statistica generale, Torino, Litografia Gili 1933.
+S. VIANELLI, L’asimmetria statistica nella dinamica economica di alcune aziende agrarie, in « Annali dell’osservatorio di Economia Agraria per l’Emilia »;-anno XVII,
+N:-19; 1939, pag. 17 e segg. M. De VerGOTTINI; Sull'asimmerrid; in’ « Statistica »,
+
+* anno ÎX, n. 4, ottobre-dicembre 1949, pag. 506.
+
+(8) M. De VERGOTTINI, op. cit., pag. 520.
+
+=== 437 ===
+tiene mediante #/2 equilibri individuali, se # è pari (ossia il centro di
+‘simmetria è uguale per tutte ‘le coppie di valori equidistanti dalla mediana), nella simmetria ‘statistica l'equilibrio del gruppo può verificarsi pur esistendo degli squilibri individuali, quando si abbia compensazione tra tali squilibri. Quindi, in realtà,, mentre nella simmetria matematica equilibrio del gruppo è completo, perché esso esiste sia nel gruppo che nei casi individuali, nella simmetria statistica esso può essere incompleto, in quanto può verificarsi soltanto nel gruppo e non nei casi individuali ».
+
+Ne segue che, da un punto di vista sostanziale, il concetto di simmetria matematica comprende quello di simmetria statistica.
+
+Ciò che si è detto per le distribuzioni statistiche può dirsi, mutatis mutandis, per le curve di concentrazione. In luogo della funzione di densità y = f(x) si prenderà in considerazione la funzione di concentrazione v=c (8), essendo 3 = (p+9//2z e v= (0-9 [Yz le due variabili della curva di concentrazione ‘quando venga orientata come è indicato nella fig. 1. si
+
+I concetti di simmetria matematica e di simmetria statistica sono diversi dal concetto di centramento già da noi introdotto nello ‘studio della simmetria delle distribuzioni statistiche.
+
+In detto studio abbiamo definito centrata una distribuzione quando la suà curva di graduazione passa per il centro di simmetria; l'abbiamo definita scenirata ‘in caso contrario. Abbiamo detto poi che lo scentramento è tanto maggiore quanto maggiore è lo « scostamento » della cutva di graduazione dal suo centro di simmetria. i
+
+Passando alle curve di concentrazione, chiamate, col Gini (9), cul minanti le curve di concentrazione che raggiungono la massima altezza sull’ordinata mediana, definiamo centrate le curve, culminanti.
+
+‘Per- dette curve si avrà necessariamente:
+Da = Pa il punto A coincidendo con il punto H.
+
+Si può ora osservare che una curva di concentrazione che gode di simmetria matematica ha il suo culmine nel punto mediano. Pettanto una curva di concentrazione ché gode di simmetria matematica è anche centrata. E
+
+(9) C. Gini, Merzorie di metodologia statistica, ecc., op. cit., pag. 694-695.
+
+‘
+
+=== 438 ===
+x
+
+facile poi comprendere che. la proposizione non è invertibile,
+Inf ùna ‘curva. dî concentrazione È centrata non è necessariamente sim- E
+metrica, trattandosi di una condizione ‘necessaria ma non sufficiente. Ne segue che. il concetto di simmetria matematica a comprende anche quello di: centramento. ° :
+
+Una curva. di concentrazione, infine, può essere centrata o. meno indipendentemente ‘dalla’ sua” condizione “di simmetria o asimmetria statistica, i due concetti essendo essenzialmente diversi. 1
+
+: Per i tre concetti di asimmetria considerati, ‘contrapposti a quelli di
+«simmetria, si può poi fare una distinzione tra asimmetria destra, 0 positiva, e’ asimmetria: sinistra, o negativa. L’asimmetria matematica può, infine, essere intesa anche senza riguardo al segno: si parla in tal caso
+
+di asimmetria matematica assoluta.
+
+‘Come si ‘è detto: il concetto di simmetria qui considerato in ‘relazione alle curve di concentrazione (eventuale simmetria rispetto all’asse
+CG della retta di equidistribuzione) è pure applicabile alle altre curve di distribuzione: per una curva di frequenza vi sarà luogo a considerare
+‘l'eventuale simmetria rispetto all’« ordinata media » ( ro); per una curva di graduazione l'eventuale | simmetria rispetto al ‘« centro di simmetria » (11) della curva Stessa. 0
+
+Ciò posto si tenga presente che tutte. le distribuzioni che, rappresentate graficamente, danno luogo .a curve di frequenza odi graduazione simmetriche, ossia che. godono .di simzzetria. ortogonale,. danno luogo: a curve di concentrazione . asimmetriche che godono: di. simmetria obliqua (12); viceversa tutte le distribuzioni: che, . rappresentate graficamente, danno luogo a curve’ di concentrazione simmetriche, ossia che godono di sirmmettria ortogonale, danno luogo a curve di frequenza e di
+
+graduazione asimmetriche.
+
+Inizieremo dallo scentramento lo studio della’ simmetria (asimmetria) ortogonale della: curva di concentrazione,
+
+1)
+
+# (16) Secorido il Gini rispettò all’« ofdiriata mediana »: C. GINI, op. cit., pag. 665.
+(x1) Secondo il Gini rispetto al'« punto mediano »: C. Gini, \0p..cit., pagi:695..
+(12) V. CasteLLANO, Stlle relazioni tra curve di frequenza e curve di concentrazione e sui rapporti di concentrazione corrispondenti ‘a determinate ‘distribuzioni, in « Metron », Vol. X, n. 4, 1933; pag. -d4i i Mie
+
+=== 439 ===
+Fig. 1 - Nuovo orientamento della curva di concentrazione
+
+Fig. 2 - Forme della curva di concentrazione
+
+=== 440 ===
+Capitolo II
+
+LO SCENTRAMENTO
+
+Come le misure di alcuni segmenti possono fornire indici di scentramento della curva di concentrazione.
+
+1. Si è visto al capitolo precedente che le curve di concentrazione vengono chiamate centrate quando raggiungono la. massima altezza sul:
+l’ordinata mediana‘ (es. curve 1 e°2° della fig. 2); vengono ‘chiamate
+| scentrate in caso contrario (es. cutve 3.e 4 della fig. 2).
+
+©. Le curve scentrate possono essere distinte in destrorse e sinistrorse (13). a seconda che il punto A della curva di concentrazione si trovi a destra © a sinistra del punto H appartenente all’asse CG (es. curve 3
+e 4 della fig. 2). Si può parlare anche di scentramento a destra o positivo e di scentramento a sinistra o negativo. Ai fini della costruzione di alcuni indici di scentramento della curva di concentrazione, non ha per noi rilevanza l’ulteriore distinzione proposta dal Gini tra curve subdestrorse e superdestrorse; tra subsinistrorse è supersinistrorse.
+
+Si consideri ora la fig. 3. In essa il punto A è il punto ‘di tangenza alla curva di concentrazione della rettà D'’S’ parallela alla retta OB di equidistribuzione. Le sue coordinate sono:
+
+. 4
+da=} f (a) de [17]
+i A da ue da = (P)= 7 Sx 16) de- /g()d 118]
+ì Ci . (e)
+
+che rappresentano rispettivamente la frazione dei casi con intensità non superiore alla media sul totale dei casi, e la frazione dell'ammontare complessivo del carattere da essi posseduto sull’ammontare globale del
+‘carattere; | Us i a
+
+La, posizione del punto A rispetto all’asse CG fornisce il criterio per costruire un indice di scentramento della curva di concentrazione.
+
+(13) C. GINI, op. cit., pag. 694.
+
+=== 441 ===
+Fig. 3 - Scarto semplice medio e curva di concentrazione
+
+Allo scopo di rendere più chiari i grafici che qui di seguito andremo ad esporre omettiamo volutamente le curve di concentrazione, disegnando soltanto i triangoli del tipo OAB, tenendo presente che il punto A è il punto di tangenza alla curva di concentrazione della retta D’S° parallela alla retta di equidistribuzione.
+
+‘Si consideri la fig. 4. Rappresenti la OAB una curva di concentrazione scentrata ossia non culminante, essendo A non. coincidente con H.
+Se A coincidesse con H-la curva sarebbe evidentemente centrata e si avrebbe (v. n. 4 del cap. precedente):
+
+da = Pi e quindi
+
+da = 1 — Pa [19]
+ossia
+
+Da + da = 1
+
+=== 442 ===
+Fig. 4 - Gli indici di scentramento ₁S′ e ₁S′ SA
+
+che rappresenta la condizione di centramento della curva di concentrazione.
+
+Un indice di scentramento | sarà dato allora dalla differenza tra la somma empirica e la somma teorica, che si dovrebbe avere in caso ‘dî perfetto centramento, delle coordinate del punto A. Chiamando con
+18°. tale indice avremo:
+
+S = Pa + da 1 ì [20]
+
+=== 443 ===
+Il medesimo indice può ricavarsi-tenendo--presente che lo scenttamento è tanto maggiore, a parità di Pa = OP., quanto maggiore è la differenza: i i ì
+
+AH = AP, — H'P,=@-(1- p)=G4+ fi 1 [21]
+
+e, «a parità di ga = AP,, quanto maggiore è la differenza:
+
+AH" ='OP,— OP" = pi (1 qa) = Py + 1 22]
+
+Dunque la differenza ,S° =::, + qa — 1 è senz’altro un indice di scentramento della curva di concentrazione.
+
+‘
+
+Tenendo presente che:
+
+HA= + y (AH'Y + (AH)? = - Ve 8°? = 2 8 [23].
+
+si ricava:
+
+n S=Va2 HA . i È [24]
+
+>
+ossia il segmento #, A orientato fornisce direttamente l'intensità ed il
+
+senso dello scentramento della curva ‘di concentrazione.
+
+Si avrà scentramento massimo positivo (0 destro) «quando A tende
+
+al punto B. In tal caso Ho. y = GB = Va |a, e quindi ,S°
+= =|V2 | 2 2/| 2= 1. i
+
+Si avrà scentramento nullo, ossia la curva di concentrazione sarà centrata, quando il punto A appartiene all’asse CG. In tal:caso H, A=0
+e quindi S' = o.
+
+Si avrà scentramento massimo negativo (o sinistro) quando il punto
+A tende al punto O. In tal caso ZH, = = 06 = —V 2/2, e quindi ,S5 =
+= — Va 2 Va 2 IE, a
+
+Si avrà ‘scentramento intermedio, positivo o negativo, in tutti gli
+‘ altri casi.
+
+=== 444 ===
+Il campo di variazione di ,S° può determinarsi anche tenendo presente che: © SE,
+
+1) quando A->B p,->1 e 9q,->1 per cui ,S,=1+
+
+2) quando A appartiene all’asse CG da + q,== 1 per cui dal =
+
+— Te
+3) quando A-->o f2->0.€ q,->o per cui ,S° =o—1= — n.
+In ogni caso dunque .15° è compreso fra — 1.e. +. 1 o, al più,
+
+x
+
+uguaglia questi due valori. Esso è dunque un indice di ‘scentramento relativo non essendo accompagnato da unità di misura.
+
+‘2. L'espressione di ,S° può essere scritta anche nel seguente modo: ..
+
+15 = Pa + da 1 = 2 (da — Po) = 2 (da — 0) [25]
+
+CS
+
+essendo f, € % le coordinate ‘del punto H, (v: fig. 4).
+
+Si può facilmente ‘osservare che tali coordinate dipendono esclu-
+. sivamente dal valore dello scarto semplice medio assoluto dalla media aritmetica. .
+
+Infatti:
+I 1 Sa I SA
++14) :
+ì [26]
+il ir DL SA I (ida I
+PT Po S 2 224 2 2 2A,
+
+Sostitiendo questi valori nella [25] otteniamo:
+
+{ pa sa Sa\_ 24(2da 1) Sa
+
+2 2: r.-Do) ==. 2 Pa = (i +. Z| Ci 24
+
+n [27]
+sn = — na SA LL 2A (29a— 1) + Sa
+
+“la do) = 2 %a (: 4) zA
+
+=== 445 ===
+Ne segue che le espressioni:
+
+2A (20, — 1) — Su
+[28]
+
+sal
+Cl
+
+24 (9 1) + Sa
+
+possono essere assunte come indici assoluti positivi o negativi di scen-
+_ tramento ‘della curva di concentrazione.
+
+x
+
+Osservando infine che, nella [27], il denominatore. 2A, è il massimo assoluto del numeratore, tenendo presente le. [28] potremo concludere che:
+
+@ 38
+aero | [29]
+
+ossia che l’indice relativo di scentramento ,S° è uguafe all’indice assoluto :S° riferito al suo massimo.
+
+3. Si prenda ancora in considerazione la fig. 4. Rappresenti la
+OAB una curva di concentrazione scentrata. Si conduca da A la parallela D’S' alla retta di equidistribuzione. Si costruiscano quindi le altre tre curve di concentrazione 0H,B, OD’B e OS'B.
+
+. Evidentemente queste quattro curve sono inegualmente scentrate, ma hanno questa caratteristica comune: gli scostamenti semplici medi assoluti dalla media aritmetica sono fra loto uguali, essendo
+
+AA = H,H/=D'B= S'T= 24
+o Ho "Bi SI A [30]
+
+Appare . evidente che, fra tutte le curve di concentrazione che
+‘presentano il vertice sulla retta D’S’,, quella che presenta maggiore scentramento a destra è la OD’B, quella che- presenta maggiore scentramento a sinistra è la OS’B, e quella che presenta uno scentramento nullo è la OH, B. Pertanto lo scentramento a destra, o positivo (a sinistra, o negativo) satà tanto fiaggiore quanto più il punto A si avvi cina al punto D’ (S°), ossia tanto maggiore quanto più grande è il segmento HA. Ì o i
+
+Sorge allora il problema di costruire un indice di scentramento che vari fra — xe + 1 per quelle curve di' concentrazione che presentano uguali scostamenti semplici. medi assoluti dalla media aritme-
+
+=== 446 ===
+tica. Indicando con 18°s, tale ‘indice, esso potrà essere espresso dal rapporto: _
+HA. HA
+
+155, = HD _ H, S' [33]
+
+ie]
+
+essendo HD = H,$.
+
+-__. Si è visto al n. 1 che il segmento H, A fornisce direttamente l'in:
+tensità-ed--il--segno--dello--scenttamento- della curva” di "concentrazione,
+
+esserido (7. formula L24]:
+= Va HA [32]
+
+Quando si ponga la condizione dell’invarianiza di Sa il massimo
+
+[S
+
+. valore. assunto da questo indice è:
+—_. rl 1) VIGO ——_ I SA . Sa
+
+o anche 0. formula [23]):
+
+DEI Ho D'= NF HS = ager) 134]
+
+Confrontando la [321 ela [3 31. con la [31] non si può non convenire che: i
+
+| 8
+
+suo H, A 2 H, A _ i
+SAT HKD 25D O 4—- Si [35].
+
+essendo (24 -— S4)/2A4 il massimo relativo o condizionato di 15°
+
+D'altra parte essendo per le [27]:
+
+ l A (29, — 1) — S
+
+2 (Pa — do) = ira e
+CT 2A (291 + SC nes
+2-1 — do) = è ‘ d 3 I) DA
+
+si può argomentare che:
+
+uni Pa — Po _ 24 (2 da — 1) — Sa
+I- Po | zA — Sa
+
+Ia. 24 (296 — 1) + Sa.
+
+=== 447 ===
+Osservando .infine che, nelle. [37], il «denominatore. 24 — Sa, che potremo più semplicemente indicare -con_;Sgj; è il massimo relativo o condizionato del numeratore, tenendo presente la [28] potremo concludere che:
+
+S
+S'gs,= [38]
+I
+0A Ss, ossia che l’indice relativo condizionato di scentramento ,S's ‘a è uguale
+
+all'indice assoluto ,S riferito al suo massimo condizionato.
+
+4. Si è visto (v. formule [31] e [321) che: -
+
+D HA e i
+Ss, = HD € 5 = Va Ho A° [39]
+
+Tenendo presente che: OC = BC = Va GC = I, potremo scrivere:
+
+Va HA 2 HA
+
+iS = va cc GE. l4o]
+
+Si consideri ancora la fig. 4. A partire dal punto G si tfacci sulla retta OB il segmento GE= H, A. Si prenda lungo la. semiretta CG, a partire da C, il segmento CG’' = CB = 1 &si conduca da G” la parallela
+O’B’ alla retta di equidistribuzione. Unendo E ed A con C le semirette
+CE e CA incontrino la retta O°B’ rispettivamente nei punti £' e PF.
+
+Detti y e è rispettivamente e gl angoli ECG = E'CGE” e FCG-= PCG
+si ha:
+
+gyY= = Di _ =EG = 8 la]
+
+FG HA FG i i
+#3= ce Hc co © 6 = Ssa le]
+
+essendo per costruzione CG’ = 1, Pertanto le strutture dei segmenti orientati GE e GF forniscono direttamente’ gli indici di scentramento rela. -
+tivi, semplice 5° e condizionato :8’s,, della curva di concentrazione.
+
+=== 448 ===
+Moltiplicando le misure di tali segmenti, ,S° e.,5”s4, rispettivamente
+© per 24 e per 24 — Sa otteniamo evidentemente l’indice assoluto di scentramento: °
+
+(24 15°
+
+Ì GA- SA) Ss, [43]
+
+“5. Un altro indice di scentramento può essere costruito tenendo presente la posizione del punto A rispetto ai due' assi OC e BC.
+
+Nei grafici che seguono facciamo la semplificazione già fatta nella fig. 3, cioè omettiamo le curve di concentrazione, sostituendo ad esse i triangoli del tipo 0AB, tenendo presente che il punto A è il punto di
+| tangenza alla curva di concentrazione della retta D’S”_parallela alla retta di equidistribuzione.
+
+Si consideri ora la fig. 5. Lo scentramento destro della curva di concentrazione è tanto più forte quanto più il punto A='D si avvicina al
+| punto B. Perciò se il punto A si trova lungo il segmento BC lo scentramento è tanto maggiore quanto più grande è il segmento DC = d.
+
+Un indice di scentramento per curve di tale forma può essere espresso dal. rapporto:
+DC d i a e = d
+BG x [44]
+essendo BC = 1. Quindi la misura di DC fornisce ditettamente l'indice di scentramento. . i n
+Si consideri ora la fig. 6. Lo scentramento sinistro. della curva di concentrazione è tanto più forte quanto più il punto. A = $ si avvicina al punto o. Perciò, se il punto A si ttova lungo il segmento OC lo scentramento è tanto’ maggiore quanto più grande è il segmento SC = s.
+
+Un indice di scentramento per curve di tale forma può essere espresso dal rapporto
+
+SCO s s l Lusi
+OC. 10 i 145
+essendo OC.= 1. Quindi la :misuta di -SC- fornisce direttamente l’indice di scentramento.
+
+=== 449 ===
+Fig. 5 - L'indice di scentramento destro d
+
+Fig. 6 - L'indice di scentramento sinistro s
+
+=== 450 ===
+Fig. 7 - L'indice di scentramento ₂S′
+
+Fig. 8 - L'indice di scentramento ₂S′
+
+=== 451 ===
+Si ‘consideri ora la fig. 7. Si consideri fisso il punto D, mentre si faccia scorrere il punto $ dalla posizione C a quella S,. I segmenti BC, BS,
+BS, incontrano il segmento OD rispettivamente nei punti 4, = D, A, Ax.
+Si ottengono così le curve di concentrazione OA, B, 0AB, OA, B.
+
+Sorge così il problema di misurare lo scentramento delle suddette curve di concentrazione che hanno per caratteristica la stessa media delle intensità inferiori alla media aritmetica.
+
+Abbiamo già osservato. che lo scentramento della OA, B è dato da
+DC = d. Appare poi evidente che la curva OA; B rion è scentrata, ossia per ‘essa lo scentramento è zero. Ne segue che lo scentramento della curva OAB dovrà essere compreso fra 0 e d. Chiamando con ;$° l’intensità
+
+di detto -scentramento dovrà essere pertanto:
+o<.8 <d [46]
+‘Uri indice che soddisfa tale condizione è il seguente: - |
+
+. Questo indice poi è valido oltre che per lo scentramento a destra, o positivo (fig. 7), anche, per lo scentramento a sinistra, o negativo
+(fig. 8). Infatti si. può osservare che:
+
+1) si ha scentramento nullo quando d=s (curve OA,B delle figg. 7 e 8);
+
+2) si ha il massimo assoluto dello scentramento a destra (o posi-
+- tivo), uguale ad 1, quando 4 assume il suo valore massimo uguale ad 1
+ed s assume il suo valore minimo uguale a o (curva 0.A4,°B della fio. 7
+
+quando il punto A, tende al punto B);
+
+3) si ha il massimo assoluto:dello scentramento a sinistra (o negativo), uguale a — 1, quando 4 assume il suo valore minimo uguale a 0 ed s assume il suo valore massimo uguale ad 1 (curva OA,B della fig. 8 quando il punto A. tende al punto O);
+
+4) si ha il massimo relativo (o condizionato) dello scentramento a destra (o positivo), uguale a d, quando 4 assume un valore compreso fra o e 1 ed s assume il suo-valore minimo uguale a 0 (curva OA, B
+
+della fig. 7);
+
+5) si ha il massimo relativo (o condizionato) dello scentramento a sinistra (o negativo), uguale a — s, quando s assume un valore com-
+
+=== 452 ===
+preso fra o e 1 e d assume il suo valore minimo uguale a 0 (curva 0A,B
+
+della fig. 8);
+
+6) si ha scentramento destro (o positivo) minore > di d, quando 5
+assume valori compresi tra 0 e d, estremi esclusi (curva OAB della
+
+fig 7);
+
+7) si ha scenttamento sinistro (o negativo) ‘in valore assoluto
+
+minore dis, quando d assumé-valoti: “compresi tra -0- i s;cestremi esclusi -°
+
+fcurtva”OAB della fig: -8).
+
+6. Abbiamo visto che ‘un indice di scentramento della curva di
+
+‘concentrazione ‘è fornito. dalla differenza:
+
+a =d—s= DC — SC [48]
+
+essendo, come. già osservato, BC = OC = 1,
+Si prendano ora sulle rette BC della fig..7 e OC della fig 8 rispet
+
+‘tivamente i segmenti SC = SC e DC = DC.
+
+Nella fig. 7 si ha: i
+Sa DC — SC = DE - - SC = DS" [49] -
+
+e nella fig. 8 si ha:
+38 = DC SC = D'C — SC = — SD" | [so]
+
+‘ossia le misure dei segmenti DS” e SD” forniscono direttamente l’in-
+| dice di scentramento positivo e | negativo delle curve di concentrazione. i
+
+7. Dalla fig. 7 si osserva che:
+
+AP DC
+Al SC Lo:
+perciò: | i |
++ =d= iga 5 [53]
+Ia _; = gB si [45]
+
+=== 453 ===
+e quindi: E
+ti ld 1 — Pa i
+
+| Tenendo presente che 4, è uguale a (v. formula [18]):
+
+_ co da n ca = € (Pa = | 8g (0) dp [56]
+si ha
+Pa .
+Ig (p) dp i [57]
+Ia 0
+Pa da
+Pa L
+1 Selo) do Je) d
+IC- Ya 5 o È Di Pa ci [58]
+1 Pa 1 — da IT da
+
+e moltiplicando numeratore e denominatore per A si ottiene
+
+Pa
+Ag(p)d si, da ! 8 | ) I Li As [59]
+Pe ATA si
+Ag (p) dp |
+1I_ Ia _ Pa j . I _ Aa [60]
+1° fa 1 — fa A. A
+
+essendo A, e Ag rispettivamente le medie aritmetiche delle intensità inferiori e superiori alla media aritmetica A.
+Ne segue che:
+
+= [61]
+Di A Aa
+
+che si. annulla quando A4;/A = 4/4) ossia quando la media aritmetica è medio proporzionale tra le. medie. delle intensità rispettivamente inferiori e superiori alla media stessa. In tal caso si ha:
+
+A; A, = 4°
+
+=== 454 ===
+da cui
+
+G=VAA=A sa [62]
+
+essendo G la media: geometrica di A, e Ax
+
+Si potrà pertanto concludere che: la condizione necessaria e suffi- .
+
+ciente perché ‘una’ curva di concentrazione sia centrata è che la media
+-geometrica--G;.- delle.-medie--aritmetiche--delle-intensità- ‘rispettivamente
+
+inferiorive superiori alla media aritmetica‘ A, sia uguale alla media aritmetica di tutte le intensità.
+
+La [61.].può essere scritta anche nel seguente modo:
+
+LETALO (63)
+
+64).
+
+l'indice assoluto di scentramento della curva: di concentrazione.
+
++ Tale indice presenta, come si: può facilmente osservare, le stesse unità di misura del carattere considerato. ;
+
+La ['6r 1} infine, può essere; geritta ‘anche. nel. seguente modo:
+
+A ASA G° — 4°
+AR ATA, [65]
+
+. 25° =
+
+che permette così di definire con la differenza
+
++ St = A dj A°= GA - 166
+
+un altro indice assoluto di scentramento della curva di concentrazione.
+
+. Volendo date a quest’ultimo fe stesse unità di misura de! carattere
+- ‘considerato, invece della semplice differenza 4,4, — A° = G?— A? si potrà adottare la radice quadrata ‘del valore assoluto di tale differenza assegnandole: per convenzione lo stesso segno: eo :
+
+SAVA AT ce 4 [67]
+
+=== 455 ===
+Si potrà così definire un nuovo indice. relativo di scentramento. il quale, pertanto, assumerà la forma:
+
+VARAZZE {GE |
+s=4] 14° =-tV7a [68]
+
+8. Si consideri ora la fig. ‘9. Rappresenti la OAB una curva di concentrazione scentrata. Si conduca da A la parallela D’S' alla retta di
+. equidistribuzione.. Si costruiscano quindi le altre due curve di concentrazione OH, B e OD'B.
+
+‘ Evidentemente queste tre curve di concentrazione ‘sono inegualmente scentrate, ma hanno come caratteristica comune l'uguaglianza degli scostamenti semplici medi assoluti dalla media aritmetica, essendo:
+
+«AA = HH; = D'B = Sa, -. [69]
+
+. . ° . . f
+Calcolando l’indice di scentramento ,S’ per le curve considerate otteniamo: ì no
+
+per la 0H,B a = o.
+
+‘per la 0AB = .,5 = ps = = ie: [70]
+
+AIR 5 Sa cla‘ 0D'B 9 = DC = 1
+per la ; 285 DC I 24
+
+dove D'C = 1 — Sa/2A rappresenta il massimo valore che può assumere l’indice ,5° quando si ponga come condizione l'invatianza di Sa
+Volendo costruire un indice di scentramento che vari fra — 1 e PI
+per quelle curve di concentrazione che presentano uguali scostamenti semplici medi assoluti dalla media aritmetica, si potrà utilizzare il rap.
+porto:
+
+. /_ DS A A
+su DET _ Sa Dr)
+. I 3A
+
+dove DC = 1 — $4/2A rapptesenta il massimo relativo o condizionato di,
+DS = ASJA — AlAg
+
+=== 456 ===
+L'espressione di ,6°s, può essere scritta anche nel seguente modo: .
+
+A; Ag — «A?
+e <7/ Lu Aa 1
+2884 £ Sa i [72]
+2
+e osservando che:
+l A; = 28 [73] |
+posto:
+- g |
+si ottiene l È
+È A, Aj — A i
+- 8 i Aa A, Aj— A° i
+S fecaned — = ==
+. a Aa 3° l
+
+essendo ,Ss, il massimo relativo o condizionato di 28. 28° 54 assume allora il significato di indice relativo condizionato positivo o negativo di scentramento della. curva di concentrazione.
+
+9. Riassumiamo con le seguenti formule i- risultati ottenuti, Per la prima categoria di indici abbiamo:
+
+co 2A (294 — 1) — Sa i indice assoluto: - S = ET [76]
+massimo assoluto di ,S: Max Se zA 00 a ° [7]
+massimo condizionato di 18: 188, = 24 — Sa [78]:
+24 (2, 1) — Sa indice relativo: ,S° =- —°_ . {79]
+i Max ;S 2A (29, — 1)-+ Sa i
+. 2A :
+24 (29, — i) — Sy
+; A —- Sq.
+indice relativo , 5 24 — DA i
+L 19843 ——- = . i i [80]
+condizionato: 1854 | 24 (9-1) + S4.
+
+=== 457 ===
+| Detti ‘indici ‘derivano tutti dall’indice: fondamentale: ©
+= Da + da 1 l - [81]
+
+Per la seconda categoria di indici abbiamo:
+
+I A 4° i indice assoluto: ,S = AAA . [82]
+Aa i massimo assoluto di ,S:. Max .,S = A 0 [83]
+
+. e | SA
+massimo condizionato di 5: sa A a [84]
+doi La VI 28 _ As da — 4°
+indice relativo: ,S' = Mar 5 = 4A [85]
+. S A, Adi — dl indice relativo 8° s, = 5 =. i 3 i [86]
+condizionato: 2054 Aa | —_ )
+
+Detti indici derivano tutti dall’indice fondamentale:
+
+Ù _ da I — Da ii :
+
+28° 54 = da TO d . [87]
+
+rO.. Poiché la. curva di. concentrazione viene. .generalmente impiegata per studi re i. “fenome i. econoftiici,..gli indici «descritti nélle precedenti pagine acquistano senza dubbio un significato economico alla luce di' indagini ‘economiche concrete.
+
+Così, ad esempio, se il carattere preso in considerazione è il reddito si potrà dire che la curva di concentrazione dei redditi è centrata quando la frazione dei redditieri con redditi non superiori a quello medio è uguale alla frazione del reddito posseduto dalla frazione dei redditieti con redditi superiori alla media; o anche quando il reddito medio, oltre ad essere media aritmetica ponderata, è uguale alla media geometrica semplice dei redditi medi delle distribuzioni parziali (14).
+
+Dal punto di-vista «dinamico, ferma restando la variabilità e la concentrazione del carattere, la' variazione positiva dell’indice di scentra-
+«mento. sta a significare miglioramento relativo dello stato dei più ab-
+
+(14) Infatti, per definizione, abbiamo detto che una curva di concentrazione è centrata quando ,S° = dg + qa — 1 = ©, oppure quando 5° = 4;/A — A/Ag= 0, e ciò si verifica quando pg =21—gqge A= VA; Ag.
+
+=== 458 ===
+bienti, con diminuzione del loro numero, e miglioramento relativo dello stato dei meno abbienti, con aumento del loro numero. Significato opposto ha naturalmente la variazione negativa dell'indice.
+
+Dal punto di vista della equiripartizione della ricchezza, ci sembra
+
+sia da preferite, coeteris paribus, un alto scentramento positivo della curva di concentrazione, putché la ristretta classe dei più abbienti non
+
+eserciti un potere economico- politico predominante su tutta la colletti vità tale da provocare un aumento della disuguaglianza. i
+
+Analogamente ci sembra sia da preferire una curva di concentrazione con elevato scentramento negativo (rispetto ad una curva centratà);
+| purché la ristretta classe dei meno abbienti sia convenientemente assi-
+| stita da forme previdenziali che permettano una diminuzione della disuguaglianza.
+
+In ogni caso, soltanto indagini economico-sociali concrete potranno avvalorare tali ipotesi. ì
+
+«11. Vediamo come si procede praticamente al calcolo degli indici di scentramento suggeriti nelle: precedenti pagine. :
+
+.. Molto spesso le statistiche forniscono direttamente la somma delle intensità per ‘ciascuna classe .di frequenza: ciò permette di individuare facilmente alcuni punti della curva di concentrazione.
+
+‘ Dette infatti f; e S; rispettivamente la frequenza e la. somma delle intensità della classe i- esima di una distribuzione. qualsiasi, il punto generico della ‘curva di ‘concentrazione ‘al limite superiore, della corri.
+‘spondente classe resta definito dalle coordinate: o
+
+de REATI... [88]
+Sf L S
+
+Asi. . R=I
+
+Il calcolo delle coordinate del punto A non presenta, allora difficoltà alcuna se si suppone che, in un suo conveniente intorno, la curva di concentrazione abbia un andamento parabolico. i
+
+Infatti individuati nella c.d.c. tre punti consecutivi in modo tale da essere certi che il punto A appartenga all'arco di parabola che li unisce, detta. ; i o
+
+q= tap 89]
+
+=== 459 ===
+l'equazione dell’ arco, «derivando rispetto a. p.e uguagliando all'unità si trova: l
+
+dq _ se
+
+da cui
+IC;
+
+(PESTE
+
+[91]
+
+che rappresenta l’ascissa del punto A. La corrispondente ordinata si troverà dalla [89] ponendo p = p,;
+
+I parametri 60, cy, 0; restano» definiti dalla. soluzione del sistema:
+co + Cr di + Ca dî = Vis
+Co + €, Pa + € DI = . [92]
+
+2
+
+Co ci dz + cè di = %
+
+che porge:
+< 2 = Do _ Gadeds (p3— Pa) — qa Pa Ps (bid) +4 di Pa (Pa — di)
+° D (d3 — Pa) (pa un di) (d3 _ Pi) ”
+a Di Me iii (a — ©) (PP) toa)
+°D (d hi) (P. — di) p, — di)
+
+dove 2: 95 P:, 92; Ps, 93 sOnO le coordinate dei punti consecutivi presi in considerazione.
+
+Note le coordinate del | punto. A si possono determinate le altre costanti caratteristiche della distribuzione, e cioè:
+
+SA = 24 (Pa sn da) [94]
+
+ASSAI. [95]
+Ahs= AL [96]
+
+TED
+
+=== 460 ===
+e tutti gli indici di scentramento riassunti al paragrafo 9 di questo. ca- -
+pitolo. ì
+
+12.. Facciamo una applicazione dello scentramento sui dati rela- -
+
+# È d n . CI ®* D Ù PINICI mo «To . . . . .
+tivi alla II dichiarazione annuale dei redditi utili ai fini dell’imposta complemeritare (15).
+‘Le statistiche fiscali forniscono perla distribuzione totale nazionale
+
+e per le distribuzioni parziali regionali i redditi globali per ciascuna classe di frequenza. Ciò permette, come si è osservato ‘al paragrafo precedente, di individuare facilmente i tre punti della curva di concentrazione che sono necessari per il calcolo delle coordinate del punto A..
+
+Le prime tre colonne della tabella 1 riportano i dati nazionali delle statistiche in questione. Le colonne successive riportano invece tutte le operazioni necessarie al calcolo -dei parametri Cor Cr € Ca.
+
+Si è trovato:
+co = 0,0256 ; cr = 0,1667; c, = 0,6026
+
+per cui (v. formula [ox]):
+
+_ 1-- 0,1667 n . _
+Da = ao, 6oz6 = o, 6914 | ra =0,4780
+
+Qa = 0,0256 + 0,1667 + 0,6914 + 0,6026 - 0,4780 = 0,4288.
+
+Note le coordinate del punto. A e la media aritmetica della distribuzione.
+(v. tab. 1) si determinano facilmente con le [941, [95] e [96] le altre costanti caratteristiche della distribuzione. Si trova:
+
+Sa = 2 843,418 (0,6914 — 0,4288) = 442,963 ; Fa 0,2626
+n 04288 a n As .
+
+A, = 843,418 o, 6914 523,088 . : 77 o, 6202
+_ — 0,4288 . . da —_
+
+Ag = 843, 418 o, 6914 1.561,082 : A = 1, 8509 |
+
+(15) Ministero delle Finanzé, Dati statistici relativi alla II dichiarazione annuale dei redditi, marzo 1952. :
+
+=== 461 ===
+ED AMMONTARE DEI REDDITI RIPARTITI PER CLASSI DI VALORI
+Dati nazionali relativi alla II dichiarazione annuale dei redditi, marzo 1952
+
+NUMERO DELLE DICHIARAZIONI UTILI AI FINI DELL'IMPOSTA COMPLEMENTARE
+
+AMMONTARE i i
+N COMPLESSIVO i i Z f XL Sk
+CLASSI DI VALORI MERO + DEI REDDITI DINA x S RSI _kZi 2
+(migliaia di lire) , DICHIARAZIONI (in miglia ta k=1 k=1 di no HT di
+- Ji S; Lf Z Sk
+do R=e1 A=I
+(1) (2) (3) (4) (5) (6) (7) (8)
+240 — 5000. 376.252 ì 142.559.296 376.252 142.559.296 03308 0,1486 O+1094
+500 — 750222 317.931 196.799.477 694.183 339-358 773 06102 033537 03723
+750 — 1.000. ... ...: 206 .653 176.265.502 900.836 515.624.275 0,7919 0.5377 0,6271
+1.000 — 2.000... . 0... 188.513 249.261.488 1.089 . 349 764.985.763 0,9576 0,7973 _
+2.000 — 5.000... . . 40.510 114.573.199 1.129.859 870.558.962 0:9932 7 09168 —
+5.000 — 10.000 - 5.661 37.918.778 1.135.520 917-477 740 0,9982 li 0,9563 —
+10.000 — 50.000... 0... 1.918 32.720 423 1.137 438 950.207.103 ©,9999 0,9904 —_
+50.000 — 100.000... LL. 76 5.227.894 1.137.514 955-435 .057 0,99998 0:9958 _
+100.000 > 200.000... 0... 0... rI . 1.538.091 1.137.525 956.973.148 -0,99999 0,9974 —
+200.000 — 500.000... .... va . 7 1.866.929 1.137 532 958.840 077 099999 0+9994 ni
+500,000 e Oltre. . Li. 6» . I° 576.100 - 1.137 533 959.416.177 1 .00000 1,0000 —_
+TOTALE . . 1.137.533 959 416.177
+A= È # 959.416.177 _ 843 48 - (1) (2) (3) (4)= (1) - (2) (3).
+S fi 1.137.533 da — di 02794 | da pi 0,2018) 9 05377 0,90303
+91 ds — Pi 0,4611 |Ps di 02619) da 053537 00427
+D = (Ps Pa) (P2— di) (P3-P1) = 0,1817 - 02794 | 04611 = 0,0234 °
+(Ps da) (da — da) (Pad Pa — di 0,1817 |P: pa 0,4832) q, 01486 0,0130
+D, = 41 Pa Ps (ps — da) — da Pi Ps (P3 — di) + da Pa Pa (Pod) = l
+=" 0,013 — 0,0427 + 0,0303 = 0,0006 i
+. i È 2 2, _
+. Di= (0-9) (CA — pb) — (4 — Q) (pi — pÎ) =: 0,2051 - 0,5177 — | &27% 19, 2051
+— 0,3891 . 0,2629 = 0,0039 49 0,3891
+(a — —_ — _ — pi) = 0,1840 0,2 —
+D, = (93 — 4) (Pd: Pi) (Q q) (d3 — Pa) 3154 794 d— ds 0,1840
+— 0,2051 -' 0,1817 = 0,0I4I .
+Do: 0,0006
+ct = D = aa" 00256
+" 0,0 .
+5 0234 pi—bî 0,2629
+0,00, ‘
+c, = LL — 222999 2 0,1667 2 2
+D 0,0234 DIP 935177
+D 0,014I i
+= 3 — 0,014! = 0,6026 .
+D. 0,0234 . .
+
+‘OD ‘“INOIZVALNHONOI IG HANNO A'TINCA. VIVNOIZIONOO VIILAWMRISV VTIHCO
+
+19%
+
+=== 462 ===
+Fig. 9 - L'indice di scentramento ₂S′ SA
+
+Fig. 10 - Lo scentramento della curva di concentrazione relativa alla distribuzione dei redditi di cui alla tab. 1
+
+=== 463 ===
+Infine, tenendo presente le formule [76.1] + 1871], si trova:
+
+aS=2- 843,418 (2. 0, 6914 — 1) — 442,963 = 202,757
+
+Masi ,S = 2 - 843,418 = 1.686,836
+
+1Ss4 = 2 843,418 — 442,963 = 1.243,873
+
+ti
+
+554 _ 00181. =.0,1630
+29 = 523,088 — 843,418 o = 67,389
+Max ,S = 843,418
+88, = 843,418 — 448.903 = 621,937
+Das raro = 0,0799
+28 54 = de _ 0,1084
+
+o più semplicemente;
+3 _ 0, 6914 + 0,4288 — 1 = 0,1202
+
+ci __0,4288 _ 1— 06914 _
+5 = 06914 1 — 0,4288 0?0799.
+
+conformemente ai risultati. precedenti.” i
+
+‘ I risultati ottenuti denunciano uno scarso scentramento positivo della curva di concentrazione. Ciò vuol dire che la frazione dei redditieri con redditi non superiori a quello medio è leggermente superiore alla frazione del reddito posseduto. dalla frazione dei redditieri con redditi superiori alla media (vedi fig. 10).
+
+=== 464 ===
+24
+
+VALORI MEDI, SCARTO SEMPLICE MEDIO ASSOLUTO DALLA MEDIA ARITMETICA E INDICI DI
+RELATIVI ALLE DISTRIBUZIONI DELLA II DICHIARAZIONE ANNUALE DEI: REDDITI UTILI AI ‘FINI DELL
+
+Risultati relativi alla distribuzione Nazionale,
+
+del Piemonte e della Lucania
+
+SCENTRAMENTO
+IMPOSTA COMPLEMENTARE .'
+
+Tab. è
+
+COSTANTI CARATTERISTICHE
+Nazionali :| » Piemonte Lucania
+(1)
+
+Co en + :.0,0256 | 0,0I120. 0; 5161
+Che -.0,1667 | 0,2128 || — 1,6210
+Co. 0,6026 0;5910 1,9919
+Pa ‘ 0,6914 0,6660 0,6579
+da «> 0,4288 04163 033117
+A... 843,418 |: 780,832. 559,721.
+As. La 523,088 488,008 265,196
+Ag +  - | 1.561,082 | 1.364,582 | 1.122,856
+SA. 442,963 | | 3805947]. 387,551
+Si sit 202,757 128,525 — 34:93I
+Ss LIE 67,389 41,306 | — 13,825.
+
+Max SA
+
+Max 5.
+
+155,
+
+ps 28.
+
+255,
+
+MEDIE E VALORI MASSIMI TEORICI
+
+Nazionali Piemonte Lacania
+2 (2)
+843,088 780,832 559,721
+843,088 | - 780,832 559,721
+843,088 780,832 359,721
+1.686,836 1.561,664 1.110,442
+1.686,836 1.561,664 1.119,442
+1.243:873 | 1-433,130 731,891
+843,418 780,832 559:721
+621,937 365,946
+
+585,859
+
+VALORI RELATIVI
+
+Nazioriali | Piemonte | Lucania
+(9) = =: (2)
+1,0000 1,0000 1,0000 ©
+0,6202 06251 04738
+1,8509 1,7476 2,0061
+0,2626 0,2497 0,3462
+0,1202 0,0823 } — 0,0304
+0,1630 0,0897 | — 0,0464
+0,0799 0,0529 | — 0,0247
+0, 1084 0,0705 | — 0,0387
+
+ICNYENWZ OTOVARVIS
+
+=== 465 ===
+Nella tabella. 2 riportiamo, unitamente a quelli nazionali, i risultati relativi al Piemonte ed alla Lucania.
+| —Anche per le distribuzioni regionali in. questione si nota un leggero scentramento;-ina, mentre pet il Piemonte esso è positivo, per la Lucania è negativo. , i
+
+A rigore, gli indici di scentramento territoriali che “ammettono confronti sono gli indici relativi condizionati, indicati nell’ultima e terz’ultima riga della colonna 3, in quanto essi prescindono sia dall’intensità assoluta sia dalla variabilità relativa del fenomeno. Prendendo in considerazione i soli dati regionali, passando dal Piemonte alla Lucania si nota un abbassamento degli indici relativi condizionati. Le variazioni spaziali negative degli indici stanno a significare peggioramento relativo dello stato dei più abbienti, con aumento del loro numero, e peggioramento relativo dello stato dei meno abbienti, con diminuzione del loro numero.
+
+Le applicazioni fatte sono meramente indicative. Ci proponiamo di
+‘ riprendere l’argomento applicativo non appena avremo completato .il lavoro riguardante l’asimmetria statistica e matematica della curva di concentrazione.
