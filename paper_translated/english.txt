@@ -1,0 +1,597 @@
+=== 431-432 ===
+Giampaolo Zanardi
+ University Institute of Economics and Commerce “Ca' Foscari”, Venice
+
+On the Conditional Asymmetry of Concentration Curves
+ Decentering
+
+Summary
+
+I. The asymmetry of concentration curves. 1) Statement of the problem. 2) Characteristics and properties of the concentration curve. 3) A different orientation of the concentration curve. 4) Concepts of mathematical symmetry, statistical symmetry, and centering.
+
+II. Decentering. How the lengths of certain segments can provide indices of the decentering of a concentration curve. 1) The relative decentering index $₁S'$. 2) The absolute decentering index $₁S$. 3) The conditional relative decentering index $₁S'_{S_A}$. 4) Graphical representation of the indices $₁S'$ and $₁S'_{S_A}$. 5) The relative decentering index $₂S'$. 6) Graphical representation of the index $₂S'$. 7) The centering condition for the concentration curve and the absolute decentering index $₂S$. 8) The conditional relative decentering index $₂S'_{S_A}$. 9) Summary of the results obtained. 10) Economic significance of the indices described. 11) Practical calculation of the indices. 12) Application.
+The asymmetry of concentration curves
+
+1. It is well known that statistical distributions can also be represented by concentration curves. For the same phenomenon, these may assume changing forms in space and time, just as other curves representing statistical distributions may assume changing forms.
+
+It therefore seems to us of some interest to establish a theory that makes it possible to study the shape of the concentration curve in order to describe correctly and fully the characteristics of a statistical distribution.
+
+Other authors have already considered this problem, [G. Panizzon, “La concentrazione della proprietà fondiaria in Italia,'' Ricerche economiche, year IX, no. 5, September--October 1955, p. 1. G. Giurovich, “Su un indice approssimato di asimmetria della curva di concentrazione,'' Statistica, year XIX, no. 2, April--June 1959, p. 463.] but, as we shall see when discussing the statistical asymmetry of the concentration curve, the results obtained are not always satisfactory.
+
+Before entering into the heart of the question, a brief description of the characteristics and fundamental properties of the concentration curve does not seem superfluous.
+
+2. “Given a statistical distribution, it is known that if $q$ denotes the minimum fraction of the total amount of the variable corresponding to a fraction $p$ of the total number of elements of the distribution, the distribution defines $q$ as a single-valued, continuous, increasing function of $p$. If $p$ and $q$ are taken, respectively, as abscissas and ordinates of an orthogonal Cartesian coordinate system, the point $(p,q)$, as $p$ varies, describes a curve, called the concentration curve, which lies entirely within the right triangle $(0,0)$, $(1,0)$, $(1,1)$ and is concave upward.'' [V. Castellano, “Sulle relazioni tra curve di frequenza e curve di concentrazione e sui rapporti di concentrazione corrispondenti a determinate distribuzioni,'' Metron, vol. X, no. 4, 1933, pp. 4--5.]
+
+If the variable can continuously assume all the values of a certain interval $c_1$ to $c_2$ ($0\leq c_1<c_2$), denoting by $x$ the general value of the variable and by $f(x)\,\dd x$ its relative frequency when it assumes values between $x$ and $x+\dd x$, the concentration curve is parametrically defined by the equations
+[1] p=\int_{c_1}^{x} f(z)\,\dd z,\qquad q=\frac{1}{A}\int_{c_1}^{x}z f(z)\,\dd z
+with
+[2] \int_{c_1}^{c_2} f(z)\,\dd z=1,\qquad \int_{c_1}^{c_2} z f(z)\,\dd z=A,
+where $A$ is the arithmetic mean.
+
+=== 433 ===
+Denoting by $q=c(p)$ the equation of the concentration curve obtained from (1) by eliminating the parameter $x$, one passes to the equation of the tangent to that curve by differentiating $c(p)$ with respect to $p$. Denoting by $g(p)$ the equation of the tangent at the general point $p$, we may write
+[3] g(p)=c'(p)=\frac{\dd q}{\dd p}=\frac{\frac{1}{A}xf(x)}{f(x)}=\frac{x}{A},
+that is, $g(p)$, defined on the interval from 0 to 1, expresses the gradation function of the relative magnitudes of the variable $x$.
+
+Consider now Fig. (3), in which the curve $OPB$ represents the concentration curve of a general variable $x$ that varies continuously. For any point $P$ of that curve, draw the ordinate $P_pP'$ until it intersects the line of equal distribution. Since, by construction, $P_pP'=OP_p=p$ and $P_pP=CQ_p=c(p)$, denoting by $-\bar q$ the length of the segment $PP'=P_pP'-P_pP$, we may write
+[4] -\bar q=p-c(p).
+The maximum value of $-\bar q$ will correspond to the value of $p$ for which the first derivative is zero:
+[5] -\frac{\dd\bar q}{\dd p}=1-c'(p)=1-g(p)=0,
+that is, the value of $p$ for which $g(p)=1$.
+
+Denoting this value by $p_a$, it follows immediately that at the point with coordinates $p=p_a$, $q=c(p_a)$, the tangent to the concentration curve is parallel to the line of equal distribution.
+
+On the other hand, since $g(p)=x/A$, at that point we may write
+[6] g(p_a)=\frac{x}{A}=1
+and obtain the corresponding value of $x$: $x=A$.
+
+It follows immediately that the value $p_a$ at which the concentration curve has a tangent parallel to the axis of equal distribution is the value for which the variable $x$ assumes the arithmetic mean and the variable $-\bar q$ assumes its maximum value: $\max(-\bar q)=p_a-q_a$.
+
+=== 434 ===
+In another work [G. Zanardi, “Le curve degli scostamenti semplici medi,'' Memorie della Accademia Patavina di S.L.A., vol. LXXV (1962--63), formula 11, p. 340.] we showed that the expression of the mean absolute deviation from the quantity $x=Ag(p)$, referred to twice the arithmetic mean, is given by
+[7] \frac{S_x}{2A}=pg(p)-c(p)-\frac{1}{2}\bigl(g(p)-1\bigr),
+which, for $p=p_a$, $g(p_a)=1$, $x=A$, becomes
+[8] \frac{S_A}{2A}=p_a-q_a=-\bar q_a,
+and for $p=1/2$, $g(1/2)=M/A$, $x=M$, becomes
+[9] \frac{S_M}{2A}=\frac12-q_{1/2}=-\bar q_{1/2},
+where $M$ is the median.
+
+Pietra reached analogous results by a different route in 1914, and was thus able to conclude:
+
+“The ratio of the mean absolute deviation from the arithmetic mean to twice the latter is equal to the difference between the abscissa and the ordinate of the point of tangency to the concentration curve of the line parallel to the axis of equal distribution'';
+
+“The ratio of the mean absolute deviation from the median to twice the arithmetic mean is equal to the difference between the abscissa and the ordinate of the midpoint of the concentration curve.'' [G. Pietra, “Delle relazioni tra gli indici di variabilità e di concentrazione,'' Atti del R. Istituto Veneto S.L.A., academic year 1914--1915, vol. LXXIV, Part II (Venice, Ferrari, 1915), reproduced in Studi di Statistica metodologica, Milan, Dott. A. Giuffrè, 1948, p. 79 et seq.]
+
+In Fig. (3) the values $S_A/2A$ and $S_M/2A$ are given respectively by the segments $AA'$ and $MG$.
+
+In Fig. (3) it is further observed that the concentration curve intersects the axis $CG$ at the point $H$ with coordinates $p_h,q_h$, for which
+[10] q_h=1-p_h.
+At that point (7) takes the value
+[11] \frac{S_{x_h}}{2A}=\bigl(g(p_h)+1\bigr)\left(p_h-\frac12\right)=\left(\frac{x_h}{A}+1\right)\left(p_h-\frac12\right)
+and, solving for $p_h$,
+[12] p_h=\frac12\left(\frac{S_{x_h}}{x_h+A}+1\right).
+Thus, if in studying the asymmetry of the concentration curve the immobility of point $H$ is imposed as a condition, that condition will be satisfied provided the ratio $S_{x_h}/(x_h+A)$ remains constant.
+
+=== 435 ===
+3. To study the orthogonal asymmetry of a concentration curve, one is naturally led to give that curve an orientation different from the usual one, bringing the line of equal distribution onto the axis of abscissas, as shown in Fig. (1). [C. Gini, Memorie di metodologia statistica, vol. I, Rome, 1955, p. 662.] Let us examine more closely the significance of this representation.
+
+Take a general point $G_1$ on the line of equal distribution $OB$, and draw from $G_1$ the segment $G_1C_1$ perpendicular to $OB$. Denoting by $H_1$ the intersection of the segment $G_1C_1$ with the concentration curve, and letting $p_1$ and $q_1$ be the coordinates of $H_1$, we have
+[13] p_1+q_1=OC_1=\sqrt2\,OG_1,
+whence
+[14] OG_1=(p_1+q_1)/\sqrt2.
+On the other hand, since
+[15] p_1-q_1=H_1H_1'=\sqrt2\,H_1G_1,
+we find
+[16] H_1G_1=(p_1-q_1)/\sqrt2.
+Thus it can be concluded that the representation in Fig. (1) is equivalent to plotting the values of $(p+q)/\sqrt2$ on the axis of abscissas and the values of $(p-q)/\sqrt2$ on the axis of ordinates.
+
+This property of the concentration curve is very important because it will make it possible to solve the problem of finding an index of mathematical asymmetry of the concentration curve.
+
+4. Having said this, we proceed to consider the various forms of the concentration curve.
+
+A concentration curve can be symmetric and/or asymmetric. Two classes of problems thus arise: 1) to define what is meant by asymmetry of a concentration curve and, in general, of a statistical distribution; 2) to measure that asymmetry, if this is possible.
+
+=== 436-439 ===
+We do not wish to enter here into a lengthy discussion of the concept of asymmetry, which will find its place in another work, but we cannot fail to emphasise the desirability of replacing the expression “measures of asymmetry'' by the expressions “indices of asymmetry'' or “indications of asymmetry.''
+
+The question is not merely formal. The fact is that the indices of asymmetry constructed so far do not succeed in capturing all the essential features of the concept of asymmetry, but only particular aspects of it. We can therefore assert that, at present, asymmetry cannot be regarded as a magnitude, that is, a quantity susceptible of measurement.
+
+From the concept of asymmetry follow the concepts of mathematical asymmetry, statistical asymmetry, and decentering, which capture only particular aspects of asymmetry.
+
+According to Gini, [C. Gini, “Asimmetria e Anormalità delle distribuzioni statistiche,'' Metron, vol. XVI, nos. 1--2, 1951, p. 9.] a distribution possesses mathematical symmetry when the index of dissimilarity between positive and negative deviations, taken in absolute value, from the median is zero. If this index of dissimilarity is greater than zero, the distribution is mathematically asymmetric.
+
+According to Bonferroni, Vianelli, De Vergottini, [E. Bonferroni, Elementi di Statistica generale, Turin, Litografia Gili, 1933. S. Vianelli, “L'asimmetria statistica nella dinamica economica di alcune aziende agrarie,'' Annali dell'osservatorio di Economia Agraria per l'Emilia, year XVII, no. 19, 1939, p. 17 et seq. M. De Vergottini, “Sull'asimmetria,'' Statistica, year IX, no. 4, October--December 1949, p. 506.] and other authors, a distribution possesses mathematical symmetry when the variability of the centres of symmetry is zero. When those centres exhibit variability, the distribution is mathematically asymmetric.
+
+For the moment we accept both of these definitions of mathematical symmetry and asymmetry, and reserve for another work the task of modifying or suitably replacing them.
+
+According to De Vergottini, [M. De Vergottini, op. cit., p. 520.] a distribution possesses statistical symmetry when there is perfect compensation between certain statistical constants relating to the right and left parts of the distribution. If such compensation does not exist or is incomplete, the distribution will be statistically asymmetric. “In other words,'' De Vergottini observes, “whereas in mathematical symmetry the equilibrium of the group is obtained through $n/2$ individual equilibria, if $n$ is even (that is, the centre of symmetry is the same for all pairs of values equidistant from the median), in statistical symmetry the equilibrium of the group may occur even when individual imbalances exist, provided that these imbalances compensate for one another. Thus, in reality, whereas in mathematical symmetry the equilibrium of the group is complete, because it exists both in the group and in the individual cases, in statistical symmetry it may be incomplete, insofar as it may occur only in the group and not in the individual cases.''
+
+It follows that, from a substantive point of view, the concept of mathematical symmetry includes that of statistical symmetry.
+
+What has been said for statistical distributions can be said, mutatis mutandis, for concentration curves. In place of the density function $y=f(x)$, one will consider the concentration function $v=c(z)$, where $z=(p+q)/\sqrt2$ and $v=(p-q)/\sqrt2$ are the two variables of the concentration curve when it is oriented as indicated in Fig. (1).
+
+The concepts of mathematical symmetry and statistical symmetry are distinct from the concept of centering already introduced by us in the study of the symmetry of statistical distributions.
+
+In that study we defined a distribution as centered when its gradation curve passes through the centre of symmetry; we defined it as decentered otherwise. We then said that the decentering is all the greater, the greater the “deviation'' of the gradation curve from its centre of symmetry.
+
+Turning to concentration curves, and following Gini [C. Gini, Memorie di metodologia statistica, op. cit., pp. 694--695.] in calling concentration curves that reach their maximum height on the median ordinate culminating curves, we define the culminating curves as centered.
+
+For such curves necessarily $p_a=p_h$, point $A$ coinciding with point $H$.
+
+It can now be observed that a concentration curve that possesses mathematical symmetry has its culmination at the median point. Consequently a concentration curve possessing mathematical symmetry is also centered.
+
+It is easy to understand that the proposition is not reversible. Indeed, a centered concentration curve is not necessarily symmetric, since centering is a necessary but not sufficient condition. It follows that the concept of mathematical symmetry also includes that of centering.
+
+Finally, a concentration curve may or may not be centered independently of its condition of statistical symmetry or asymmetry, the two concepts being essentially different.
+
+For the three concepts of asymmetry considered, as opposed to those of symmetry, a distinction may be made between right, or positive, asymmetry and left, or negative, asymmetry. Mathematical asymmetry may finally be understood without regard to sign: in this case one speaks of absolute mathematical asymmetry.
+
+As stated, the concept of symmetry considered here in relation to concentration curves (possible symmetry with respect to the axis $CG$ of the line of equal distribution) is also applicable to the other distribution curves: for a frequency curve, one may consider possible symmetry with respect to the “mean ordinate''; [According to Gini, with respect to the “median ordinate'': C. Gini, op. cit., p. 695.] for a gradation curve, possible symmetry with respect to the “centre of symmetry'' of the curve itself. [According to Gini, with respect to the “median point'': C. Gini, op. cit., p. 695.]
+
+Having said this, it should be borne in mind that all distributions which, represented graphically, give rise to symmetric frequency or gradation curves, that is, curves possessing orthogonal symmetry, give rise to asymmetric concentration curves possessing oblique symmetry; [V. Castellano, “Sulle relazioni tra curve di frequenza e curve di concentrazione e sui rapporti di concentrazione corrispondenti a determinate distribuzioni,'' Metron, vol. X, no. 4, 1933, p. 44.] conversely, all distributions which, represented graphically, give rise to symmetric concentration curves, that is, curves possessing orthogonal symmetry, give rise to asymmetric frequency and gradation curves.
+
+We shall begin the study of the orthogonal symmetry (asymmetry) of the concentration curve with decentering.
+Figure 1. New orientation of the concentration curve.
+
+Figure 2. Forms of the concentration curve.
+
+=== 440-441 ===
+Decentering
+ How the lengths of certain segments can provide indices of decentering of the concentration curve.
+
+1. We saw in the preceding chapter that concentration curves are called centered when they reach their maximum height on the median ordinate (e.g., curves 1 and 2 in Fig. (2)); they are called decentered otherwise (e.g., curves 3 and 4 in Fig. (2)).
+
+Decentered curves can be distinguished as rightward and leftward, [C. Gini, op. cit., p. 694.] according to whether point $A$ of the concentration curve lies to the right or to the left of point $H$ belonging to the axis $CG$ (e.g., curves 3 and 4 in Fig. (2)). One may also speak of rightward or positive decentering and leftward or negative decentering. For the purposes of constructing certain indices of decentering of the concentration curve, the further distinction proposed by Gini between sub-rightward and super-rightward, and between sub-leftward and super-leftward curves, is of no relevance to us.
+
+Figure 3. Mean absolute deviation and concentration curve.
+Consider now Fig. (3). In it, point $A$ is the point of tangency to the concentration curve of the line $D'S'$ parallel to the line $OB$ of equal distribution. Its coordinates are
+[17] p_a=\int_{c_1}^{A}f(x)\,\dd x,
+[18] q_a=c(p_a)=\frac{1}{A}\int_{c_1}^{A}xf(x)\,\dd x=\int_0^{p_a}g(p)\,\dd p,
+which represent, respectively, the fraction of cases whose magnitude does not exceed the mean, relative to the total number of cases, and the fraction of the total amount of the variable possessed by them, relative to the overall amount of the variable.
+
+The position of point $A$ with respect to the axis $CG$ provides the criterion for constructing an index of decentering of the concentration curve.
+In order to make clearer the graphs that we shall present below, we deliberately omit the concentration curves, drawing only triangles of the type $OAB$, bearing in mind that point $A$ is the point of tangency to the concentration curve of the line $D'S'$ parallel to the line of equal distribution.
+
+Consider Fig. (4). Let $OAB$ represent a decentered, that is, non-culminating, concentration curve, since $A$ does not coincide with $H$. If $A$ coincided with $H$, the curve would evidently be centered and we would have (see paragraph 4 of the preceding chapter) $p_a=p_h$, and hence
+[19] q_a=1-p_a,
+that is, $p_a+q_a=1$, which represents the centering condition of the concentration curve.
+
+=== 442-443 ===
+Figure 4. The decentering indices $₁S'$ and $₁S'_{S_A}$.
+
+A decentering index will then be given by the difference between the empirical sum and the theoretical sum, which would be obtained in the case of perfect centering, of the coordinates of point $A$. Calling this index $₁S'$, we shall have
+[20] ₁S'=p_a+q_a-1.
+The same index can be obtained by bearing in mind that decentering is all the greater, for a given $p_a=OP_a$, the greater the difference
+[21] AH'=AP_a-H'P_a=q_a-(1-p_a)=q_a+p_a-1,
+and, for a given $q_a=AP_a$, the greater the difference
+[22] AH''=OP_a-OP''=p_a-(1-q_a)=p_a+q_a-1.
+Thus the difference $₁S'=p_a+q_a-1$ is undoubtedly an index of decentering of the concentration curve.
+
+Bearing in mind that
+[23] H_0A=\frac12\sqrt{(AH')^2+(AH'')^2}=\frac12\sqrt{2\,₁S'^{\,2}}=\frac{1}{\sqrt2}₁S',
+we obtain
+[24] ₁S'=\sqrt2\,H_0A,
+that is, the directed segment $\overrightarrow{H_0A}$ directly provides the magnitude and direction of the decentering of the concentration curve.
+
+There will be maximum positive (or rightward) decentering when $A$ tends to point $B$. In this case $\overrightarrow{H_0A}=GB=\sqrt2/2$, and hence $₁S'=\sqrt2\sqrt2/2=1$.
+
+There will be zero decentering, that is, the concentration curve will be centered, when point $A$ belongs to the axis $CG$. In this case $H_0A=0$ and hence $S'=0$.
+
+There will be maximum negative (or leftward) decentering when point $A$ tends to point $O$. In this case the directed segment is $-\sqrt2/2$, and hence $₁S'=-\sqrt2\sqrt2/2=-1$.
+
+There will be intermediate positive or negative decentering in all other cases.
+
+=== 444-445 ===
+The range of variation of $₁S'$ can also be determined by bearing in mind that:
+
+• when $A\to B$, $p_a\to1$ and $q_a\to1$, so that $₁S'=1+1-1=1$;
+• when $A$ belongs to the axis $CG$, $p_a+q_a=1$, so that $₁S'=1-1=0$;
+• when $A\to O$, $p_a\to0$ and $q_a\to0$, so that $₁S'=0-1=-1$.
+
+In every case, therefore, $₁S'$ lies between $-1$ and $+1$ or, at most, equals these two values. It is thus a relative decentering index, since it is not accompanied by a unit of measurement.
+
+2. The expression for $₁S'$ may also be written as follows:
+[25] ₁S'=p_a+q_a-1=2(p_a-p_0)=2(q_a-q_0),
+where $p_0$ and $q_0$ are the coordinates of point $H_0$ (see Fig. (4)).
+
+It can easily be observed that these coordinates depend exclusively on the value of the mean absolute deviation from the arithmetic mean. Indeed,
+[26] \begin{aligned}p_0&=\frac12+\frac12\frac{S_A}{2A}=\frac12\left(1+\frac{S_A}{2A}\right),\\ q_0&=1-p_0=1-\frac12-\frac12\frac{S_A}{2A}=\frac12\left(1-\frac{S_A}{2A}\right).\end{aligned}
+Substituting these values in (25), we obtain
+[27] ₁S'=\begin{cases}2(p_a-p_0)=2p_a-\left(1+\dfrac{S_A}{2A}\right)=\dfrac{2A(2p_a-1)-S_A}{2A},\\[1ex]2(q_a-q_0)=2q_a-\left(1-\dfrac{S_A}{2A}\right)=\dfrac{2A(2q_a-1)+S_A}{2A}.\end{cases}
+It follows that the expressions
+[28] ₁S=\begin{cases}2A(2p_a-1)-S_A,\\2A(2q_a-1)+S_A,\end{cases}
+can be taken as positive or negative absolute decentering indices of the concentration curve.
+
+Finally, observing that in (27) the denominator $2A$ is the absolute maximum of the numerator, and bearing in mind (28), we may conclude that
+[29] ₁S'=\frac{₁S}{\max₁S},
+that is, the relative decentering index $₁S'$ is equal to the absolute index $₁S$ referred to its maximum.
+
+3. Consider Fig. (4) again. Let $OAB$ represent a decentered concentration curve. Draw from $A$ the line $D'S'$ parallel to the line of equal distribution. Then construct the other three concentration curves $OH_0B$, $OD'B$, and $OS'B$.
+
+Evidently these four curves are unequally decentered, but they have this common characteristic: their mean absolute deviations from the arithmetic mean are equal, since
+[30] AA'=H_0H_0'=D'B=S'I=\frac{S_A}{2A}.
+It is evident that, among all concentration curves having their vertex on the line $D'S'$, the one having the greatest rightward decentering is $OD'B$, the one having the greatest leftward decentering is $OS'B$, and the one having zero decentering is $OH_0B$. Therefore rightward, or positive (leftward, or negative), decentering will be all the greater the closer point $A$ comes to point $D'$ ($S'$), that is, the larger the segment $H_0A$.
+
+=== 446-447 ===
+The problem then arises of constructing a decentering index varying between $-1$ and $+1$ for those concentration curves that have equal mean absolute deviations from the arithmetic mean. Denoting this index by $₁S'_{S_A}$, it may be expressed by the ratio
+[31] ₁S'_{S_A}=\frac{H_0A}{H_0D'}=\frac{H_0A}{H_0S'},
+since $H_0D'=H_0S'$.
+
+We saw in paragraph 1 that the segment $H_0A$ directly provides the magnitude and sign of the decentering of the concentration curve, since (see formula (24))
+[32] ₁S'=\sqrt2\,H_0A.
+When the condition of invariance of $S_A$ is imposed, the maximum value assumed by this index is
+[33] \sqrt2\,H_0D'=\sqrt2\,H_0S'=\sqrt2\frac{1}{\sqrt2}\left(1-\frac{S_A}{2A}\right)=1-\frac{S_A}{2A},
+or also (see formula (23))
+[34] \sqrt2\,H_0D'=\sqrt2\,H_0S'=2q_0=2(1-p_0).
+Comparing (32) and (33) with (31), we cannot fail to agree that
+[35] ₁S'_{S_A}=\frac{H_0A}{H_0D'}=\frac{2H_0A}{2H_0D'}=\frac{₁S'}{\dfrac{2A-S_A}{2A}},
+where $(2A-S_A)/2A$ is the relative or conditional maximum of $₁S'$.
+
+On the other hand, since by (27)
+[36] ₁S'=\begin{cases}2(p_a-p_0)=\dfrac{2A(2p_a-1)-S_A}{2A},\\[1ex]2(q_a-q_0)=\dfrac{2A(2q_a-1)+S_A}{2A},\end{cases}
+one may argue that
+[37] ₁S'_{S_A}=\begin{cases}\dfrac{p_a-p_0}{1-p_0}=\dfrac{2A(2p_a-1)-S_A}{2A-S_A},\\[1ex]\dfrac{q_a-q_0}{q_0}=\dfrac{2A(2q_a-1)+S_A}{2A-S_A}.\end{cases}
+Finally, observing that in (37) the denominator $2A-S_A$, which we may more simply denote by $₁S_{S_A}$, is the relative or conditional maximum of the numerator, and bearing in mind (28), we may conclude that
+[38] ₁S'_{S_A}=\frac{₁S}{₁S_{S_A}},
+that is, the conditional relative decentering index $₁S'_{S_A}$ is equal to the absolute index $₁S$ referred to its conditional maximum.
+
+4. We have seen (cf. formulas (31) and (32)) that
+[39] ₁S'_{S_A}=\frac{H_0A}{H_0D'},\qquad ₁S'=\sqrt2\,H_0A.
+Bearing in mind that $OC=BC=\sqrt2\,GC=1$, we may write
+[40] ₁S'=\frac{\sqrt2\,H_0A}{\sqrt2\,GC}=\frac{H_0A}{GC}.
+Consider Fig. (4) again. Starting from point $G$, draw on the line $OB$ the segment $GE=H_0A$. Take along the ray $CG$, starting from $C$, the segment $CG'=CB=1$, and draw from $G'$ the line $O'B'$ parallel to the line of equal distribution. Joining $E$ and $A$ to $C$, let the rays $CE$ and $CA$ intersect the line $O'B'$ at points $E'$ and $F'$, respectively.
+
+Denoting by $\gamma$ and $\delta$, respectively, the angles $\angle ECG=\angle E'CG'$ and $\angle FCG=\angle F'CG'$, we have
+[41] \tan\gamma=\frac{EG}{CG}=\frac{H_0A}{CG}=\frac{E'G'}{CG'}=E'G'=₁S',
+[42] \tan\delta=\frac{FG}{CG}=\frac{H_0A}{H_0C}=\frac{F'G'}{CG'}=F'G'=₁S'_{S_A},
+since by construction $CG'=1$. Consequently the lengths of the directed segments $G'E'$ and $G'F'$ directly provide the simple relative decentering index $₁S'$ and the conditional relative index $₁S'_{S_A}$ of the concentration curve.
+
+=== 448-449 ===
+Multiplying the lengths of these segments, $₁S'$ and $₁S'_{S_A}$, by $2A$ and by $2A-S_A$, respectively, we evidently obtain the absolute decentering index
+[43] ₁S=\begin{cases}2A\,₁S',\\ (2A-S_A)\,₁S'_{S_A}.\end{cases}
+
+5. Another decentering index can be constructed by bearing in mind the position of point $A$ with respect to the two axes $OC$ and $BC$.
+
+In the graphs that follow we make the simplification already made in Fig. (3), that is, we omit the concentration curves, replacing them with triangles of the type $OAB$, bearing in mind that point $A$ is the point of tangency to the concentration curve of the line $D'S'$ parallel to the line of equal distribution.
+
+Consider now Fig. (5). The rightward decentering of the concentration curve is all the stronger the closer point $A\equiv D$ approaches point $B$. Therefore, if point $A$ lies along segment $BC$, decentering is all the greater the larger the segment $DC=d$.
+
+An index of decentering for curves of this shape can be expressed by the ratio
+[44] \frac{DC}{BC}=\frac{d}{1}=d,
+since $BC=1$. Thus the length of $DC$ directly provides the decentering index.
+Figure 5. The rightward decentering index $d$.
+Consider now Fig. (6). The leftward decentering of the concentration curve is all the stronger the closer point $A\equiv S$ approaches point $O$. Therefore, if point $A$ lies along segment $OC$, decentering is all the greater the larger the segment $SC=s$.
+
+An index of decentering for curves of this shape can be expressed by the ratio
+[45] \frac{SC}{OC}=\frac{s}{1}=s,
+since $OC=1$. Thus the length of $SC$ directly provides the decentering index.
+Figure 6. The leftward decentering index $s$.
+
+=== 450-452 ===
+Consider now Fig. (7). Let point $D$ be held fixed while point $S$ is moved from position $C$ to position $S_1$. Segments $BC$, $BS$, and $BS_1$ intersect segment $OD$ at points $A_2\equiv D$, $A$, and $A_1$, respectively. We thus obtain the concentration curves $OA_2B$, $OAB$, and $OA_1B$.
+
+The problem thus arises of measuring the decentering of these concentration curves, which have the common characteristic of the same mean of the magnitudes below the arithmetic mean.
+
+We have already observed that the decentering of $OA_2B$ is given by $DC=d$. It is then evident that curve $OA_1B$ is not decentered, that is, for it decentering is zero. It follows that the decentering of curve $OAB$ must lie between 0 and $d$. Calling the magnitude of this decentering $₂S'$, we must therefore have
+[46] 0<₂S'<d.
+An index satisfying this condition is the following:
+[47] ₂S'=d-s.
+Figure 7. The decentering index $₂S'$ (positive case).
+This index is valid not only for rightward, or positive, decentering (Fig. (7)), but also for leftward, or negative, decentering (Fig. (8)). Indeed, it can be observed that:
+
+• There is zero decentering when $d=s$ (curves $OA_1B$ in Figs. (7) and (8)).
+• The absolute maximum of rightward (or positive) decentering, equal to 1, occurs when $d$ assumes its maximum value of 1 and $s$ its minimum value of 0 (curve $OA_2B$ of Fig. (7) when point $A_2$ tends to point $B$).
+• The absolute maximum of leftward (or negative) decentering, equal to $-1$, occurs when $d$ assumes its minimum value of 0 and $s$ its maximum value of 1 (curve $OA_2B$ of Fig. (8) when point $A_2$ tends to point $O$).
+• The relative (or conditional) maximum of rightward (or positive) decentering, equal to $d$, occurs when $d$ assumes a value between 0 and 1 and $s$ assumes its minimum value of 0 (curve $OA_2B$ of Fig. (7)).
+• The relative (or conditional) maximum of leftward (or negative) decentering, equal to $-s$, occurs when $s$ assumes a value between 0 and 1 and $d$ assumes its minimum value of 0 (curve $OA_2B$ of Fig. (8)).
+• There is rightward (or positive) decentering less than $d$ when $s$ assumes values between 0 and $d$, excluding the endpoints (curve $OAB$ of Fig. (7)).
+• There is leftward (or negative) decentering with absolute value less than $s$ when $d$ assumes values between 0 and $s$, excluding the endpoints (curve $OAB$ of Fig. (8)).
+
+Figure 8. The decentering index $₂S'$ (negative case).
+
+6. We have seen that an index of decentering of the concentration curve is provided by the difference
+[48] ₂S'=d-s=DC-SC,
+since, as already observed, $BC=OC=1$.
+
+Take now on the lines $BC$ of Fig. (7) and $OC$ of Fig. (8), respectively, the segments $S''C=SC$ and $D''C=DC$.
+
+In Fig. (7) we have
+[49] ₂S'=DC-SC=DC-S''C=DS'',
+and in Fig. (8) we have
+[50] ₂S'=DC-SC=D''C-SC=-SD'',
+that is, the lengths of the segments $DS''$ and $SD''$ directly provide the index of positive and negative decentering of the concentration curves.
+
+7. From Fig. (7) it is observed that
+[51] \frac{AP}{OP}=\frac{DC}{OC}=\tan\alpha,
+[52] \frac{AQ}{BQ}=\frac{SC}{BC}=\tan\beta,
+therefore
+[53] \frac{q_a}{p_a}=d=\tan\alpha,
+[54] \frac{1-p_a}{1-q_a}=s=\tan\beta,
+and hence
+[55] ₂S'=d-s=\frac{q_a}{p_a}-\frac{1-p_a}{1-q_a}.
+
+=== 453 ===
+Bearing in mind that $q_a$ is equal to (see formula (18))
+[56] q_a=c(p_a)=\int_0^{p_a}g(p)\,\dd p,
+we have
+[57] \frac{q_a}{p_a}=\frac{\displaystyle\int_0^{p_a}g(p)\,\dd p}{p_a},
+[58] \frac{1-q_a}{1-p_a}=\frac{1-\displaystyle\int_0^{p_a}g(p)\,\dd p}{1-p_a}=\frac{\displaystyle\int_{p_a}^{1}g(p)\,\dd p}{1-p_a},
+and multiplying numerator and denominator by $A$ yields
+[59] \frac{q_a}{p_a}=\frac{\displaystyle\int_0^{p_a}Ag(p)\,\dd p}{p_a}\cdot\frac{1}{A}=\frac{A_s}{A},
+[60] \frac{1-q_a}{1-p_a}=\frac{\displaystyle\int_{p_a}^1Ag(p)\,\dd p}{1-p_a}\cdot\frac{1}{A}=\frac{A_d}{A},
+where $A_s$ and $A_d$ are respectively the arithmetic means of the magnitudes below and above the arithmetic mean $A$.
+
+It follows that
+[61] ₂S'=\frac{A_s}{A}-\frac{A}{A_d},
+which vanishes when $A_s/A=A/A_d$, that is, when the arithmetic mean is the mean proportional between the means of the magnitudes respectively below and above the mean itself. In this case we have $A_sA_d=A^2$, whence
+[62] G=\sqrt{A_sA_d}=A,
+where $G$ is the geometric mean of $A_s$ and $A_d$.
+
+=== 454 ===
+It can therefore be concluded that the necessary and sufficient condition for a concentration curve to be centered is that the geometric mean $G$ of the arithmetic means of the magnitudes respectively below and above the arithmetic mean $A$ be equal to the arithmetic mean of all the magnitudes.
+
+Equation (61) may also be written as follows:
+[63] ₂S'=\frac{A_s-\dfrac{A^2}{A_d}}{A},
+which thus makes it possible to define, by the difference
+[64] ₂S = A_s-\frac{A^2}{A_d}=\frac{A_sA_d-A^2}{A_d},
+the absolute decentering index of the concentration curve.
+
+This index has, as can easily be observed, the same units of measurement as the variable considered.
+
+Finally, (61) may also be written in the following way:
+[65] ₂S'=\frac{A_sA_d-A^2}{AA_d}=\frac{G^2-A^2}{AA_d},
+which thus makes it possible to define, by the difference
+[66] \pm\idx{2'}^{\,2}=A_sA_d-A^2=G^2-A^2,
+another absolute decentering index of the concentration curve.
+
+If we wish to give this latter index the same units of measurement as the variable considered, instead of the simple difference $A_sA_d-A^2=G^2-A^2$ we may adopt the square root of the absolute value of that difference, assigning it by convention the same sign:
+[67] \idx{2'}=\pm\sqrt{\lvert A_sA_d-A^2\rvert}=\pm\sqrt{\lvert G^2-A^2\rvert}.
+
+=== 455 ===
+It will thus be possible to define a new relative decentering index, which will therefore take the form
+[68] \idx{2'}'=\pm\sqrt{\frac{A_sA_d-A^2}{AA_d}}=\pm\sqrt{\frac{G^2-A^2}{AA_d}}.
+
+8. Consider now Fig. (9). Let $OAB$ represent a decentered concentration curve. Draw from $A$ the line $D'S'$ parallel to the line of equal distribution. Then construct the other two concentration curves $OH_0B$ and $OD'B$.
+
+Evidently these three concentration curves are unequally decentered, but they have the common characteristic of equality of the mean absolute deviations from the arithmetic mean, since
+[69] AA'=H_0H_0'=D'B=\frac{S_A}{2A}.
+Calculating the decentering index $₂S'$ for the curves considered, we obtain
+[70] \begin{array}{ll} for OH_0B&₂S'=0,\\[0.7ex] for OAB&₂S'=DS''=\dfrac{A_s}{A}-\dfrac{A}{A_d},\\[1.3ex] for OD'B&₂S'=D'C=1-\dfrac{S_A}{2A},\end{array}
+where $D'C=1-S_A/2A$ represents the maximum value that the index $₂S'$ can assume when invariance of $S_A$ is imposed as a condition.
+
+Wishing to construct a decentering index that varies between $-1$ and $+1$ for those concentration curves that have equal mean absolute deviations from the arithmetic mean, we may use the ratio
+[71] ₂S'_{S_A}=\frac{DS''}{D'C}=\frac{\dfrac{A_s}{A}-\dfrac{A}{A_d}}{1-\dfrac{S_A}{2A}},
+where $D'C=1-S_A/2A$ represents the relative or conditional maximum of $DS''=A_s/A-A/A_d$.
+
+=== 456 ===
+The expression for $₂S'_{S_A}$ may also be written in the following way:
+[72] ₂S'_{S_A}=\frac{\dfrac{A_sA_d-A^2}{A_d}}{A-\dfrac{S_A}{2}},
+and observing that
+[73] \frac{A_sA_d-A^2}{A_d}=₂S,
+putting
+[74] A-\frac{S_A}{2}=₂S_{S_A},
+we obtain
+[75] ₂S'_{S_A}=\frac{₂S}{₂S_{S_A}}=\frac{\dfrac{A_sA_d-A^2}{A_d}}{A-\dfrac{S_A}{2}}=\frac{A_sA_d-A^2}{A_d\left(A-\dfrac{S_A}{2}\right)},
+where, $₂S_{S_A}$ being the relative or conditional maximum of $₂S$, $₂S'_{S_A}$ then takes on the meaning of a positive or negative conditional relative decentering index of the concentration curve.
+
+9. Let us summarise the results obtained with the following formulas. For the first category of indices we have:
+
+Absolute index:
+[76] ₁S=\begin{cases}2A(2p_a-1)-S_A,\\2A(2q_a-1)+S_A.\end{cases}
+Absolute maximum of $₁S$:
+[77] \max₁S=2A.
+Conditional maximum of $₁S$:
+[78] ₁S_{S_A}=2A-S_A.
+Relative index:
+[79] ₁S'=\frac{₁S}{\max₁S}=\begin{cases}\dfrac{2A(2p_a-1)-S_A}{2A},\\[1ex]\dfrac{2A(2q_a-1)+S_A}{2A}.\end{cases}
+Conditional relative index:
+[80] ₁S'_{S_A}=\frac{₁S}{₁S_{S_A}}=\begin{cases}\dfrac{2A(2p_a-1)-S_A}{2A-S_A},\\[1ex]\dfrac{2A(2q_a-1)+S_A}{2A-S_A}.\end{cases}
+
+=== 457 ===
+All these indices are derived from the fundamental index
+[81] ₁S'=p_a+q_a-1.
+For the second category of indices we have:
+
+Absolute index:
+[82] ₂S=\frac{A_sA_d-A^2}{A_d}.
+Absolute maximum of $₂S$:
+[83] \max₂S=A.
+Conditional maximum of $₂S$:
+[84] ₂S_{S_A}=A-\frac{S_A}{2}.
+Relative index:
+[85] ₂S'=\frac{₂S}{\max₂S}=\frac{A_sA_d-A^2}{A_dA}.
+Conditional relative index:
+[86] ₂S'_{S_A}=\frac{₂S}{₂S_{S_A}}=\frac{A_sA_d-A^2}{A_d\left(A-\dfrac{S_A}{2}\right)}.
+All these indices are derived from the fundamental index
+[87] ₂S'=\frac{q_a}{p_a}-\frac{1-p_a}{1-q_a}.
+
+10. Since the concentration curve is generally used to study economic phenomena, the indices described in the preceding pages undoubtedly acquire an economic significance in the light of concrete economic investigations.
+
+Thus, for example, if the variable under consideration is income, one may say that the concentration curve of incomes is centered when the fraction of income recipients with incomes not exceeding the mean is equal to the fraction of income possessed by the fraction of income recipients with incomes above the mean; or also when the mean income, besides being a weighted arithmetic mean, is equal to the simple geometric mean of the mean incomes of the partial distributions. [Indeed, by definition we have said that a concentration curve is centered when $₁S'=p_a+q_a-1=0$, or when $₂S'=A_s/A-A/A_d=0$, and this occurs when $p_a=1-q_a$ and $A=\sqrt{A_sA_d}$.]
+
+=== 458 ===
+From the dynamic point of view, with the variability and concentration of the variable remaining unchanged, a positive change in the decentering index signifies a relative improvement in the situation of the better-off, with a decrease in their number, and a relative improvement in the situation of the less well-off, with an increase in their number. A negative change in the index naturally has the opposite meaning.
+
+From the point of view of the equal distribution of wealth, it seems to us that, ceteris paribus, a high positive decentering of the concentration curve is preferable, provided that the narrow class of the better-off does not exercise a predominant economic and political power over the whole community such as to cause an increase in inequality.
+
+Similarly, it seems to us that a concentration curve with high negative decentering (as compared with a centered curve) is preferable, provided that the narrow class of the less well-off is suitably assisted by forms of social provision that make it possible to reduce inequality.
+
+In any case, only concrete socioeconomic investigations will be able to substantiate such hypotheses.
+
+11. Let us see how to proceed in practice with the calculation of the decentering indices suggested in the preceding pages.
+
+Very often statistics directly provide the sum of the magnitudes for each frequency class: this makes it possible to identify easily certain points on the concentration curve.
+
+Indeed, letting $f_i$ and $S_i$ be respectively the frequency and the sum of the magnitudes of the $i$th class of any distribution, the general point of the concentration curve at the upper limit of the corresponding class is defined by the coordinates
+[88] p_i=\frac{\displaystyle\sum_{k=1}^{i}f_k}{\displaystyle\sum_{k=1}^{n}f_k},\qquad q_i=\frac{\displaystyle\sum_{k=1}^{i}S_k}{\displaystyle\sum_{k=1}^{n}S_k}.
+The calculation of the coordinates of point $A$ then presents no difficulty if it is assumed that, in a suitable neighbourhood of it, the concentration curve has a parabolic form.
+
+Indeed, having identified three consecutive points on the concentration curve in such a way as to be certain that point $A$ belongs to the arc of the parabola joining them, and calling
+[89] q=c_0+c_1p+c_2p^2
+
+=== 459 ===
+the equation of the arc, differentiating with respect to $p$ and equating to unity, we find
+[90] \frac{\dd q}{\dd p}=c_1+2c_2p=1,
+whence
+[91] p=p_a=\frac{1-c_1}{2c_2},
+which represents the abscissa of point $A$. The corresponding ordinate will be found from (89) by putting $p=p_a$.
+
+The parameters $c_0,c_1,c_2$ are defined by the solution of the system
+[92] \begin{cases}c_0+c_1p_1+c_2p_1^2=q_1,\\c_0+c_1p_2+c_2p_2^2=q_2,\\c_0+c_1p_3+c_2p_3^2=q_3,\end{cases}
+which gives
+[93]
+ c_0&=\frac{D_0}{D}=\frac{q_1p_2p_3(p_3-p_2)-q_2p_1p_3(p_3-p_1)+q_3p_1p_2(p_2-p_1)}{(p_3-p_2)(p_2-p_1)(p_3-p_1)},\\[1ex]
+ c_1&=\frac{D_1}{D}=\frac{(q_2-q_1)(p_3^2-p_1^2)-(q_3-q_1)(p_2^2-p_1^2)}{(p_3-p_2)(p_2-p_1)(p_3-p_1)},\\[1ex]
+ c_2&=\frac{D_2}{D}=\frac{(q_3-q_2)(p_2-p_1)-(q_2-q_1)(p_3-p_2)}{(p_3-p_2)(p_2-p_1)(p_3-p_1)},
+
+where $p_1,q_1$; $p_2,q_2$; $p_3,q_3$ are the coordinates of the consecutive points taken into consideration.
+
+Once the coordinates of point $A$ are known, the other characteristic constants of the distribution can be determined, namely,
+[94] S_A=2A(p_a-q_a),
+[95] A_s=A\frac{q_a}{p_a},
+[96] A_d=A\frac{1-q_a}{1-p_a},
+
+=== 460-461 ===
+and all the decentering indices summarised in paragraph 9 of this chapter.
+
+12. Let us apply decentering to the data relating to the second annual declaration of incomes liable to the supplementary tax. [Ministry of Finance, Dati statistici relativi alla II dichiarazione annuale dei redditi, March 1952.]
+
+The fiscal statistics provide, for the total national distribution and for the partial regional distributions, the aggregate incomes for each frequency class. This makes it possible, as observed in the preceding paragraph, to identify easily the three points of the concentration curve necessary for calculating the coordinates of point $A$.
+
+The first three columns of Table (1) give the national data of the statistics in question. The subsequent columns, on the other hand, give all the operations necessary for calculating the parameters $c_0,c_1,c_2$.
+
+The following values were found:
+\[
+ c_0=0.0256;\qquad c_1=0.1667;\qquad c_2=0.6026,
+\]
+so that (see formula (91))
+\[
+ p_a=\frac{1-0.1667}{2\cdot0.6026}=0.6914,\qquad p_a^2=0.4780,
+\]
+and
+\[
+ q_a=0.0256+0.1667\cdot0.6914+0.6026\cdot0.4780=0.4288.
+\]
+Once the coordinates of point $A$ and the arithmetic mean of the distribution are known (see Table (1)), the other characteristic constants of the distribution can readily be determined by means of (94), (95), and (96). We find
+
+ S_A &= 2\cdot843.418(0.6914-0.4288)=442.963, &\frac{S_A}{2A}&=0.2626,
+ A_s &=843.418\frac{0.4288}{0.6914}=523.088, &\frac{A_s}{A}&=0.6202,
+ A_d &=843.418\frac{1-0.4288}{1-0.6914}=1{,}561.082, &\frac{A_d}{A}&=1.8509.
+
+Number of declarations liable to the supplementary tax and amount of income distributed by value classes. National data relating to the second annual declaration of incomes, March 1952.
+
+Value class | No. of | Total income | $\sum_{k=1}^i f_k$ | $\sum_{k=1}^i S_k$ | $p_i$ | $q_i$ | $p_i^2$
+(thousand lire)& declarations $f_i$ | $S_i$ (thousand lire) &&&&&
+(1)&(2)&(3)&(4)&(5)&(6)&(7)&(8)
+
+240--500 | 376,252 | 142,559,296 | 376,252 | 142,559,296 | 0.3308 | 0.1486 | 0.1094
+500--750 | 317,931 | 196,799,477 | 694,183 | 339,358,773 | 0.6102 | 0.3537 | 0.3723
+750--1,000 | 206,653 | 176,265,502 | 900,836 | 515,624,275 | 0.7919 | 0.5377 | 0.6271
+1,000--2,000 | 188,513 | 249,361,488 | 1,089,349 | 764,985,763 | 0.9576 | 0.7973 | ---
+2,000--5,000 | 40,510 | 114,573,199 | 1,129,859 | 879,558,962 | 0.9932 | 0.9168 | ---
+5,000--10,000 | 5,661 | 37,918,778 | 1,135,520 | 917,477,740 | 0.9982 | 0.9563 | ---
+10,000--50,000 | 1,918 | 32,729,423 | 1,137,438 | 950,207,163 | 0.9999 | 0.9904 | ---
+50,000--100,000 | 76 | 5,227,894 | 1,137,514 | 955,435,057 | 0.99998 | 0.9958 | ---
+100,000--200,000 | 11 | 1,538,091 | 1,137,525 | 956,973,148 | 0.99999 | 0.9974 | ---
+200,000--500,000 | 7 | 1,866,929 | 1,137,532 | 958,840,077 | 0.99999 | 0.9994 | ---
+500,000 and over | 1 | 576,100 | 1,137,533 | 959,416,177 | 1.00000 | 1.0000 | ---
+
+Total | 1,137,533 | 959,416,177 &&&&&
+
+Calculation accompanying Table (1). As in the original table, the differences and products used for the interpolation are:
+
+$p_2-p_1$&0.2794&$p_2p_1$&0.2018&$q_3$&0.5377&0.0303
+$p_3-p_1$&0.4611&$p_3p_1$&0.2619&$q_2$&0.3537&0.0427
+$p_3-p_2$&0.1817&$p_3p_2$&0.4832&$q_1$&0.1486&0.0130
+$q_2-q_1$&0.2051&&&&&
+$q_3-q_1$&0.3891&&&&&
+$q_3-q_2$&0.1840&&&&&
+$p_2^2-p_1^2$&0.2629&&&&&
+$p_3^2-p_1^2$&0.5177&&&&&
+
+A&=\frac{\sum_{i=1}^{n}S_i}{\sum_{i=1}^{n}f_i}=\frac{959{,}416{,}177}{1{,}137{,}533}=843.418,
+D&=(p_3-p_2)(p_2-p_1)(p_3-p_1)=0.1817\cdot0.2794\cdot0.4611=0.0234,
+D_0&=q_1p_2p_3(p_3-p_2)-q_2p_1p_3(p_3-p_1)+q_3p_1p_2(p_2-p_1)
+&=0.0130-0.0427+0.0303=0.0006,
+D_1&=(q_2-q_1)(p_3^2-p_1^2)-(q_3-q_1)(p_2^2-p_1^2)
+&=0.2051\cdot0.5177-0.3891\cdot0.2629=0.0039,
+D_2&=(q_3-q_2)(p_2-p_1)-(q_2-q_1)(p_3-p_2)
+&=0.1840\cdot0.2794-0.2051\cdot0.1817=0.0141,
+c_0&=\frac{D_0}{D}=\frac{0.0006}{0.0234}=0.0256,
+c_1&=\frac{D_1}{D}=\frac{0.0039}{0.0234}=0.1667,
+c_2&=\frac{D_2}{D}=\frac{0.0141}{0.0234}=0.6026.
+
+=== 462-463 ===
+Figure 9. The decentering index $₂S'_{S_A}$.
+
+Finally, bearing in mind formulas (76) to (87), we find
+
+ ₁S&=2\cdot843.418(2\cdot0.6914-1)-442.963=202.757,
+ \max₁S&=2\cdot843.418=1{,}686.836,
+ ₁S_{S_A}&=2\cdot843.418-442.963=1{,}243.873,
+ ₁S'&=\frac{202.757}{1{,}686.836}=0.1202,
+ ₁S'_{S_A}&=\frac{202.757}{1{,}243.873}=0.1630,
+ ₂S&=523.088-843.418\frac{843.418}{1{,}561.082}=67.389,
+ \max₂S&=843.418,
+ ₂S_{S_A}&=843.418-\frac{442.963}{2}=621.937,
+ ₂S'&=\frac{67.389}{843.418}=0.0799,
+ ₂S'_{S_A}&=\frac{67.389}{621.937}=0.1084,
+
+or more simply,
+
+ ₁S'&=0.6914+0.4288-1=0.1202,
+ ₂S'&=\frac{0.4288}{0.6914}-\frac{1-0.6914}{1-0.4288}=0.0799,
+
+in agreement with the preceding results.
+
+The results obtained indicate a slight positive decentering of the concentration curve. This means that the fraction of income recipients with incomes not exceeding the mean is slightly greater than the fraction of income possessed by the fraction of income recipients with incomes above the mean (see Fig. (10)).
+Figure 10. Decentering of the concentration curve relating to the income distribution in Table (1).
+
+=== 464-465 ===
+
+Mean values, mean absolute deviation from the arithmetic mean, and decentering indices for the distributions of the second annual declaration of incomes liable to the supplementary tax. Results for the national distribution, Piedmont, and Lucania.
+
+Quantity | National | Piedmont | Lucania
+
+(1) Characteristic constants
+$c_0$ | 0.0256 | 0.0120 | 0.5161
+$c_1$ | 0.1667 | 0.2128 | $-1.6210$
+$c_2$ | 0.6026 | 0.5910 | 1.9919
+$p_a$ | 0.6914 | 0.6660 | 0.6579
+$q_a$ | 0.4288 | 0.4163 | 0.3117
+$A$ | 843.418 | 780.832 | 559.721
+$A_s$ | 523.088 | 488.098 | 265.196
+$A_d$ | 1,561.082 | 1,364.582 | 1,122.856
+$S_A$ | 442.963 | 389.947 | 387.551
+$₁S$ | 202.757 | 128.525 | $-34.031$
+$₂S$ | 67.389 | 41.306 | $-13.825$
+
+(2) Means and theoretical maximum values
+$A$ (for $A$) | 843.088 | 780.832 | 559.721
+$A$ (for $A_s$) | 843.088 | 780.832 | 559.721
+$A$ (for $A_d$) | 843.088 | 780.832 | 559.721
+$\max S_A$ | 1,686.836 | 1,561.664 | 1,119.442
+$\max₁S$ | 1,686.836 | 1,561.664 | 1,119.442
+$₁S_{S_A}$ | 1,243.873 | 1,433.130 | 731.891
+$\max₂S$ | 843.418 | 780.832 | 559.721
+$₂S_{S_A}$ | 621.937 | 585.859 | 365.946
+
+(3) Relative values: (1) divided by (2)
+$A'$ | 1.0000 | 1.0000 | 1.0000
+$A_s'$ | 0.6202 | 0.6251 | 0.4738
+$A_d'$ | 1.8509 | 1.7476 | 2.0061
+$S_A'$ | 0.2626 | 0.2497 | 0.3462
+$₁S'$ | 0.1202 | 0.0823 | $-0.0304$
+$₁S'_{S_A}$ | 0.1630 | 0.0897 | $-0.0464$
+$₂S'$ | 0.0799 | 0.0529 | $-0.0247$
+$₂S'_{S_A}$ | 0.1084 | 0.0705 | $-0.0387$
+
+\par\smallskip
+
+In Table (2), together with the national results, we give the results relating to Piedmont and Lucania.
+
+For the regional distributions in question, too, a slight decentering is observed; but whereas for Piedmont it is positive, for Lucania it is negative.
+
+Strictly speaking, the territorial decentering indices that admit comparisons are the conditional relative indices, indicated in the last and third-to-last rows of column 3, insofar as they disregard both the absolute magnitude and the relative variability of the phenomenon. Considering only the regional data, in passing from Piedmont to Lucania a decrease in the conditional relative indices is observed. Negative spatial variations of the indices signify a relative deterioration in the situation of the better-off, with an increase in their number, and a relative deterioration in the situation of the less well-off, with a decrease in their number.
+
+The applications made are merely indicative. We propose to return to the subject of applications as soon as we have completed the work concerning the statistical and mathematical asymmetry of the concentration curve.
