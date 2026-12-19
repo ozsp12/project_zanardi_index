@@ -1,0 +1,31 @@
+% Fig. 9, p. 462, upper panel. The printed caption is retained in main.tex.
+% Use the published rounded cumulative shares, including the point A on
+% p. 460. The smooth profile follows the drawing, not a new data fit.
+\begin{tikzpicture}[z scale=92mm]
+  \Ztriangle
+  \Zcorners
+  \coordinate (K1) at (.3308,.1486);
+  \coordinate (K2) at (.6102,.3537);
+  \coordinate (A)  at (.6914,.4288);
+  \coordinate (K3) at (.7919,.5377);
+  \coordinate (K4) at (.9576,.7973);
+  \coordinate (K5) at (.9932,.9168);
+  \coordinate (K6) at (.9982,.9563);
+  \foreach \pt/\k in {K1/1,K2/2,A/a,K3/3}{
+    \draw[z guide] (\pt|-O)--(\pt)--(\pt-|C);
+    \node[below=3pt] at (\pt|-O) {$P_{\k}$};
+    \node[right=3pt] at (\pt-|C) {$Q_{\k}$};
+  }
+  % Secant triangle, polygon of observations and the interpolated arc.
+  \draw[z guide] (O)--(A)--(B);
+  \draw[z guide] (O)--(K1)--(K2)--(K3)--(K4)--(K5)--(K6)--(B);
+  % The two controls immediately adjacent to A enforce dq/dp = 1.
+  \draw[line width=.88pt]
+    (.253,.11365) -- (K1)
+    .. controls (.42393,.2010) and (.51707,.2711) .. (K2)
+    .. controls (.63727,.37771) and (.66433,.40173) .. (A)
+    .. controls (.72490,.46230) and (.75840,.49850) .. (K3)
+    .. controls (.829,.5811) and (.876,.6615) .. (.912,.721);
+  \draw[line width=.78pt] (K4)--(K5)--(K6)--(B);
+  \node[below right=2pt] at (A) {$A$};
+\end{tikzpicture}

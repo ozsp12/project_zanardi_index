@@ -1,0 +1,105 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{zanardi}[2026/12/17 TikZ constructions for Zanardi (1964)]
+\RequirePackage{amsmath}
+\RequirePackage{tikz}
+\usetikzlibrary{calc,arrows.meta}
+
+% Each diagram has the same scale on both axes. The argument of z scale
+% is the printed length of OB (Figs. 1--2) or OC (Figs. 3--10).
+\tikzset{
+  z scale/.style={
+    x=#1,y=#1,line cap=round,line join=round,
+    every node/.style={font=\fontsize{10}{12}\selectfont,
+      inner sep=1.2pt,outer sep=0pt},
+    line width=.49pt
+  },
+  z outline/.style={line width=.82pt},
+  z guide/.style={line width=.47pt},
+  z fine/.style={line width=.38pt},
+  z heavy/.style={line width=1.22pt},
+  z trace/.style={line width=1.46pt},
+  z measure/.style={line width=.51pt},
+  z angle/.style={line width=.55pt},
+  z vertical/.style={line width=.83pt,-{Triangle[length=3.0mm,width=1.28mm]}},
+  z numeral/.style={font=\fontsize{10}{11}\selectfont}
+}
+% Rotated coordinates. A unit of length here denotes sqrt(2) in the text.
+\newcommand{\Zrotated}[1]{%
+  \coordinate (O) at (0,0);
+  \coordinate (B) at (1,0);
+  \coordinate (G) at (.5,0);
+  \coordinate (C) at (.5,.5);
+  \draw[z outline] (O)--(C)--(B)--cycle;
+  \draw[z vertical] (O)--(0,#1);
+  \draw[z guide] (G)--(C);
+  \node[below left=1pt] at (O) {$O$};
+  \node[below=2pt] at (B) {$B$};
+  \node[above=2pt] at (C) {$C$};
+}
+% Standard concentration triangle in (p,q) coordinates.
+\newcommand{\Ztriangle}{%
+  \coordinate (O) at (0,0);
+  \coordinate (C) at (1,0);
+  \coordinate (B) at (1,1);
+  \coordinate (G) at (.5,.5);
+  \draw[z outline] (O)--(C)--(B)--cycle;
+  \draw[z guide] (G)--(C);
+}
+\newcommand{\Zcorners}[1][2pt]{%
+  \node[below left=1pt] at (O) {$O$};
+  \node[below=#1] at (C) {$C$};
+  \node[above=2pt] at (B) {$B$};
+  \node[above left=1pt] at (G) {$G$};
+}
+% Copy a distance on OC to CB with the quarter-circle centred at C.
+\newcommand{\Ztransfer}[1]{%
+  \draw[z guide] ({1-(#1)},0) arc[start angle=180,end angle=90,radius={#1}];
+}
+% Figs. 7 and 8. OA has slope d. AB has reciprocal slope s.
+% Solving q = d p and p = 1-s + s q gives the common vertex A.
+\newcommand{\Zvertex}[2]{%
+  \pgfmathsetmacro{\Zd}{#1}
+  \pgfmathsetmacro{\Zs}{#2}
+  \pgfmathsetmacro{\Zp}{(1-\Zs)/(1-\Zs*\Zd)}
+  \pgfmathsetmacro{\Zq}{\Zd*\Zp}
+  \coordinate (A) at (\Zp,\Zq);
+  \coordinate (D) at (1,\Zd);
+  \coordinate (S) at ({1-\Zs},0);
+  \coordinate (P) at (A|-O);
+  \coordinate (Q) at (A-|C);
+}
+\newcommand{\Zprojections}{%
+  \coordinate (P1) at (A1|-O);
+  \coordinate (Q1) at (A1-|C);
+  \draw[z guide] (P1)--(A1)--(Q1) (P)--(A)--(Q);
+  \node[below=7pt] at (P1) {$P_1$};
+  \node[below=7pt] at (P) {$P$};
+  \node[right=6pt] at (Q1) {$Q_1$};
+  \node[right=6pt] at (Q) {$Q$};
+}
+\newcommand{\Zangles}{%
+  \pgfmathsetmacro{\Zalpha}{atan(\Zd)}
+  \pgfmathsetmacro{\Zbeta}{atan(\Zs)}
+  \draw[z angle] (.100,0) arc[start angle=0,end angle=\Zalpha,radius=.100];
+  \draw[z angle] (B) ++(270:.100)
+    arc[start angle=270,end angle={270-\Zbeta},radius=.100];
+  \node at ({.15*cos(\Zalpha/2)},{.15*sin(\Zalpha/2)}) {$\alpha$};
+  \node at ({1-.153*sin(\Zbeta/2)},{1-.153*cos(\Zbeta/2)}) {$\beta$};
+}
+% The four parallel-tangent examples of Figs. 4 and 10 share this offset.
+% lambda = p_a-q_a = S_A/(2A). H_0 is on both q=p-lambda and q=1-p.
+\newcommand{\Zparallel}[2]{%
+  \pgfmathsetmacro{\Zpa}{#1}
+  \pgfmathsetmacro{\Zqa}{#2}
+  \pgfmathsetmacro{\Zoff}{\Zpa-\Zqa}
+  \pgfmathsetmacro{\Zpo}{(1+\Zoff)/2}
+  \pgfmathsetmacro{\Zqo}{1-\Zpo}
+  \coordinate (A) at (\Zpa,\Zqa);
+  \coordinate (Ap) at (\Zpa,\Zpa);
+  \coordinate (H0) at (\Zpo,\Zqo);
+  \coordinate (H0p) at (\Zpo,\Zpo);
+  \coordinate (Sp) at (\Zoff,0);
+  \coordinate (Dp) at (1,{1-\Zoff});
+  \draw[z guide] (Sp)--(Dp);
+}
+\endinput

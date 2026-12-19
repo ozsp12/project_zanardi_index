@@ -1,1 +1,69 @@
-# zanardi_index
+# Zanardi’s indices of asymmetry for concentration curves
+
+[Italian original](original_paper/Zanardi_1964.pdf) · [English translation](translated_paper/main.pdf) · [LaTeX source](translated_paper/main.tex) · [BibTeX](translated_paper/references.bib)
+
+In 1964, Giampaolo Zanardi proposed two families of indices to measure what he called *scentramento*, translated here as *decentering*. He showed how two distributions can have the same mean absolute deviation relative to the mean while attaining their greatest vertical distance from the line of equality at different population shares. The distinction matters when comparing populations with similar levels of inequality.
+
+## The geometry of decentering
+
+Let $q=L(p)$ denote the Lorenz curve of a continuous income distribution with positive mean. At the point $A=(p_a,q_a)$ where the tangent is parallel to the line of equality, $p_a$ is the proportion of recipients whose income does not exceed the mean and $q_a$ is their share of total income. The curve is centered in Zanardi’s sense when $A$ lies on the line $p+q=1$.
+
+Zanardi’s two relative indices, given in equations (20) and (55), are
+
+$$
+{}_{1}S' = p_a+q_a-1,
+\qquad
+{}_{2}S' = \frac{q_a}{p_a}-\frac{1-p_a}{1-q_a}.
+$$
+
+The first compares the population share below or at the mean with the income share above it. The second compares the slopes of the two chords meeting at $A$, taking the reciprocal of the slope of the upper chord. Both indices vanish under the centering condition. The conditional indices measure the observed displacement relative to its maximum at a fixed ratio of mean absolute deviation to twice the mean.
+
+In the national example in Table 2, recipients with income at or below the mean account for 69.14% of the population and receive 42.88% of total income. The first index is therefore $0.6914+0.4288-1=0.1202$. Both indices are positive for Piedmont and negative for Lucania.
+
+## The edition
+
+The [original paper](original_paper/) preserves the Italian scan. The [translated paper](translated_paper/) contains the English text, 96 numbered equations, two tables and [ten figures](translated_paper/figures/). Each figure pairs an editable TikZ source with a grayscale TIFF at 1,200 dpi. The PDF uses the vector drawings directly. The editorial notes discuss the apparent interchange of Figures 9 and 10 on page 462 and other discrepancies in the printed text.
+
+The [bibliography](translated_paper/references.bib) includes the source article and the eleven works cited in its footnotes. The translated notes retain Zanardi’s page references. The bibliography on page 430 belongs to the preceding article by Gaetano Panizzon.
+
+<details>
+<summary>Compiling the translation and exporting the figures</summary>
+
+Run these commands from the repository root with a standard TeX Live installation.
+
+```sh
+cd translated_paper
+pdflatex main.tex
+bibtex main
+pdflatex main.tex
+pdflatex main.tex
+```
+
+To regenerate the ten TIFF files, run `sh export_tiff.sh` from the same directory with a TIFF-enabled version of Poppler’s `pdftoppm`. To obtain one vector drawing per page, run `pdflatex plates.tex`.
+
+</details>
+
+## Original publication
+
+Zanardi, G. (1964). [Della asimmetria condizionata delle curve di concentrazione. Lo scentramento](original_paper/Zanardi_1964.pdf). *Rivista Italiana di Economia, Demografia e Statistica*, **18**(3–4), 431–466. The page range follows a [later bibliographic citation](https://pmc.ncbi.nlm.nih.gov/articles/PMC7614289/). The archived copy ends on page 465.
+
+## About the Author
+
+**Dr. Osvaldo L. Santos-Pereira**  
+Repository maintainer for the English edition.
+
+Physics Institute, Universidade Federal do Rio de Janeiro (UFRJ), Rio de Janeiro, Brazil.
+
+<a href="mailto:olsp@if.ufrj.br">✉</a> **E-mail** [olsp@if.ufrj.br](mailto:olsp@if.ufrj.br)  
+<a href="https://ozsp12.github.io/">🌐</a> **Academic website** [https://ozsp12.github.io/](https://ozsp12.github.io/)  
+<a href="http://lattes.cnpq.br/6730251976463283">🎓</a> **Lattes CV** [http://lattes.cnpq.br/6730251976463283](http://lattes.cnpq.br/6730251976463283)  
+<a href="https://orcid.org/0000-0003-2231-517X"><img src="https://cdn.simpleicons.org/orcid/A6CE39" height="22" alt="ORCID" align="absmiddle"></a> **ORCID** [https://orcid.org/0000-0003-2231-517X](https://orcid.org/0000-0003-2231-517X)  
+<a href="https://scholar.google.com/citations?user=HIZp0X8AAAAJ&amp;hl=en"><img src="https://cdn.simpleicons.org/googlescholar/4285F4" height="22" alt="Google Scholar" align="absmiddle"></a> **Google Scholar** [https://scholar.google.com/citations?user=HIZp0X8AAAAJ&hl=en](https://scholar.google.com/citations?user=HIZp0X8AAAAJ&hl=en)  
+<a href="https://www.researchgate.net/profile/Osvaldo-Santos-Pereira"><img src="https://cdn.simpleicons.org/researchgate/00CCBB" height="22" alt="ResearchGate" align="absmiddle"></a> **ResearchGate** [https://www.researchgate.net/profile/Osvaldo-Santos-Pereira](https://www.researchgate.net/profile/Osvaldo-Santos-Pereira)  
+<a href="https://github.com/ozsp12"><img src="https://cdn.simpleicons.org/github/888888" height="22" alt="GitHub" align="absmiddle"></a> **GitHub** [https://github.com/ozsp12](https://github.com/ozsp12)  
+<a href="https://br.linkedin.com/in/ozsp12">in</a> **LinkedIn** [https://br.linkedin.com/in/ozsp12](https://br.linkedin.com/in/ozsp12)  
+<a href="https://substack.com/@olsp1982"><img src="https://cdn.simpleicons.org/substack/FF6719" height="22" alt="Substack" align="absmiddle"></a> **Substack** [https://substack.com/@olsp1982](https://substack.com/@olsp1982)  
+<a href="https://medium.com/@ozsp12"><img src="https://cdn.simpleicons.org/medium/888888" height="22" alt="Medium" align="absmiddle"></a> **Medium** [https://medium.com/@ozsp12](https://medium.com/@ozsp12)  
+<a href="https://www.youtube.com/@ozlsp12"><img src="https://cdn.simpleicons.org/youtube/FF0000" height="22" alt="YouTube" align="absmiddle"></a> **YouTube (Education)** [https://www.youtube.com/@ozlsp12](https://www.youtube.com/@ozlsp12)  
+<a href="https://www.youtube.com/@olsp1982"><img src="https://cdn.simpleicons.org/youtube/FF0000" height="22" alt="YouTube" align="absmiddle"></a> **YouTube (Research)** [https://www.youtube.com/@olsp1982](https://www.youtube.com/@olsp1982)  
+<a href="https://x.com/ozsp12"><img src="https://cdn.simpleicons.org/x/888888" height="22" alt="X" align="absmiddle"></a> **X** [https://x.com/ozsp12](https://x.com/ozsp12)

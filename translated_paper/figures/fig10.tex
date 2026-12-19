@@ -1,0 +1,31 @@
+% Fig. 10, p. 462, lower panel. The engraving marks S' twice.
+% Its point on BC is called S'' in the text of equations (70)--(71).
+\begin{tikzpicture}[z scale=92mm]
+  \Ztriangle
+  \Zcorners
+  \Zparallel{.85}{.45}
+  \pgfmathsetmacro{\Zd}{\Zqa/\Zpa}
+  \pgfmathsetmacro{\Zs}{(1-\Zpa)/(1-\Zqa)}
+  \pgfmathsetmacro{\Zh}{\Zqo/\Zpo}
+  \coordinate (D)  at (1,\Zd);
+  \coordinate (S)  at ({1-\Zs},0);
+  \coordinate (Ss) at (1,\Zs);
+  \coordinate (Dh) at (1,\Zh);
+  \coordinate (Sh) at ({1-\Zh},0);
+  \Ztransfer{\Zh}
+  \Ztransfer{\Zs}
+  \draw[z guide] (H0p)--(H0) (Ap)--(A)
+        (S)--(A)--(D) (Sh)--(H0)--(Dh);
+  \draw[z heavy] (O)--(Dp)--(B) (O)--(A)--(B) (O)--(H0)--(B);
+  \draw[z measure] ([xshift=2.5pt]C)--([xshift=2.5pt]Dp)
+                   ([xshift=5pt]Ss)--([xshift=5pt]D);
+  \node[above left=1pt] at (Ap) {$A'$};
+  \node[above left=1pt] at (H0p) {$H_0'$};
+  \node[below=3pt] at (Sp) {$S'$};
+  \node[below=3pt] at (S) {$S$};
+  \node[right=6pt,yshift=3pt] at (Dp) {$D'$};
+  \node[right=6pt] at (D) {$D$};
+  \node[right=6pt] at (Ss) {$S'$};
+  \node at (.884,.438) {$A$};
+  \node at (.713,.247) {$H_0$};
+\end{tikzpicture}

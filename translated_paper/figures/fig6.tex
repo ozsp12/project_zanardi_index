@@ -1,0 +1,14 @@
+% Fig. 6, p. 449. The construction in Fig. 5 reflected across CG.
+\begin{tikzpicture}[z scale=80mm]
+  \Ztriangle
+  \Zcorners[7pt]
+  \coordinate (S1) at (.70,0);
+  \coordinate (S2) at (.40,0);
+  \draw[z heavy] (S1)--(B) (S2)--(B) (O)--(C);
+  \draw[z measure] ([yshift=-2.5pt]S2)--([yshift=-2.5pt]C)
+                   ([yshift=-5pt]S1)--([yshift=-5pt]C);
+  \node[above right=2pt,xshift=2pt] at (S1) {$A_1$};
+  \node[above right=2pt,xshift=5pt] at (S2) {$A_2$};
+  \node[below=7pt] at (S1) {$S_1$};
+  \node[below=6pt] at (S2) {$S_2$};
+\end{tikzpicture}

@@ -1,0 +1,72 @@
+% Fig. 4, p. 442. The exterior line is tangent at G' to the unit circle
+% about C.  The rays CE and CA meet this line at E' and F' respectively.
+\begin{tikzpicture}[z scale=96mm]
+  \Ztriangle
+  \Zparallel{.85}{.45}
+  \pgfmathsetmacro{\Zr}{\Zpa+\Zqa-1}
+  \pgfmathsetmacro{\Zrc}{\Zr/(1-\Zoff)}
+  \pgfmathsetmacro{\Ze}{(1+\Zr)/2}
+  \pgfmathsetmacro{\Zf}{(1+\Zrc)/2}
+  \coordinate (Op) at ({1-sqrt(2)},0);
+  \coordinate (Bp) at (1,{sqrt(2)});
+  \coordinate (Gp) at ($(C)!{sqrt(2)}!(G)$);
+  \coordinate (E) at (\Ze,\Ze);
+  \coordinate (F) at (\Zf,\Zf);
+  \coordinate (Ep) at ($(C)!{sqrt(2)}!(E)$);
+  \coordinate (Fp) at ($(C)!{sqrt(2)}!(F)$);
+  \coordinate (I) at (\Zoff,\Zoff);
+  \coordinate (Pm) at (G|-O);
+  \coordinate (Pa) at (A|-O);
+  \coordinate (P0) at (H0|-O);
+  \coordinate (HH) at ({1-\Zqa},\Zqa);
+  \coordinate (Hp) at (\Zpa,{1-\Zpa});
+  \coordinate (Phh) at (HH|-O);
+  \coordinate (Qp) at (Hp-|C);
+  \coordinate (Q0) at (H0-|C);
+  \coordinate (Qa) at (A-|C);
+  % Auxiliary triangle, unit arc and rays. CG' is normal to O'B'.
+  \draw[z guide] (O)--(Op)--(Bp)--(B)
+     (G)--(Gp) (C)--(Ep) (C)--(Fp) (E)--(A);
+  \draw[z guide] (B) arc[start angle=90,end angle=135,radius=1];
+  \draw[z outline] (Gp)--(Ep);
+  % Orthogonal projections, including the two intersections on CG.
+  \draw[z guide] (Sp)--(I) (Pm)--(G)--(G-|H0)
+      (Phh)--(HH)--(Qa) (P0)--(H0p) (Pa)--(Ap)
+      (G|-H0)--(Q0) (Hp)--(Qp);
+  % Four triangles with the same maximum departure from equality.
+  \draw[z heavy] (O)--(Dp)--(B) (O)--(A)--(B)
+      (O)--(H0)--(B) (O)--(Sp)--(B);
+  % Equation (41) gives tan(gamma), and (42) gives tan(delta).
+  \draw[z angle] (C) ++(135:.093)
+    arc[start angle=135,end angle={135-atan(\Zr)},radius=.093];
+  \draw[z angle] (C) ++(135:.134)
+    arc[start angle=135,end angle={135-atan(\Zrc)},radius=.134];
+  \node at (.917,.043) {$\gamma$};
+  \node at (.980,.117) {$\delta$};
+  \node[below=3pt] at (Op) {$O'$};
+  \node[above left=1pt] at (Gp) {$G'$};
+  \node[above left=1pt] at (Ep) {$E'$};
+  \node[above left=1pt] at (Fp) {$F'$};
+  \node[below=3pt] at (O) {$O$};
+  \node[below=3pt] at (C) {$C$};
+  \node[right=3pt,yshift=1pt] at (B) {$B$};
+  \node[above=5pt] at (G) {$G$};
+  \node[above left=1pt] at (I) {$I$};
+  \node[left=5pt,yshift=2pt] at (E) {$E$};
+  \node at (.763,.795) {$F$};
+  \node[above left=1pt] at (Ap) {$A'$};
+  \node[above left=1pt] at (H0p) {$H_0'$};
+  \node[below=3pt] at (Sp) {$S'$};
+  \node[below=3pt,xshift=-2pt] at (Pm) {$P_m$};
+  \node[below=3pt,xshift=1.4pt] at (Phh) {$P''$};
+  \node[below=3pt] at (P0) {$P_0$};
+  \node[below=3pt] at (Pa) {$P_a$};
+  \node[right=3pt] at (Qp) {$Q'$};
+  \node[right=3pt] at (Q0) {$Q_0$};
+  \node[right=3pt] at (Qa) {$Q_a$};
+  \node[right=3pt,yshift=1pt] at (Dp) {$D'$};
+  \node at (.892,.423) {$A$};
+  \node at (.772,.272) {$H_0$};
+  \node at (.577,.475) {$H''$};
+  \node[font=\fontsize{9}{10}\selectfont] at (.875,.172) {$H'$};
+\end{tikzpicture}

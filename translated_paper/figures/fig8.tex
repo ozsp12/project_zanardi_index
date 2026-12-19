@@ -1,0 +1,24 @@
+% Fig. 8, p. 450. Negative case, d < s.  A_2 = S; CD'' = CD.
+\begin{tikzpicture}[z scale=85mm]
+  \Ztriangle
+  \Zcorners[7pt]
+  \Zvertex{.30}{.60}
+  \coordinate (D1) at (1,\Zs);
+  \coordinate (Dpp) at ({1-\Zd},0);
+  \coordinate (A1) at ({1/(1+\Zs)},{\Zs/(1+\Zs)});
+  \Ztransfer{\Zs}
+  \Ztransfer{\Zd}
+  \Zprojections
+  \draw[z guide] (A1)--(D1) (A)--(D);
+  \draw[z heavy] (O)--(S)--(B) (O)--(A) (O)--(A1);
+  \draw[z measure] ([yshift=-2.5pt]S)--([yshift=-2.5pt]C)
+                   ([yshift=-5pt]S)--([yshift=-5pt]Dpp);
+  \Zangles
+  \node[below=7pt] at (S) {$S$};
+  \node[below=7pt,xshift=1.2pt] at (Dpp) {$D''$};
+  \node[right=6pt] at (D) {$D$};
+  \node[right=6pt,yshift=3pt] at (D1) {$D_1$};
+  \node[above right=2pt,xshift=4.8pt] at (S) {$A_2$};
+  \node[below right=2pt,xshift=10pt] at (A1) {$A_1$};
+  \node[below right=2pt] at (A) {$A$};
+\end{tikzpicture}

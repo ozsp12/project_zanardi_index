@@ -1,0 +1,28 @@
+% Fig. 2, p. 439. The lower pair share a centred maximum. The upper
+% pair have their maxima on opposite sides of G, at 3/7 and 4/7 of OB.
+\begin{tikzpicture}[z scale=123mm]
+  \Zrotated{.645}
+  \coordinate (L) at ({3/7},.2435);
+  \coordinate (R) at ({4/7},.2435);
+  \draw[z guide] (L|-O)--(L) (R|-O)--(R);
+  % 1. Symmetric and centred.
+  \draw[z trace] (O)
+    .. controls (.180,.098) and (.351,.172) .. (.5,.172)
+    .. controls (.649,.172) and (.820,.098) .. (B);
+  % 2. Centred, with different left and right profiles.
+  \draw[z trace] (O)
+    .. controls (.152,.061) and (.352,.1237) .. (.5,.1237)
+    .. controls (.719,.1237) and (.845,.104) .. (B);
+  % 3 and 4. Matched profiles with a common crossing on CG.
+  \draw[z trace] (O)
+    .. controls (.207,.130) and (.396,.2435) .. (R)
+    .. controls (.758,.2435) and (.846,.154) .. (B);
+  \draw[z trace] (O)
+    .. controls (.154,.154) and (.242,.2435) .. (L)
+    .. controls (.604,.2435) and (.793,.130) .. (B);
+  \node[below=3pt] at (G) {$G$};
+  \node[z numeral,right=1pt] at (.5,.201) {$1$};
+  \node[z numeral,right=1pt] at (.5,.1465) {$2$};
+  \node[z numeral,above=3pt] at (R) {$3$};
+  \node[z numeral,above=3pt] at (L) {$4$};
+\end{tikzpicture}

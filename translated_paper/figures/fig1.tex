@@ -1,0 +1,34 @@
+% Fig. 1, p. 439. Horizontal unit OB. H_1 fixes its four projections.
+\begin{tikzpicture}[z scale=123mm]
+  \Zrotated{.63}
+  \def\Zx{.3565}
+  \def\Zy{.1538}
+  \coordinate (H1) at (\Zx,\Zy);
+  \coordinate (C1) at (\Zx,\Zx);
+  \coordinate (G1) at (\Zx,0);
+  \coordinate (P1) at ($(O)!(H1)!(C)$);
+  \coordinate (H1p) at ({\Zx+\Zy},0);
+  \coordinate (Bp) at ({2*\Zx},0);
+  \coordinate (Q1) at ($(C1)!(H1)!(Bp)$);
+  \coordinate (H) at (.5,.194);
+  \draw[z guide] (G1)--(C1)--(Bp) (P1)--(H1p) (H1)--(Q1);
+  % Smooth profile through H_1 and H, with final tangent parallel to CB.
+  \draw[z trace] (O)
+    .. controls (.119,.0600) and (.246,.1152) .. (H1)
+    .. controls (.406,.1711) and (.452,.1839) .. (H)
+    .. controls (.541,.2026) and (.582,.2064) .. (.628,.2064)
+    .. controls (.754,.2064) and (.827,.173) .. (.892,.108) -- (B);
+  \node[above left=1pt] at (C1) {$C_1$};
+  \node[above left=1pt] at (P1) {$P_1$};
+  \node[above=4pt,xshift=3.5pt] at (Q1) {$Q_1$};
+  \node[below left=1pt,yshift=-5.5pt] at (H1) {$H_1$};
+  \node[below left=2pt,yshift=-2.5pt] at (H) {$H$};
+  \node[below=3pt] at (G1) {$G_1$};
+  \node[below left=1pt,yshift=-2pt] at (G) {$G$};
+  \node[below right=1pt,yshift=-2pt] at (H1p) {$H_1'$};
+  \node[below=3pt] at (Bp) {$B'$};
+  \node[above left=3pt] at ($(O)!.50!(P1)$) {$p_1$};
+  \node[below left=1pt] at ($(P1)!.48!(H1)$) {$q_1$};
+  \node[below=3.8pt] at (.153,0) {$\dfrac{p+q}{\sqrt{2}}$};
+  \node at (.290,.065) {$\dfrac{p-q}{\sqrt{2}}$};
+\end{tikzpicture}

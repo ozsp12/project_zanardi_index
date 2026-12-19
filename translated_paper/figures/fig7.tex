@@ -1,0 +1,24 @@
+% Fig. 7, p. 450. Positive case, d > s.  A_2 = D; CS'' = CS.
+\begin{tikzpicture}[z scale=85mm]
+  \Ztriangle
+  \Zcorners[7pt]
+  \Zvertex{.60}{.30}
+  \coordinate (S1) at ({1-\Zd},0);
+  \coordinate (Spp) at (1,\Zs);
+  \coordinate (A1) at ({1/(1+\Zd)},{\Zd/(1+\Zd)});
+  \Ztransfer{\Zd}
+  \Ztransfer{\Zs}
+  \Zprojections
+  \draw[z guide] (S1)--(A1) (S)--(A);
+  \draw[z heavy] (O)--(D)--(B) (A1)--(B) (A)--(B);
+  \draw[z measure] ([xshift=2.5pt]C)--([xshift=2.5pt]D)
+                   ([xshift=5pt]Spp)--([xshift=5pt]D);
+  \Zangles
+  \node[below=7pt] at (S1) {$S_1$};
+  \node[below=7pt] at (S) {$S$};
+  \node[right=6pt,yshift=4pt] at (D) {$D$};
+  \node[right=6pt] at (Spp) {$S''$};
+  \node[below left=2pt,yshift=-7pt] at (D) {$A_2$};
+  \node[below right=2pt,xshift=10pt] at (A1) {$A_1$};
+  \node[below right=2pt] at (A) {$A$};
+\end{tikzpicture}

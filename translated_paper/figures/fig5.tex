@@ -1,0 +1,14 @@
+% Fig. 5, p. 449. A_i coincides with D_i on BC.
+\begin{tikzpicture}[z scale=80mm]
+  \Ztriangle
+  \Zcorners
+  \coordinate (D1) at (1,.30);
+  \coordinate (D2) at (1,.60);
+  \draw[z heavy] (O)--(D1) (O)--(D2) (C)--(B);
+  \draw[z measure] ([xshift=2.5pt]C)--([xshift=2.5pt]D2)
+                   ([xshift=5pt]C)--([xshift=5pt]D1);
+  \node[below left=2.4pt,yshift=-3pt] at (D1) {$A_1$};
+  \node[below left=2.4pt,yshift=-7pt] at (D2) {$A_2$};
+  \node[right=7pt,yshift=3pt] at (D1) {$D_1$};
+  \node[right=4pt,yshift=3pt] at (D2) {$D_2$};
+\end{tikzpicture}
