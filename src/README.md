@@ -53,4 +53,22 @@ python -m unittest discover -s src
 
 The functions are `uniform(a,b)`, `exponential(rate)`, `lognormal(sigma,location)`, `pareto(alpha,minimum)` and `gamma(k,scale)`. The lognormal location and standard deviation refer to log income. Pareto type I requires a finite mean. The returned keys include mean, tangent coordinates p and q, Gini G, Pietra H, relative Z1 and Z2, conditional Z1_cond and Z2_cond and signed absolute S1 and S2. Use `mp.workdps(50)` for the precision of the comparison script. Increase precision near degenerate limits. The closed forms assume a unique interior unit-slope point.
 
-To compile the note, run `pdflatex distributions.tex`, `bibtex distributions` and two further pdfLaTeX passes inside this directory. Copy the PDF to `assets/`. The TikZ figure is embedded in the source. Numerical values in the typeset table are rounded to five decimal places from the CSV.
+[compare_distributions.py](compare_distributions.py) writes the [estimates](../assets/distributions/comparison.csv) and [absolute errors](../assets/distributions/absolute_errors.csv). The [field guide](../assets/distributions/) identifies the parameters used in each panel. [test_distributions.py](test_distributions.py) adds six tests for reflection, the exponential special case, signs, matched targets, scale and domain restrictions to the nine [historical tests](test_zanardi.py). The following example can be run from the repository root.
+
+```python
+from mpmath import mp
+from src.distributions import uniform, pareto
+
+with mp.workdps(50):
+    u, p = uniform(0, 2), pareto(2, '0.5')
+    for key in ('G', 'H'):
+        assert mp.almosteq(u[key], p[key])
+    for key in ('Z1', 'Z2'):
+        assert mp.almosteq(u[key], -p[key])
+```
+
+The [LaTeX manuscript](distributions.tex) uses its own [BibTeX database](distributions.bib). To compile the note, run `pdflatex distributions.tex`, `bibtex distributions` and two further pdfLaTeX passes inside this directory. Copy the PDF to `assets/`. The TikZ figure is embedded in the source. Numerical values in the typeset table are rounded to five decimal places from the CSV.
+
+## Text and editorial review
+
+[ocr_italian.py](ocr_italian.py) extracts the scan. [prepare_italian.py](prepare_italian.py) and [prepare_english.py](prepare_english.py) build the reading copies. [compare_texts.py](compare_texts.py) uses [terms.csv](terms.csv) to calculate the [lexical measures](../assets/translation/). The [translation review](translation_review.tex) records the editorial assessment of individual passages and equations. The [MIT license](LICENSE) covers the Python files.

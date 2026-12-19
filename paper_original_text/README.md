@@ -1,0 +1,5 @@
+# Italian transcription
+
+[italian_ocr.txt](italian_ocr.txt) records the raw Italian text recognized from the [facsimile](../paper_original/Zanardi_1964.pdf). [italian.txt](italian.txt) is the reading copy used for the comparison with [english.txt](../paper_translated/english.txt). Markers such as `=== 431 ===` refer to the original printed page. The preparation script corrects selected passages, captions and line breaks. Check equations, subscripts and numerical entries against the scan before quoting them.
+
+From the repository root, run `python src/prepare_italian.py` to rebuild the reading copy from the archived OCR. Run `python src/compare_texts.py` to update the [comparison tables](../assets/translation/). The optional [OCR script](../src/ocr_italian.py) requires PyMuPDF and Tesseract with Italian language data. It separates the spreads, rotates the two table pages and replaces the raw text. The [translation review](../assets/translation_review.pdf) documents the separate reading of the scan. The [population formulas](../src/distributions.py) use no OCR data.

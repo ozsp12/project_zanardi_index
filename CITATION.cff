@@ -2,12 +2,12 @@ cff-version: 1.2.0
 message: "Cite this software for the computational reconstruction. Cite Zanardi (1964) separately for the original indices."
 type: software
 title: "Zanardi's indices of asymmetry for concentration curves"
-version: "1.0.0"
+version: "1.1.0"
 authors:
   - family-names: Santos-Pereira
     given-names: Osvaldo L.
 repository-code: "https://github.com/ozsp12/zanardi_index"
-abstract: "Python implementation of Giampaolo Zanardi's decentering indices and numerical reconstruction of his national and regional examples. Osvaldo L. Santos-Pereira prepared the accompanying English edition and geometric reconstructions."
+abstract: "Python implementation of Giampaolo Zanardi's decentering indices and numerical reconstruction of his national and regional examples. Version 1.1.0 compares five population families with Gini and Pietra coefficients. Osvaldo L. Santos-Pereira prepared the accompanying English edition and geometric reconstructions."
 keywords:
   - concentration curves
   - economic inequality

@@ -18,6 +18,10 @@ These scores describe lexical overlap. They cannot establish semantic accuracy, 
 
 For the literal measure, the script removes page markers and TeX command names and extracts letter runs and decimal digit runs separately. It compares token bytes in UTF-8 without changing case or accents. The numerator is twice the sum of the longest common subsequence lengths within blocks. The denominator is the total token count in both texts. Punctuation and whitespace are excluded. Shared numbers and bibliographic material can increase this score.
 
+## Scope of the comparison
+
+The [Italian reading copy](../../paper_original_text/) and [English edition](../../paper_translated/) supply the paired text. The [population study](../distributions.pdf) and its [numerical checks](../distributions/) are separate from the 1964 text. Their errors measure agreement between numerical methods and have no bearing on the lexical scores.
+
 ## Reproduction
 
 Run `python src/compare_texts.py` at the repository root with Python 3.10 or later. This reads the two TXT files and the glossary directly. It writes the score and pair tables plus [SHA-256 checksums](inputs.csv). The percentages above describe the archived texts. Review the CSV files after any text edits.

@@ -1,0 +1,5 @@
+# The Italian article
+
+[Zanardi_1964.pdf](Zanardi_1964.pdf) preserves the scanned copy of Giampaolo Zanardi’s *Della asimmetria condizionata delle curve di concentrazione. Lo scentramento*, published in *Rivista Italiana di Economia, Demografia e Statistica*, 18 (3–4), 1964. The scan contains 18 two-page spreads. The article begins on printed page 431, to the right of the preceding article’s bibliography. The last page available here is 465. The [bibliographic record](../paper_translated/references.bib) gives the published range as 431–466.
+
+Use printed page numbers when comparing the [English edition](../paper_translated/main.pdf) with the [translation review](../assets/translation_review.pdf). Pages 456–457 collect the two families of indices, pages 458–459 explain the interpolation, and pages 460–465 present the income data and regional comparisons. The national and regional tables appear on pages 461 and 464. A [searchable transcription](../paper_original_text/italian.txt) supports text searches. The [five-distribution study](../assets/distributions.pdf) applies these definitions to continuous populations and is a separate contribution.

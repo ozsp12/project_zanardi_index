@@ -1,4 +1,8 @@
-# Reproduction of Tables 1 and 2
+# Numerical results and editorial reports
+
+The [population study](distributions.pdf) derives the indices for five continuous distributions. Its [data guide](distributions/) describes the matched comparisons and independent numerical checks. The [translation review](translation_review.pdf) examines the original prose and equations, while the [lexical comparison](translation/) quantifies textual overlap. The historical calculations below use the published income classes.
+
+## Reproduction of Tables 1 and 2
 
 [Comparison PDF](reproduction.pdf) · [Relative indices](indices.csv) · [Figures](figures/) · [Reproduction instructions](../src/README.md)
 
@@ -39,7 +43,7 @@ For Lucania, equation (96) applied to the printed tangent gives 1,126.150 for th
 
 ## Figures
 
-The PDFs retain the paths and mathematical labels of the TikZ drawings. The PNGs are raster exports at 600 dpi. The [sources and 1,200 dpi TIFFs](../paper_translated/figures/) remain with the English edition.
+The [figure catalogue](figures/) identifies the subject of each drawing and links all four formats. The PDFs retain the paths and mathematical labels of the TikZ drawings. The PNGs are raster exports at 600 dpi. The [sources and 1,200 dpi TIFFs](../paper_translated/figures/) remain with the English edition.
 
 | Figure | Vector PDF | PNG | TikZ |
 | --- | --- | --- | --- |
