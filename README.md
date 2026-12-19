@@ -20,9 +20,15 @@ The first compares the population share below or at the mean with the income sha
 
 In the national example in Table 2, recipients with income at or below the mean account for 69.14% of the population and receive 42.88% of total income. The first index is therefore $0.6914+0.4288-1=0.1202$. Both indices are positive for Piedmont and negative for Lucania.
 
+## Numerical reproduction
+
+The [Python implementation](src/README.md) reconstructs [Tables 1 and 2](assets/reproduction.pdf) from the published Italian income data. The eleven national classes give relative indices of 0.1228 and 0.0813 when the calculation retains full precision. Using the printed cumulative shares and rounding intermediate results reproduces Zanardi’s 0.1202 and 0.0799. The [comparison files](assets/README.md) trace the differences and identify the inputs available for Piedmont and Lucania.
+
+Run `python src/reproduce.py` from the repository root to regenerate the CSV tables with Python 3.10 or later.
+
 ## The edition
 
-The [original paper](original_paper/) preserves the Italian scan. The [translated paper](translated_paper/) contains the English text, 96 numbered equations, two tables and [ten figures](translated_paper/figures/). Each figure pairs an editable TikZ source with a grayscale TIFF at 1,200 dpi. The PDF uses the vector drawings directly. The editorial notes discuss the apparent interchange of Figures 9 and 10 on page 462 and other discrepancies in the printed text.
+The [original paper](original_paper/) preserves the Italian scan. The [translated paper](translated_paper/) contains the English text, 96 numbered equations, two tables and [ten figures](translated_paper/figures/). Each figure pairs an editable TikZ source with a grayscale TIFF at 1,200 dpi. The PDF uses the vector drawings directly. [Individual vector PDFs and 600 dpi PNGs](assets/README.md#figures) are available for reuse. The editorial notes discuss the apparent interchange of Figures 9 and 10 on page 462 and other discrepancies in the printed text.
 
 The [bibliography](translated_paper/references.bib) includes the source article and the eleven works cited in its footnotes. The translated notes retain Zanardi’s page references. The bibliography on page 430 belongs to the preceding article by Gaetano Panizzon.
 

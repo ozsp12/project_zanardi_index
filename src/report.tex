@@ -1,0 +1,85 @@
+% The four table bodies are populated by report.py from the audit CSV files.
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,booktabs,microtype,xcolor}
+\usepackage[margin=20mm,top=19mm,bottom=19mm,footskip=10mm]{geometry}
+\usepackage[bookmarks=false,hidelinks,pdftitle={Zanardi (1964) | Reproduction of Tables 1 and 2}]{hyperref}
+\definecolor{ink}{HTML}{172D3E}
+\definecolor{blue}{HTML}{146579}
+\definecolor{rust}{HTML}{A23715}
+\newcommand{\diff}[1]{{\color{rust}\mathbf{#1}}}
+\newcommand{\heading}[2]{\noindent{\small\sffamily\bfseries\color{blue}ZANARDI\enspace / \enspace 1964\hfill #1}\par
+{\color{blue}\hrule}\vspace{5mm}
+{\LARGE\bfseries #2\par}\vspace{1mm}}
+\newcommand{\topic}[1]{\vspace{3mm}\par{\large\bfseries\color{blue}#1}\par}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\newcommand{\legend}{\small\textcolor{rust}{\textbf{Bold values}} differ from the printed values at their displayed precision.}
+\begin{document}\color{ink}
+\heading{TABLE 1 \quad / \quad pp. 460--461}{Reconstructing the national distribution}
+Zanardi groups the Italian income declarations of March 1952 into eleven classes. The counts and income totals below are the inputs. All cumulative sums agree with the paper. Of the 49 quantities checked in the upper part of Table~1, 42 agree at the printed precision.
+\topic{Class totals and cumulative shares}
+{\small Class boundaries and income sums are in thousands of lire. The last column shows the squares used in the local interpolation.}\par
+\par\medskip\begingroup\small\renewcommand{\arraystretch}{1.25}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrrr@{}}
+\toprule
+Class & $f_i$ & $S_i$ & $\sum_{k\le i} f_k$ & $\sum_{k\le i} S_k$ & $p_i$ & $q_i$ & $p_i^2$\\
+\midrule
+%CLASSES%
+\bottomrule
+\end{tabular*}\par\endgroup
+{\legend}\par
+\topic{How rounding affects the tangent}
+The first three endpoints determine a parabola $q=c_0+c_1p+c_2p^2$. Its tangent has slope one at $p_a=(1-c_1)/(2c_2)$. The two middle calculations retain full precision after choosing the inputs. The last column rounds or truncates intermediate results as described on page 3.
+\par\medskip\begingroup\small\renewcommand{\arraystretch}{1.22}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+Quantity & Printed & From class totals & From printed shares & In stages\\
+\midrule
+%STEPS%
+\bottomrule
+\end{tabular*}\par\endgroup
+The third cumulative income share is $515\,624\,275/959\,416\,177=0.53743546\ldots$.
+The paper uses $0.5377$. Even a small change in a share affects the fitted coefficients. Rounding the determinants to four decimal places before division changes them again.
+\newpage
+\heading{TABLE 2 \quad / \quad p. 464}{National and regional results}
+The national calculation starts with the eleven classes in Table~1. For Piedmont and Lucania the paper supplies only the fitted coefficients and the mean as starting data. The calculation retains exact fractions until the final comparison. All amounts use thousands of lire.
+\par\medskip\begingroup\small\renewcommand{\arraystretch}{1.25}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\toprule
+ & \multicolumn{2}{c}{National}& \multicolumn{2}{c}{Piedmont}& \multicolumn{2}{c}{Lucania}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+Quantity & Printed & Computed & Printed & Computed & Printed & Computed\\
+\midrule
+%VALUES%
+\bottomrule
+\end{tabular*}\par\endgroup
+{\legend\ A dagger ($\dagger$) marks an input. The three rows $A_{(A)}$, $A_{(A_s)}$ and $A_{(A_d)}$ give the reference means used in the second block of the original table.}\par
+\topic{Interpreting the differences}
+Many entries depend on the same tangent point. A change in $p_a$ or $q_a$ propagates through both families of indices. The national reference mean also differs within the printed table itself. The totals give $843.418$ at three decimals, while the three reference rows give $843.088$.
+\newpage
+\heading{NUMERICAL CHECKS \quad / \quad equations (76)--(96)}{Which indices can be reproduced?}
+Both families give positive decentering nationally and in Piedmont, and negative decentering in Lucania. The magnitude depends on the starting values and the precision retained during interpolation.
+\par\medskip\begingroup\small\renewcommand{\arraystretch}{1.27}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrrrr@{}}
+\toprule
+Distribution & Index & Printed & Groups & Staged & Fit & Point & Ratio\\
+\midrule
+%INDICES%
+\bottomrule
+\end{tabular*}\par\endgroup
+{\legend\ Dashes mark unavailable regional class data.}\par
+\topic{Five calculations}
+\textbf{Groups} uses the national class counts and sums. \textbf{Staged} starts from the first three printed share pairs and the national mean derived from the totals. \textbf{Fit} uses the published $c_0,c_1,c_2$ and mean. \textbf{Point} uses the published $p_a,q_a$ and mean. \textbf{Ratio} divides the printed numerators by their printed denominators in Table~2.
+\[
+ {}_1S'=p_a+q_a-1,\qquad {}_2S'=\frac{q_a}{p_a}-\frac{1-p_a}{1-q_a},
+ \qquad {}_jS'_{S_A}=\frac{{}_jS'}{1-p_a+q_a}.
+\]
+\topic{A possible reconstruction of the arithmetic}
+Four-place truncation of pairwise products $p_i p_j$ and of the two nonconstant terms in $q_a$, together with rounding of squares, determinant terms, determinants and coefficients, reproduces all 25 computed interpolation entries. The precise historical rounding rule is unknown. The staged calculation reproduces 23 of 27 national entries. The exceptions are the three reference means and $ {}_1S$ ($202.758$ versus $202.757$).
+\topic{Two regional checks}
+\textbf{Piedmont.} Equation (78) gives $2(780.832)-389.947=1171.717$. Dividing $128.525$ by this maximum gives $0.1097$. The printed maximum $1433.130$ yields the published $0.0897$.
+\par\textbf{Lucania.} The printed ratio $-13.825/365.946$ gives $-0.0378$. The published conditional index is $-0.0387$. Equation (96) also gives $A_d=1126.150$ from the printed tangent coordinates, compared with $1122.856$ in the table.
+\vfill
+{\footnotesize\color{blue}\textbf{Source.} G. Zanardi (1964), \emph{Della asimmetria condizionata delle curve di concentrazione. Lo scentramento}, \emph{Rivista Italiana di Economia, Demografia e Statistica}, 18(3--4), pp.~460--464.\par}
+\end{document}
