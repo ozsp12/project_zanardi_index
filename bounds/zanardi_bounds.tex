@@ -1,0 +1,226 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,booktabs,array,microtype,fancyhdr,xcolor}
+\usepackage[margin=22mm,top=24mm,bottom=23mm,headheight=15pt]{geometry}
+\definecolor{ink}{HTML}{142C42}
+\definecolor{blue}{HTML}{096369}
+\usepackage[colorlinks,allcolors=blue,pdftitle={Sharp bounds for Zanardi indices}]{hyperref}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\small\color{blue}ZANARDI INDICES\quad / \quad PARTIAL IDENTIFICATION}
+\fancyhead[R]{\sffamily\small\color{blue}19 DECEMBER 2026}
+\fancyfoot[L]{\small Mathematical note $\cdot$ Finite populations}
+\fancyfoot[R]{\thepage}
+\newcommand{\topic}[1]{\par\medskip{\large\bfseries\color{blue}#1\par}\nobreak}
+\newcommand{\page}[1]{\clearpage\pdfbookmark[0]{#1}{p\thepage}{\LARGE\bfseries #1\par}\medskip}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+\newcommand{\proof}{\textit{Proof.}\enspace}
+\newcommand{\done}{\hfill\(\square\)\par}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Z}{\mathbb Z}
+\begin{document}\color{ink}
+{\LARGE\bfseries Sharp bounds for Zanardi's decentering indices\\[3pt] from grouped incomes\par}
+{\large Finite populations with prescribed class counts and totals\par}
+\medskip
+\textbf{Abstract.} A grouped income table fixes the mean but can conceal the location of the maximum vertical gap of the Lorenz polygon. We characterize all attainable pairs of Zanardi indices by an integer count and a real shortfall in the class containing the mean. At fixed Pietra, both indices increase strictly with the count. A prescribed Gini further restricts this count through a linear inequality and a common upper feasibility test. The cancellation responsible for the latter survives the integer restrictions on class sizes. We distinguish attainable endpoints from limiting values, give constructive proofs, and apply them to Zanardi's Italian table. Even with both auxiliary coefficients fixed at specified hypothetical values, the table permits 95,719 distinct index pairs with both directions of asymmetry represented.
+
+\topic{1. Observations and estimand}
+Consider $N$ nonnegative real incomes $x_i$ in ordered, nonoverlapping classes with known positive integer frequencies $f_j$ and exact totals $S_j$. Assume the table is feasible, has total $T>0$, and admits a nonconstant completion. Put $\mu=T/N$. Initially exclude ties at $\mu$. Assume one class with endpoints $\ell<\mu<u$ contains the mean. All other classes lie strictly on one side. Each finite endpoint may be included or excluded as recorded. An unbounded last class of size $r$, sum $s$ and lower endpoint $l$ may be capped at $s-(r-1)l$ inclusively by summing the other lower bounds. A larger finite cap is equally valid.
+
+For the empirical Lorenz polygon $L$, let $p$ be the fraction strictly below $\mu$ and $q=L(p)$ their income share. Each segment has slope $x_{(i)}/\mu$, so $p-L(p)$ is maximal at this split. Use the uncorrected population conventions
+\begin{equation}
+ H=p-q=\frac{\sum_i(\mu-x_i)_+}{T},\qquad
+ G=\frac{1}{NT}\sum_{i<j}|x_i-x_j|.
+\end{equation}
+Here $v_+=\max(v,0)$. The first identity follows by summing the deficits. In the notation of Zanardi \cite{Zanardi1964}, extended to the empirical corner, write
+\begin{equation}
+ Z_1=p+q-1=2p-1-H,\qquad
+ Z_2=\frac qp-\frac{1-p}{1-q}=\frac{H(2p-1-H)}{p(1-p+H)} .
+\end{equation}
+Thus both signs agree since $H>0$ and $0<p<1$. The first index equals the Lorenz asymmetry coefficient minus one under the same split \cite{DW}. We study the signed indices before any further normalization. An identified set contains every value realized by some admissible completion. Its sharp bounds are its infimum and supremum. Values between these bounds may be infeasible.
+
+\page{2. The exact identified set}
+Let $C,A$ denote the cumulative count and income strictly before the mean class, whose count and total are $f,S$. Define
+\begin{equation}
+ a=\mu-\ell,\quad b=u-\mu,\quad E=S-f\mu,\quad K=C\mu-A .
+\end{equation}
+Let $n$ members of that class fall below $\mu$, with total deficit $d$. The remaining $m=f-n$ members have total excess $e=d+E$, by conservation of income. For $w>0$, let $J_r(w)$ be $\{0\}$ if $r=0$, and $(0,rw]$ if $r>0$, removing $rw$ when the corresponding outer class endpoint is excluded.
+
+\topic{Theorem 1. Reduction to one class}
+For $n=0,\ldots,f$ define the interval, possibly empty or a singleton,
+\begin{equation}
+ I_n=J_n(a)\cap\bigl(J_{f-n}(b)-E\bigr),\qquad
+ p_n=\frac{C+n}{N},\quad h(d)=\frac{K+d}{T}.
+\end{equation}
+Let $F(p,h)$ denote the pair on the right of (2), with $H=h$. The exact joint identified set is
+\begin{equation}
+ \mathcal Z=\bigcup_{n:I_n\ne\varnothing}\{F(p_n,h(d)):d\in I_n\}.
+\end{equation}
+\proof Summing bounds on deficits and excesses proves necessity. For sufficiency, set each nonempty lower and upper block respectively to
+\begin{equation}
+ x_-=\mu-d/n,\qquad x_+=\mu+(d+E)/m .
+\end{equation}
+Omit terms with zero denominators. Membership in (4) places these values inside their prescribed intervals. All other classes may be constant at their class means. This preserves every class sum, and $q=(A+n\mu-d)/T=p_n-h(d)$. Substituting in (2) gives (5).\done
+
+\topic{Corollary 1. Sharp marginal bounds from the table}
+At each feasible $n$ evaluate both coordinates at the two endpoints of $h(I_n)$, including limits. For $Z_2$ add the following candidate if it belongs to the closed interval,
+\begin{equation}
+ h_*(p_n)=\sqrt{p_n(1-p_n)}+p_n-1 .
+\end{equation}
+The smallest and largest candidates for each coordinate are its sharp bounds. A bound is attained exactly when at least one optimizing candidate is feasible.
+ 
+\proof At fixed $p$, the first coordinate decreases linearly. For the second use
+\begin{equation}
+ F_2(p,h)=\frac{h}{1-p+h}-\frac hp,\quad
+ \partial_h F_2=\frac{1-p}{(1-p+h)^2}-\frac1p,\quad
+ \partial_h^2 F_2=\frac{-2(1-p)}{(1-p+h)^3}<0 .
+\end{equation}
+The unique possible stationary point therefore has $h=\sqrt{p(1-p)}+p-1$. Continuity and (6) give sequences approaching excluded endpoints. The union is finite, so no tighter bound is possible.\done
+
+\page{3. Conditioning on Pietra}
+\topic{Theorem 2. Exact count bounds and sign identification}
+An observed $H=h>0$ fixes $d=Th-K$ and $e=d+E$. The feasible counts form the integer interval $\mathcal N_h=\{n:d\in I_n\}$. When $d,e>0$ and both outer endpoints are included, its limits are
+\begin{equation}
+ n_-=\lceil d/a\rceil,\qquad n_+=f-\lceil e/b\rceil .
+\end{equation}
+For an excluded outer endpoint replace the corresponding ceiling of $v$ by $\lfloor v\rfloor+1$. Negative deficits or excesses imply infeasibility. If $d=0$, require $n=0$, and if $e=0$, require $n=f$, always checking (4). Empty sets reject the supplied observations. Otherwise let $n_-,n_+$ denote the actual first and last counts. For $i=1,2$,
+\begin{equation}
+ \boxed{\min Z_i=F_i(p_{n_-},h),\qquad \max Z_i=F_i(p_{n_+},h).}
+\end{equation}
+Both minima occur together, as do both maxima. The joint set has $n_+-n_-+1$ elements, with first coordinates spaced $2/N$ apart.
+
+\proof The inequalities $d\le na$ and $e\le(f-n)b$ with the specified strictness give (9). Zero cases follow from exclusion of ties. At fixed $h>0$,
+\begin{equation}
+ \partial_p F_1=2,\qquad
+ \partial_p F_2=h\left(\frac{1}{p^2}+\frac{1}{(1-p+h)^2}\right)>0 .
+\end{equation}
+The count increases $p$ by $1/N$ per step. The constructions in (6) attain both endpoints.\done
+
+\topic{A threshold for the direction of asymmetry}
+For any nonempty feasible count set at fixed $h$, including after imposing the Gini restriction below, put
+\begin{equation}
+ \tau(h)=\frac{N(1+h)}2-C,\qquad
+ Z_1=\frac{2}{N}\bigl(n-\tau(h)\bigr).
+\end{equation}
+By (2), every completion has positive indices precisely when $n_->\tau$, and every completion has negative indices precisely when $n_+<\tau$. Both strict signs occur exactly when $n_-<\tau<n_+$. Zero is feasible precisely when $\tau$ itself is an admissible integer. In particular, a range of values enclosing zero need not contain a centered empirical distribution.
+
+\topic{Why a Gini restriction needs a separate proof}
+Replacing a class by its mean preserves cross-class differences in aggregate. It destroys the dispersion within that class. We therefore need the full range of within-class differences compatible with a fixed sum. The next lemma retains integer multiplicities and records exactly which boundary values can be used. This addresses a finite-population inverse question related to classical grouped Gini bounds \cite{gast,shi}.
+
+\page{4. Dispersion within an ordered block}
+\topic{Lemma 1. Exact capacity of a finite block}
+Translate or reflect a block of $r$ observations into coordinates $0\le y_i\le w$ with $w>0$, fixed sum $s$ and prescribed open or closed endpoints. Assume feasibility. Write $k=\lfloor s/w\rfloor$, $v=s-kw$, and define
+\begin{equation}
+ P_w(s)=k^2w+(2k+1)v,\qquad M(r,s,w)=rs-P_w(s).
+\end{equation}
+Then the unordered pair sum $W=\sum_{i<j}|y_i-y_j|$ ranges from zero to the sharp supremum $M$. The supremum is attained exactly when the vector with $k$ copies of $w$, one copy of $v$ if $v>0$, and zeros in all remaining positions respects every endpoint restriction. Empty or constant fixed blocks contribute zero.
+
+\proof Sort the observations increasingly. In this order,
+\begin{equation}
+ W=\sum_{i=1}^r(2i-r-1)y_i .
+\end{equation}
+On the closed feasible set a maximum exists by compactness. If two coordinates are interior, decrease the first interior coordinate and increase the last by the same sufficiently small positive amount. This preserves order and the sum and strictly increases (14), since its coefficients increase strictly. Thus at most one interior coordinate remains at a maximum. The sum fixes the sorted maximizer uniquely. Counting pairs gives $k(r-k)w$ when $v=0$. For $v>0$ it gives
+\begin{equation}
+ k(r-k-1)w+k(w-v)+(r-k-1)v=rs-P_w(s).
+\end{equation}
+The constant vector $c=(s/r,\ldots,s/r)$ is feasible whenever the original block is nonempty and feasible, by convexity of its interval. It gives zero. With $y^*$ the closed maximizer, set
+\begin{equation}
+ y(t)=(1-t)c+t y^*,\qquad W(y(t))=t M,\quad 0\le t\le1 .
+\end{equation}
+For $t<1$ all excluded endpoints are avoided. At $t=1$ the preceding uniqueness argument is necessary as well as sufficient for the stated endpoint test. This proves the full range and its sharpness.\done
+
+\topic{The contribution of all other classes}
+Write $l_j,u_j$ for the finite effective endpoints. The pair sum across distinct original classes and the supremum of within-class sums outside the mean class $c$ are respectively
+\begin{equation}
+ B=\sum_{i<j}(f_iS_j-f_jS_i),\qquad
+ R=\sum_{j\ne c}M(f_j,S_j-f_jl_j,u_j-l_j).
+\end{equation}
+Indeed, every difference across ordered classes equals the later income minus the earlier one. Fixed singleton intervals use zero capacity. The split inside class $c$ is handled separately.
+
+\page{5. Conditioning on Gini and Pietra}
+\topic{Theorem 3. A common upper bound and a linear count test}
+For any feasible $(n,d)$ define $e=d+E$ and the unnormalized Gini $g=NTG$. The exact range of $g$ has lower and upper limits
+\begin{align}
+ g_-(n,d)&=B+fd+nE,\\
+ g_+(d)&=B+R+f(d+e)-P_a(d)-P_b(e).
+\end{align}
+The lower limit is attained. The upper limit is attained exactly when all block maximizers of Lemma 1 are allowed. Every intermediate value is attained. In particular the upper limit is independent of $n$ at fixed $H$.
+
+\proof Inside the mean class, measure lower incomes by deficits and upper incomes by excesses. Their sums are $d,e$ and their widths are $a,b$. Every cross pair contributes its deficit plus its excess. The cross sum is $md+ne=fd+nE$, giving (18) at constant block values. The largest additional pair sum in the closure is
+\begin{equation}
+ R+nd-P_a(d)+me-P_b(e).
+\end{equation}
+Adding cancels all dependence on $n$, proving (19). For a positive gap $g_+-g_-$ use the same $t=(g-g_-)/(g_+-g_-)$ in (16) in every block and transform the coordinates back to incomes. Each block sum stays fixed, hence all cross sums stay fixed. This realizes the target whenever $t<1$. Equality at the top requires every block to attain its own supremum. A zero gap gives only the constant-block value.\done
+
+\topic{Corollary 2. Optimal conditional bounds}
+At fixed $h$, discard all counts if $g>g_+(d)$. Otherwise intersect $\mathcal N_h$ with
+\begin{equation}
+ nE\le g-B-fd .
+\end{equation}
+For $E>0$ this caps $n$ at $\lfloor(g-B-fd)/E\rfloor$. For $E<0$ it raises the lower limit to $\lceil(g-B-fd)/E\rceil$. For $E=0$ test the right side for nonnegativity. If $g=g_+$ also apply the endpoint test. With no ties, the maximizing deficits and excesses cannot contain zeros, which forces $n=\lceil d/a\rceil$ and $m=\lceil e/b\rceil$, including empty blocks. Check the outer endpoints as well. On the surviving set, (10) and (12) apply with its actual extremes by (11) and Theorem 3.
+
+\topic{If only Gini is supplied}
+For each $n$ cut $I_n$ at multiples of $a$ and at $kb-E$ for integers $k$ in range. On each open piece both (18) and (19) are affine in $d$. Intersect with $g_-\le g\le g_+$, testing upper equality as above. The endpoint pattern is constant inside each piece. Test cut points separately. Corollary 1 on the resulting finite union gives sharp bounds.
+
+\page{6. Zanardi's national table}
+Use the eleven rows of Table 1 \cite{Zanardi1964,release} with amounts in thousands of lire. Treat printed class sums as exact, allow real incomes, take finite class endpoints as open and exclude ties at the mean. For the computational illustration,
+\begin{align}
+ N&=1{,}137{,}533, & T&=959{,}416{,}177, & \mu&=T/N,\\
+ C&=694{,}183, & A&=339{,}358{,}773, & f&=206{,}653,\\
+ S&=176{,}265{,}502, & (\ell,u)&=(750,1000), & E&=S-f\mu>0 .
+\end{align}
+For the conditional rows choose $d_0=400{,}000$ and define the auxiliary observations exactly by
+\begin{equation}
+ h_0=\frac{K+d_0}{T}\simeq0.25695615,\qquad
+ G_0=\frac{B+fd_0+100{,}000E}{NT}\simeq0.35381203 .
+\end{equation}
+These are hypothetical values selected to test identification. The table supplies neither individual incomes nor the auxiliary values in (25).
+
+\begin{center}\small
+\textbf{Table 1.} Sharp marginal bounds, rounded to eight decimal places.\par
+\renewcommand{\arraystretch}{1.26}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+Information & Count range & $\inf Z_1$ & $\sup Z_1$ & $\inf Z_2$ & $\sup Z_2$\\\midrule
+Table & $0$--$194{,}068$ & $-.03603310$ & $.30517546$ & $-.02343800$ & $.21077305$\\
+Table, $h_0$ & $4{,}282$--$191{,}513$ & $-.02892145$ & $.30026636$ & $-.01882473$ & $.20715904$\\
+Table, $h_0,G_0$ & $4{,}282$--$100{,}000$ & $-.02892145$ & $.13936905$ & $-.01882473$ & $.09179466$\\
+\bottomrule
+\end{tabular*}
+\end{center}
+For the first row $n=0$ forces $d=0$. For $n>0$, (4) gives $0<d<\min(na,mb-E)$. Since $K/T>1/4$ and $h_*(p)\le(\sqrt2-1)/2$ by Cauchy--Schwarz applied to $(2p-1,2\sqrt{p(1-p)})$, both coordinates decrease with $d$. For an analytic lower bound let $p_0=C/N$, $h_b=K/T$ and $c=a/\mu<1/4$. From $d\le na$ we have $h\le \bar h(p)=h_b+c(p-p_0)$. Both coordinates increase along this upper line. The first has slope $2-c$ and the second has slope
+\begin{equation}
+ \frac{\bar h-cp}{p^2}+\frac{\bar h+c(1-p)}{(1-p+\bar h)^2}>0
+ \qquad (\bar h-cp=h_b-cp_0>0).
+\end{equation}
+Thus both minima occur at $n=0$. For the opposite bound use $h\ge h_b$ and (11). Both suprema occur as $d\downarrow0$ at $n=194{,}068$ and are excluded. In the conditional rows all four extrema are attained.
+
+For the last row $g_+/(NT)\simeq0.37628516>G_0$. Equation (21) gives $n\le100{,}000$. Thus $95{,}719$ distinct pairs remain. The threshold $\tau(h_0)\simeq20{,}731.5517$ separates negative from positive pairs. Neither index can equal zero. A completion at the upper count uses constant blocks. At the lower count split the first class into $r=188{,}126$ and $s=188{,}126$ observations around its mean $\bar x_1$, with values
+\begin{equation}
+ \bar x_1-\frac{s\delta}{r+s},\quad \bar x_1+\frac{r\delta}{r+s},\qquad
+ \delta=\frac{(100{,}000-4{,}282)E}{rs}\simeq5.32953 .
+\end{equation}
+These lie in $(240,500)$ and restore precisely $rs\delta$ of pair dispersion without changing any class total or the Pietra coefficient.
+
+\page{7. Conventions, scope and verification}
+\topic{Ties at the mean}
+A segment of slope one makes the maximizing Lorenz point set-valued. For a strict split $x<\mu$, assign ties to the upper block by allowing zero excess in that block. For $x\le\mu$ allow zero deficit in the lower block instead. Replace the corresponding $J_r$ by its version containing zero, retaining any outer endpoint restrictions. The constant constructions and Lemma 1 remain valid. At upper equality in Theorem 3 use the actual allowed endpoints in place of the no-zero count shortcut.
+
+For a fixed fractional convention, let $n,t,m$ count strictly lower, tied and strictly higher observations in the mean class, with $n+t+m=f$. Assign a fraction $\lambda\in[0,1]$ of the tied mass to the left. In (4) replace $f-n$ by $m$ and use
+\begin{equation}
+ p=\frac{C+n+\lambda t}{N},\qquad q=p-h(d).
+\end{equation}
+The tied block contributes no internal variation. Its additional cross differences are $t(d+e)$, so the cross sum within the mean class becomes
+\begin{equation}
+ (m+t)d+(n+t)e .
+\end{equation}
+Adding $nd+me-P_a(d)-P_b(e)$ again gives (19) after including $B+R$. Thus enumeration of $(n,t)$ with (29) replacing $fd+nE$ gives the exact test. For an unrestricted choice on the maximizing segment, (11) puts its extremes at $\lambda=0,1$.
+
+\topic{Scope and reproducibility}
+If the mean lies between classes and ties are excluded, the cumulative split is fixed and (2) gives point identification whenever the remaining constraints are compatible. The proofs assume real-valued incomes with integer frequencies. A monetary grid can make the interpolated values in (16) inadmissible. Rounded totals require taking the union over feasible true totals, recomputing the mean and split for each table. The numerical bounds here apply to exact printed totals only.
+
+Run \texttt{python zanardi\_bounds.py} with Python 3.10 or later. The script uses integer cross-products and rational arithmetic for Table 1, checks the capacity formula on small integer grids and independently evaluates both conditional endpoint populations by weighted pair sums. The general validity of the results follows from the proofs above. Bibliographic priority remains open.
+
+\begingroup\small\setlength{\parskip}{0pt}
+\bibliographystyle{unsrt}\bibliography{zanardi_bounds}
+\endgroup
+\end{document}
