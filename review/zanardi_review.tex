@@ -1,0 +1,135 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,booktabs,array,microtype,fancyhdr,xcolor}
+\usepackage[margin=22mm,top=24mm,bottom=23mm,headheight=15pt]{geometry}
+\definecolor{ink}{HTML}{142C42}
+\definecolor{blue}{HTML}{096369}
+\usepackage[colorlinks,allcolors=blue,pdftitle={What do grouped incomes identify about Lorenz asymmetry?}]{hyperref}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\small\color{blue}ZANARDI INDICES\quad / \quad LITERATURE REVIEW}
+\fancyhead[R]{\sffamily\small\color{blue}19 DECEMBER 2026}
+\fancyfoot[L]{\small Research memorandum\quad$\cdot$\quad Evidence and proposed results}
+\fancyfoot[R]{\thepage}
+\newcommand{\topic}[1]{\par\medskip{\large\bfseries\color{blue}#1\par}\nobreak}
+\newcommand{\page}[1]{\clearpage\pdfbookmark[0]{#1}{p\thepage}{\LARGE\bfseries #1\par}\medskip}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+\begin{document}\color{ink}
+{\LARGE\bfseries What do grouped incomes identify about Lorenz asymmetry?\par}
+{\large Prior work, mathematical overlap and an exact counterexample\par}
+\topic{Editorial assessment}
+The five-family analysis in version 1.1.0 \cite{release} is a useful comparative note. An independent methods article would have a stronger case if it asked whether a grouped table determines even the sign of Zanardi's decentering. The construction on page 3 gives opposite signs while holding fixed the eleven Italian class counts and amounts, the overall mean, Gini and Pietra. It was developed for this review. It is separate from the released calculations and carries no claim of established priority.
+
+\topic{What survives a change of notation}
+Let $p=F(\mu)$, $q=L(p)$ and $H=p-q$, with $L$ the Lorenz curve, $\mu$ the mean and no atom at $\mu$. Write $G$ for Gini. Zanardi \cite{Zanardi1964} already gives $Z_1=p+q-1$ and $Z_2=q/p-(1-p)/(1-q)$ in (20) and (55). His (76)--(87) include the absolute scales and conditional normalizations. The following comparisons use the population definitions.
+
+\begingroup\small\renewcommand{\arraystretch}{1.23}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{39mm}>{\raggedright\arraybackslash}p{120mm}@{}}
+\toprule
+Claim in the note & Prior evidence and assessment\\\midrule
+First relative index & Damgaard and Weiner \cite{DW} define $S=p+q$. Shao and Krause \cite{sk} use MPS and MIS for the coordinates. Shao \cite{shao} calls their sum MDC. Thus $Z_1=S-1=\mathrm{MDC}-1$. Chen et al. \cite{chen} give $S=2-2P_L$ in their rotated convention. Equivalent definitions.\\
+Lognormal and gamma & Appendix B of \cite{DW} gives lognormal centering and the gamma sum of two incomplete gamma ratios. Its scale independence is explicit. The gamma sign requires a further argument, discussed on page 2.\\
+Pareto I, exponential and uniform & Shao \cite{shao}, equation (7) and Figure 7, studies the Pareto mean point and coordinate sum. The exponential is gamma with shape one. Uniform formulas follow from the quadratic Lorenz curve. Useful benchmarks with limited priority potential.\\
+Gini and Pietra & Standard population measures \cite{KK}. The comparison at common levels is a reproducible illustration. Twelve numerical cases do not establish originality.\\
+Reflection and matched pair & Jantzen \cite{jantzen} explicitly reflects power curves into Pareto curves of reciprocal exponent with equal Gini. Jekl and J\'ansk\'y \cite{jekl}, Figure 1 and (13), already give a symmetric pair with equal Gini and Hoover. The exact values for both Zanardi families add an illustration.\\
+Second relative index & No exact prior display of the elimination formula on page 2 was located in the inspected sources. It is a direct algebraic consequence of the original definitions. The inverse question has more content.\\
+\bottomrule
+\end{tabular}\endgroup
+
+\page{Two mathematical checks on originality}
+\topic{Gamma asymmetry and Ramanujan's function}
+For a gamma law of shape $k>0$ let $P$ denote the regularized lower incomplete gamma function. Put $p=P(k,k)$, $q=P(k+1,k)$ and $H=k^k e^{-k}/\Gamma(k+1)$. Berg and Pedersen \cite{berg}, Section 6, equations (21)--(22) of the linked manuscript, extend Ramanujan's function to positive real arguments. Substitution of $u=kt$ in (21) gives
+\begin{equation}
+ \theta(k)=1+\frac{q-1/2}{H}
+          =\frac{p-1/2}{H},\qquad
+ \frac{Z_1}{H}=2\theta(k)-1 .
+\end{equation}
+Their Proposition 3.1 and equation (22) give
+\begin{equation}
+ 2\theta(k)=\int_0^\infty k e^{-kt}\xi(1+t)\,dt,\qquad
+ \xi(1)=2/3,\quad \xi(+\infty)=1 .
+\end{equation}
+Since $\xi$ increases strictly on this interval, the integral is strictly between $2/3$ and one. Substituting $s=kt$ also shows that it decreases strictly as $k$ increases. Thus
+\begin{equation}
+ -H/3<Z_1<0,\qquad Z_2<0,\qquad
+ Z_1/H\ \text{decreases from }0\text{ to }-1/3 .
+\end{equation}
+The published result is about a special function. The translation into decentering is our deduction. The proof in the released note may be retained as an elementary alternative. The sign alone is too close to existing results to support a priority claim. Monotonicity here concerns the ratio, not $Z_1$ itself.
+
+\topic{Which information is redundant?}
+Let $z=Z_1$ and $w=Z_2$. Eliminating $p$ and $q$ yields
+\begin{equation}
+ p=\frac{1+H+z}{2},\quad q=\frac{1-H+z}{2},\quad
+ w=\frac{4Hz}{(1+H)^2-z^2}.
+\end{equation}
+At fixed $0<|z|<1$ the feasible interior has $0<H<1-|z|$. The derivative
+\begin{equation}
+ \frac{\partial(w/z)}{\partial H}
+ =\frac{4(1-H^2-z^2)}{[(1+H)^2-z^2]^2}>0
+\end{equation}
+shows that the pair $(z,w)$ identifies $H$ and the mean point away from centering. At $z=0$, both indices vanish for every lognormal shape. This singularity is relevant to estimation near zero. The inverse relationship appears useful as a lemma.
+
+\topic{Terminology matters}
+The later literature also discusses an area decomposition under the Zanardi name \cite{clem}. For example, the \href{https://www.if.ufrj.br/wp-content/uploads/2026/11/Dissertacao_Sharon_Teles_de_Azevedo_Chaves.pdf}{UFRJ dissertation by S. T. de A. Chaves}, (1.18), uses a difference of partial Gini coefficients. Equality with a point-based index cannot be assumed from the name alone.
+
+\page{An exact test using the Italian income table}
+\topic{What is observed}
+Table 1 on p.~461 \cite{Zanardi1964} gives $N=1{,}137{,}533$ declarations and $T=959{,}416{,}177$ thousand lire. Their mean $\mu=T/N=843.418325$ (rounded) falls in the third class $[750,1000]$, with $f=206{,}653$ observations and amount $B=176{,}265{,}502$. The preceding classes contain $C=694{,}183$ declarations and amount $A=339{,}358{,}773$. Use the counts and amounts in the \href{https://github.com/ozsp12/zanardi_index/blob/v1.1.0/assets/table1_printed.csv}{archived table}, since some printed cumulative ratios disagree with the totals.
+
+\topic{Two hypothetical completions}
+In each of the other ten classes give everyone the class mean. Within the third class set $E=B-f\mu>0$ and fix the total shortfall below $\mu$ at $D=400{,}000$. For $n$ observations below the mean and $m=f-n$ above it, set their respective average incomes to
+\begin{equation}
+ x=\mu-D/n,\qquad y=\mu+(D+E)/m .
+\end{equation}
+Take $n_A=10{,}000$ and $n_B=100{,}000$. In B both subgroups are constant. In A divide the upper subgroup into $r=98{,}000$ and $m-r$ observations, at $y-(m-r)\delta/m$ and $y+r\delta/m$, where $\delta=(n_B-n_A)E/[r(m-r)]$. All amounts below are rounded only for display.
+
+\begin{center}\small\renewcommand{\arraystretch}{1.14}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+Completion & Below mean & Upper block 1 & Upper block 2\\\midrule
+A & $10{,}000\times803.418325$ & $98{,}000\times846.270370$ & $98{,}653\times864.614584$\\
+B & $100{,}000\times839.418325$ & $106{,}653\times865.645313$ & ---\\\bottomrule
+\end{tabular*}
+\end{center}
+The two completions have identical class totals. Their Pietra coefficients coincide since $p=(C+n)/N$, $q=(A+n\mu-D)/T$ and $H=(C\mu-A+D)/T$. For the uncorrected empirical Gini, sum all unordered absolute pair differences and divide by $NT$. Pairs in distinct classes contribute the same amount because the classes are ordered and their totals fixed. The cross-subgroup contribution in the third class is $nm(y-x)=fD+nE$. The split in A adds $r(m-r)\delta=(n_B-n_A)E$, exactly offsetting the difference.
+
+\begin{center}\small\renewcommand{\arraystretch}{1.18}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\toprule
+ & $G$ & $H$ & $p$ & $q$ & $Z_1$ & $Z_2$\\\midrule
+A & .35381203 & .25695615 & .619044 & .362088 & $-.018868$ & $-.012277$\\
+B & .35381203 & .25695615 & .698163 & .441206 & $+.139369$ & $+.091795$\\\bottomrule
+\end{tabular*}
+\end{center}
+\textbf{Implication.} The grouped observations alone do not determine the sign. At the common values of $G,H$ constructed here, even adding both statistics fails to determine it. These values are hypothetical, not estimates of the historical microdata. The example permits real incomes with integer counts and no observations at the mean. Its empirical Lorenz polygon has a unique maximum gap at a corner. The definition uses the mean split, without requiring a differentiable tangent. The companion script verifies both equalities with rational arithmetic.
+
+\page{A defensible independent article}
+\topic{Proposed title and central question}
+\textit{Can grouped incomes identify Lorenz asymmetry? Sharp bounds for Zanardi's decentering indices.} The main question is whether every individual distribution compatible with the observations has the same direction of decentering. The construction on page 3 is a failure of identification for one table. A general answer should also specify when the sign is forced by the observations.
+
+\topic{The closest results to address}
+Melot \cite{melot}, Proposition 4.2, gives the attainable Gini interval $[h,2h-h^2)$ at fixed Hoover coefficient $h\in(0,1)$. The classical bounds of Gastwirth \cite{gast}, reproduced in equations (1.7)--(1.8) of Shi and Zhang \cite{shi}, are even closer. With mean normalized to one, cut the distribution at one into groups of masses $p,1-p$ and means $1-h/p,1+h/(1-p)$. Substitution yields
+\begin{equation}
+ G_L=h,\qquad G_U=h+h(p-h)+h(1-p)=2h-h^2 .
+\end{equation}
+The cancellation of $p$ warns against claiming a new marginal Gini bound. Shi and Zhang also treat unknown bracket boundaries. Our proposed problem fixes bracket boundaries, counts and amounts and asks for the feasible signs of two other statistics, optionally conditional on known $G,H$.
+
+\topic{A constructive route to sharp bounds}
+For a finite table with one class $[\ell,u]$ straddling $\mu$, retain the notation of page 3. With no ties at $\mu$ and both subgroups nonempty, the necessary and sufficient constraints on their shortfall are
+\begin{equation}
+ D>0,\quad D+E>0,\quad D\le n(\mu-\ell),\quad
+ D+E\le(f-n)(u-\mu).
+\end{equation}
+Necessity follows by summing individual bounds. Sufficiency follows by assigning the two values in (6). For open class ends make the corresponding inequalities strict. Check empty subgroups separately. A known $H$ fixes $D$. At each feasible integer $n$, calculate $p,q$ as on page 3 and map them through (4). In particular $Z_1=2(C+n)/N-1-H$. Thus the sign question reduces to whether the feasible counts straddle $N(1+H)/2-C$.
+
+For an additional Gini constraint, split the mean class into two ordered blocks. All cross-block contributions are fixed. Within each block the minimum pair sum is zero. Convexity gives a maximum on the closed box with fixed sum at a vertex, where all but at most one observation take endpoint values. An open top bracket can be capped using its total and lower bound. Interpolating between the constant vector and an extremizer scales all internal differences linearly. This supplies an interval test, subject to endpoint attainability. A submission should state the full theorem with ties, discreteness and rounding, compare its proof with existing grouping bounds, and test it on a second dataset.
+
+\textbf{Recommendation.} Develop the identification paper. Retain the five families as benchmarks and the gamma proof as a secondary result. Reserve any claim of priority until the missing texts and the grouping literature have been checked directly.
+
+\page{Search scope and references}
+This targeted review compared the numbered results in the released note with publicly accessible papers, author manuscripts, bibliographic records and academic repositories. Searches in English and Italian combined \emph{scentramento}, Zanardi, Lorenz asymmetry, mean division point, MPS, MIS, MDC, Pietra, Hoover, power--Pareto reflection, gamma, Ramanujan and grouped Gini bounds. Claims on pages 1--2 distinguish an explicit precedent from a deduction under another notation. Pages 3--4 contain proposed analysis. The search was neither an exhaustive bibliometric survey nor a certification of priority.
+
+\textbf{Open bibliographic checks.} The references in Clementi et al. \cite{clem} identify G. Zanardi (1965), \emph{L'asimmetria statistica delle curve di concentrazione}, Ricerche Economiche 19, 355--396, and A. Tarsitano (1988), \emph{Measuring asymmetry of the Lorenz curve}, Ricerche Economiche 42, 507--519. I could not verify their full texts. The 1972 bound was checked through \cite{shi}. Before submission, trace citations to these papers and check finite-sample bounds under fixed group totals in EconLit, Scopus or Web of Science. No matching fixed-table construction was found in the material reviewed.
+\begingroup\small\setlength{\parskip}{0pt}
+\bibliographystyle{unsrt}\bibliography{zanardi_review}
+\endgroup
+\end{document}
