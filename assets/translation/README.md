@@ -2,6 +2,8 @@
 
 [Italian text](../../paper_original_text/italian.txt) · [Raw OCR](../../paper_original_text/italian_ocr.txt) · [English text](../../paper_translated/english.txt) · [Scores](scores.csv) · [Term pairs](term_pairs.csv)
 
+The [translation review](../translation_review.pdf) compares 151 prose units and all 96 numbered equations against the Italian facsimile. The report distinguishes semantic judgments from the lexical measures below. Its [LaTeX source](../../src/translation_review.tex) contains the individual findings. Compile twice with pdfLaTeX.
+
 The comparison uses 21 blocks covering printed pages 431–465. The blocks follow the Italian pagination, with adjustments for figure captions and sentences crossing page boundaries. They approximate the original layout. The English file omits the translator's notes and the added bibliography. It retains mathematical expressions in TeX notation.
 
 | Measure | Result | Interpretation |

@@ -1,0 +1,370 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,booktabs,microtype,xcolor}
+\usepackage[margin=20mm,top=19mm,bottom=19mm,footskip=10mm]{geometry}
+\usepackage[bookmarks=true,hidelinks,pdftitle={Zanardi (1964) | Translation review}]{hyperref}
+\definecolor{ink}{HTML}{172D3E}
+\definecolor{blue}{HTML}{146579}
+\definecolor{rust}{HTML}{A23715}
+\newcommand{\diff}[1]{{\color{rust}\mathbf{#1}}}
+\newcommand{\heading}[2]{\noindent{\small\sffamily\bfseries\color{blue}ZANARDI\enspace / \enspace 1964\hfill #1}\par
+{\color{blue}\hrule}\vspace{5mm}
+{\LARGE\bfseries #2\par}\vspace{1mm}}
+\newcommand{\topic}[1]{\vspace{3mm}\par{\large\bfseries\color{blue}#1}\par}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\newcommand{\legend}{\small\textcolor{rust}{\textbf{Bold values}} differ from the printed values at their displayed precision.}
+\usepackage{array,fancyhdr}
+\pagestyle{fancy}\fancyhf{}\renewcommand{\headrulewidth}{0pt}
+\fancyfoot[L]{\small\sffamily\color{blue}ITALIAN / ENGLISH \quad Translation review \quad\textbullet\quad f0c3aa90}
+\fancyfoot[R]{\small\sffamily\thepage}
+\newcommand{\flag}[1]{\textcolor{rust}{\textbf{#1}}}
+\newcommand{\entry}[5]{#1 & #2 & #3 & \sffamily #4 & #5\\[4.5pt]}
+\begin{document}\color{ink}
+\fontsize{11}{13.5}\selectfont\pdfbookmark[0]{Findings}{summary}
+\heading{REVIEW \quad / \quad pp. 431--465}{Semantic equivalence and equation fidelity}
+{\large Giampaolo Zanardi, \emph{On the Conditional Asymmetry of Concentration Curves}\\[2pt] \emph{Decentering} \quad $\cdot$ \quad Italian original and English edition}
+
+\topic{Findings}
+The English edition preserves the argument from the geometry of concentration curves to the comparison of regional incomes. No reversal of a substantive claim or omission of a complete argument emerged in the review. Two passages merit revision. The translation drops part of a directed-segment identity on p.~443, and the reference to column 3 on p.~465 no longer identifies the intended group of Table~2 after the change in layout.
+
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrl@{}}
+\toprule
+Material & Reviewed & Unflagged & Remaining findings\\\midrule
+Prose units &151&143&6 clarifications and 2 local revisions\\
+Numbered equations &96&86&1 matching formula with a caveat, 8 edits and 1 tag\\
+\bottomrule
+\end{tabular*}
+
+\topic{What changes in the mathematics}
+In 87 of 96 displays the formula and its identifier agree after typographic normalization, including the signed-length caveat in (23). Equation (54) restores a duplicated number. The other eight changes concern operations or notation. Five are described in the English notes, in (26), (42), (65), (85) and (87). Three further changes warrant explicit documentation.
+
+\textbf{(11), p.~434.} The printed plus between two products becomes an equality. Substituting $q_h=1-p_h$ into (7) gives
+\[
+  \frac{S_{x_h}}{2A}=(g(p_h)+1)(p_h-\tfrac12)
+  =\left(\frac{x_h}{A}+1\right)(p_h-\tfrac12).
+\]
+The equality preserves the derivation. The printed sum would count the same quantity twice.
+
+\textbf{(41), p.~447.} The angle $E'\widehat{G}G'$ above $CG'$ becomes the segment $E'G'$. This agrees with the length ratio used to evaluate the tangent, since $CG'=1$.
+
+\textbf{(68), p.~455.} The English left side adds a prime distinguishing the new relative index from the absolute one in (67). The editorial note discusses only the missing absolute values. With Lucania's printed means, $265.196\times1122.856<559.721^2$. An external $\pm$ cannot make the square root real. A possible extension, explicitly separate from the text, is $\operatorname{sgn}(r)\sqrt{|r|}$ for $r=(A_sA_d-A^2)/(AA_d)$.
+
+\topic{Scope and reading guide}
+The comparison pairs the scanned Italian pages with \texttt{paper\_translated/main.tex} at revision \texttt{f0c3aa90}. Each prose row gives the first printed page, English line or range and the proposition checked. The two synopsis entries and numbered cases count separately. A sentence interrupted by displays stays together, as do formula labels within a summary list. Footnotes are read in context. The equation register checks signs, limits, labels, factors and grouping against the scan. It treats \emph{tg} and $\tan$, spacing and display punctuation as typographic variants.
+
+These are editorial judgments. The counts describe the review units, without estimating a probability of correctness. Table cells, drawings and the added bibliography fall outside these counts. For the numerical comparison see \texttt{assets/reproduction.pdf}.
+
+\textcolor{blue}{\href{https://github.com/ozsp12/zanardi_index/blob/f0c3aa90a37521d078c8c385d0f30990cf9fdf13555b3f0fdd94cf96fa647d19/paper_original/Zanardi_1964.pdf}{Italian facsimile}\quad $\cdot$\quad \href{https://github.com/ozsp12/zanardi_index/blob/f0c3aa90a37521d078c8c385d0f30990cf9fdf13555b3f0fdd94cf96fa647d19/paper_translated/main.tex}{English source}\quad $\cdot$\quad \href{https://github.com/ozsp12/zanardi_index/blob/f0c3aa90a37521d078c8c385d0f30990cf9fdf13555b3f0fdd94cf96fa647d19/paper_translated/main.pdf}{English edition}}
+\clearpage\normalsize\pdfbookmark[0]{Paragraphs 1--30}{Paragraphs0}
+\heading{PARAGRAPHS \quad / \quad 1--30}{From concentration to asymmetry}
+\normalsize IT gives the printed page. EN gives the line in \texttt{main.tex}. Clarify flags a potential ambiguity. Revise identifies a local loss.\par
+\begingroup\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}r r r l >{\raggedright\arraybackslash}p{112mm}@{}}
+\toprule
+Unit & IT & EN & Finding & Semantic comparison\\\midrule
+\entry{1}{431}{42}{Aligned}{Four topics progress from curve properties to symmetry.}
+\entry{2}{431}{44}{Aligned}{Both index families, conditioning and application appear in order.}
+\entry{3}{431}{49}{Aligned}{Variation in space and time concerns the same phenomenon.}
+\entry{4}{432}{51}{Aligned}{Shape analysis aims at fuller statistical description.}
+\entry{5}{432}{53}{Aligned}{Reservations about earlier results remain qualified (note 1).}
+\entry{6}{432}{55}{Aligned}{The preliminary review precedes the central question.}
+\entry{7}{432}{57}{Aligned}{Minimum share, monotonicity and triangular region survive (note 2).}
+\entry{8}{432}{59--63}{Aligned}{Continuous support and relative frequency yield the same mean.}
+\entry{9}{433}{66--68}{\flag{Clarify}}{Both refer to the equation of the tangent. Clarify that $g$ gives its slope, the relative quantile.}
+\entry{10}{433}{70--71}{Aligned}{The vertical gap ends on the equality line.}
+\entry{11}{433}{72--74}{Aligned}{Stationarity still requires unit slope.}
+\entry{12}{433}{76}{Aligned}{The tangent at $p_a$ is parallel to the equality line.}
+\entry{13}{433}{78--80}{Aligned}{The corresponding observation equals the mean.}
+\entry{14}{433}{82}{Aligned}{Mean and maximum gap occur at the same rank.}
+\entry{15}{434}{85--91}{Aligned}{Deviation about a general value specializes to the mean and median (note 3).}
+\entry{16}{434}{93}{Aligned}{Pietra's result dates to 1914, distinct from the 1915 imprint in note 4.}
+\entry{17}{434}{95}{Aligned}{The quotation retains tangency and twice the mean as divisor.}
+\entry{18}{434}{97}{\flag{Clarify}}{Midpoint follows \emph{punto di mezzo}. Specify $p=1/2$ to exclude arc length.}
+\entry{19}{434}{99}{Aligned}{The segments are $AA'$ and $MG$, respectively.}
+\entry{20}{434}{101--102}{Aligned}{Intersection with $CG$ fixes the coordinate sum.}
+\entry{21}{434}{103--106}{Aligned}{The abscissa of $H$ is isolated across the page break. See (11).}
+\entry{22}{435}{107}{Aligned}{Fixing $H$ requires a constant deviation ratio.}
+\entry{23}{435}{110}{Aligned}{Rotation puts equality on the horizontal axis (note 5).}
+\entry{24}{435}{112--115}{Aligned}{The perpendicular through $G_1$ defines $H_1$ and its projection.}
+\entry{25}{435}{116--119}{Aligned}{The second projection uses a difference.}
+\entry{26}{435}{120}{Aligned}{Sum and difference are assigned to the correct axes.}
+\entry{27}{435}{122}{Aligned}{The use concerns mathematical asymmetry specifically.}
+\entry{28}{435}{126}{Aligned}{The discussion turns to curve shapes.}
+\entry{29}{435}{128}{Aligned}{The two tasks retain the qualification about feasibility of measurement.}
+\entry{30}{436}{131}{Aligned}{The distinction among measures, indices and indications survives.}
+\bottomrule\end{tabular}\endgroup
+\clearpage\normalsize\pdfbookmark[0]{Paragraphs 31--60}{Paragraphs30}
+\heading{PARAGRAPHS \quad / \quad 31--60}{Symmetry, centering and displacement}
+\normalsize IT gives the printed page. EN gives the line in \texttt{main.tex}. Clarify flags a potential ambiguity. Revise identifies a local loss.\par
+\begingroup\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}r r r l >{\raggedright\arraybackslash}p{112mm}@{}}
+\toprule
+Unit & IT & EN & Finding & Semantic comparison\\\midrule
+\entry{31}{436}{133}{Aligned}{The claim about measurability retains its time qualification.}
+\entry{32}{436}{135}{Aligned}{Three concepts each capture part of asymmetry.}
+\entry{33}{436}{137}{Aligned}{Gini's test uses absolute deviations about the median (note 6).}
+\entry{34}{436}{139}{Aligned}{The alternative uses zero variability of centres (note 7).}
+\entry{35}{436}{141}{Aligned}{Acceptance of both definitions remains provisional.}
+\entry{36}{436}{143}{Aligned}{The quotation preserves even sample size, pairwise balance and aggregate compensation (note 8).}
+\entry{37}{437}{145}{Aligned}{The stated inclusion runs from mathematical to statistical symmetry.}
+\entry{38}{437}{147}{Aligned}{Both rotated variables replace the density representation.}
+\entry{39}{437}{149}{Aligned}{Centering remains distinct from either symmetry.}
+\entry{40}{437}{151}{Aligned}{Crossing the centre defines centering. Departure sets its degree.}
+\entry{41}{437}{153}{Aligned}{Culminating curves peak on the median ordinate (note 9).}
+\entry{42}{437}{155}{Aligned}{Coincidence of $A$ and $H$ entails equal abscissas.}
+\entry{43}{437}{157}{Aligned}{Mathematical symmetry implies centering via the maximum.}
+\entry{44}{438}{159}{Aligned}{The converse is rejected. Necessity and sufficiency remain distinct.}
+\entry{45}{438}{161}{Aligned}{Statistical symmetry remains independent of centering.}
+\entry{46}{438}{163}{Aligned}{Both signs and unsigned mathematical asymmetry are distinguished.}
+\entry{47}{438}{165}{Aligned}{The mean ordinate and Gini's alternatives remain distinct (notes 10--11).}
+\entry{48}{438}{167}{Aligned}{Both directions of the orthogonal and oblique comparison survive (note 12).}
+\entry{49}{438}{169}{Aligned}{Decentering remains the first topic.}
+\entry{50}{440}{175}{Aligned}{Curves 1 and 2 illustrate centering, 3 and 4 its absence.}
+\entry{51}{440}{177}{Aligned}{Position relative to $H$ sets the sign. Finer subdivisions remain excluded (note 13).}
+\entry{52}{440}{180--183}{Aligned}{Cases at or below the mean and their share of total magnitude are distinguished.}
+\entry{53}{440}{185}{Aligned}{Position relative to $CG$ determines the construction.}
+\entry{54}{441}{186}{Aligned}{Triangles replace curves while retaining the point of tangency.}
+\entry{55}{441}{189--191}{Aligned}{Coincident points give the unit-sum criterion.}
+\entry{56}{442}{193--194}{Aligned}{The empirical sum is compared with its centered value.}
+\entry{57}{443}{195--198}{Aligned}{Holding each coordinate fixed gives the same displacement.}
+\entry{58}{443}{199}{Aligned}{Both constructions justify the first index.}
+\entry{59}{443}{201--205}{Aligned}{The directed segment supplies magnitude and sense.}
+\entry{60}{443}{207}{Aligned}{Approaching $B$ gives the positive limit.}
+\bottomrule\end{tabular}\endgroup
+\clearpage\normalsize\pdfbookmark[0]{Paragraphs 61--90}{Paragraphs60}
+\heading{PARAGRAPHS \quad / \quad 61--90}{Bounds and conditional indices}
+\normalsize IT gives the printed page. EN gives the line in \texttt{main.tex}. Clarify flags a potential ambiguity. Revise identifies a local loss.\par
+\begingroup\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}r r r l >{\raggedright\arraybackslash}p{112mm}@{}}
+\toprule
+Unit & IT & EN & Finding & Semantic comparison\\\midrule
+\entry{61}{443}{209}{Aligned}{Membership in $CG$ gives zero.}
+\entry{62}{443}{211}{\flag{Revise}}{The value $-1$ survives. Restore the explicit directed segment $\overleftarrow{AH_0}=OG$ omitted before $-\sqrt2/2$.}
+\entry{63}{443}{213}{Aligned}{All remaining cases are intermediate.}
+\entry{64}{444}{216}{Aligned}{A second range argument follows.}
+\entry{65}{444}{218}{Aligned}{Both shares approach one at $B$.}
+\entry{66}{444}{219}{Aligned}{Their sum is unity on $CG$.}
+\entry{67}{444}{220}{Aligned}{Both approach zero at $O$.}
+\entry{68}{444}{222}{Aligned}{Bounds and the absence of units are retained.}
+\entry{69}{444}{224--226}{Aligned}{Both offsets are measured from $H_0$.}
+\entry{70}{444}{228--229}{\flag{Clarify}}{Both texts speak of dependence on deviation alone. Equation (26) uses $S_A/(2A)$, requiring a fixed mean for that reading.}
+\entry{71}{444}{230--231}{Aligned}{Substitution gives two forms of the same index.}
+\entry{72}{445}{232--234}{Aligned}{Absolute indices may retain either sign.}
+\entry{73}{445}{236--238}{Aligned}{The maximum of the numerator normalizes the absolute index.}
+\entry{74}{445}{240}{Aligned}{Three auxiliary curves share the constructed parallel.}
+\entry{75}{445}{242--243}{Aligned}{Equal deviations coexist with unequal decentering.}
+\entry{76}{445}{244}{Aligned}{The two endpoints and the centered vertex are correctly assigned.}
+\entry{77}{445}{247--249}{Aligned}{Equal deviation defines the restricted range across pp.~445--446.}
+\entry{78}{446}{251--252}{Aligned}{The signed displacement refers back to (24).}
+\entry{79}{446}{253--256}{Aligned}{Holding deviation fixed gives two equivalent maximum formulas.}
+\entry{80}{446}{257--259}{Aligned}{The relative maximum becomes the divisor.}
+\entry{81}{446}{261--264}{Aligned}{Substitution retains the two conditional branches.}
+\entry{82}{447}{265--267}{Aligned}{The conditional divisor is identified as the restricted maximum.}
+\entry{83}{447}{269--270}{Aligned}{Both geometric definitions are recalled.}
+\entry{84}{447}{271--272}{Aligned}{Unit axes justify cancellation of the common factor.}
+\entry{85}{447}{273}{Aligned}{The rays through $E$ and $A$ reach $E'$ and $F'$ in order.}
+\entry{86}{447}{275--278}{\flag{Clarify}}{The scan reads \emph{strutture}. English interprets this as lengths. Retain the directed sense for negative values.}
+\entry{87}{448}{281--282}{Aligned}{Each relative index uses its own scale to recover the same absolute index.}
+\entry{88}{448}{284}{Aligned}{The second construction uses both coordinate axes.}
+\entry{89}{448}{286}{Aligned}{The triangle shortcut and the printed Fig.~3 reference survive.}
+\entry{90}{448}{288}{Aligned}{Approaching $B$ on $BC$ increases rightward displacement.}
+\bottomrule\end{tabular}\endgroup
+\clearpage\normalsize\pdfbookmark[0]{Paragraphs 91--121}{Paragraphs90}
+\heading{PARAGRAPHS \quad / \quad 91--121}{The second family of indices}
+\normalsize IT gives the printed page. EN gives the line in \texttt{main.tex}. Clarify flags a potential ambiguity. Revise identifies a local loss.\par
+\begingroup\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}r r r l >{\raggedright\arraybackslash}p{112mm}@{}}
+\toprule
+Unit & IT & EN & Finding & Semantic comparison\\\midrule
+\entry{91}{448}{290--292}{Aligned}{Unit height makes $DC$ the index.}
+\entry{92}{448}{294}{Aligned}{Approaching $O$ on $OC$ increases leftward displacement.}
+\entry{93}{448}{296--298}{Aligned}{Unit width makes $SC$ the index.}
+\entry{94}{451}{301}{Aligned}{Fixed $D$ and moving $S$ define the three intersections in sequence.}
+\entry{95}{451}{303}{Aligned}{The mean below the overall mean is common to these curves.}
+\entry{96}{451}{305--306}{Aligned}{The intermediate curve has strictly interior displacement.}
+\entry{97}{451}{307--308}{Aligned}{Subtraction satisfies the proposed bound.}
+\entry{98}{451}{310}{Aligned}{Both directions use the same index.}
+\entry{99}{451}{312}{Aligned}{Equal components give zero.}
+\entry{100}{451}{313}{Aligned}{The positive extreme requires $(d,s)=(1,0)$.}
+\entry{101}{451}{314}{Aligned}{The negative extreme requires $(d,s)=(0,1)$.}
+\entry{102}{451}{315}{Aligned}{At fixed $d$ the upper endpoint is $d$.}
+\entry{103}{451}{316}{Aligned}{At fixed $s$ the lower endpoint is $-s$.}
+\entry{104}{452}{317}{Aligned}{The interior positive case excludes both endpoints.}
+\entry{105}{452}{318}{Aligned}{The negative case bounds the absolute value by $s$.}
+\entry{106}{452}{324--326}{Aligned}{Both axes have unit length.}
+\entry{107}{452}{328}{Aligned}{Transfers to the opposite axes preserve the two lengths.}
+\entry{108}{452}{330--334}{Aligned}{The two diagrams encode opposite signs.}
+\entry{109}{452}{336--343}{Aligned}{Both angles lead to the coordinate difference across pp.~452--453.}
+\entry{110}{453}{345--353}{Aligned}{The integrals give means below and above $A$, respectively.}
+\entry{111}{453}{355--359}{Aligned}{The zero condition becomes a geometric mean across pp.~453--454.}
+\entry{112}{454}{362}{Aligned}{The centering criterion remains necessary and sufficient.}
+\entry{113}{454}{364--368}{Aligned}{A change of scale defines the second absolute index.}
+\entry{114}{454}{370}{Aligned}{The variable and the absolute index have the same units.}
+\entry{115}{454}{372--376}{Aligned}{Another difference uses the squares of the means.}
+\entry{116}{454}{378--379}{Aligned}{Absolute value precedes the square root. The sign is assigned separately.}
+\entry{117}{455}{381--382}{Aligned}{The new index is explicitly relative. See the label and domain issues in (68).}
+\entry{118}{455}{384}{\flag{Clarify}}{Fig.~9 is the printed reference. The actual geometric construction appears under Fig.~10 on p.~462.}
+\entry{119}{455}{386--387}{Aligned}{The three vertices have a common normalized deviation.}
+\entry{120}{455}{388--390}{Aligned}{The zero, observed and restricted maximum cases remain in order.}
+\entry{121}{455}{392--394}{Aligned}{The divisor is the maximum under the fixed-deviation restriction.}
+\bottomrule\end{tabular}\endgroup
+\clearpage\normalsize\pdfbookmark[0]{Paragraphs 122--151}{Paragraphs121}
+\heading{PARAGRAPHS \quad / \quad 122--151}{Interpretation, estimation and application}
+\normalsize IT gives the printed page. EN gives the line in \texttt{main.tex}. Clarify flags a potential ambiguity. Revise identifies a local loss.\par
+\begingroup\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}r r r l >{\raggedright\arraybackslash}p{112mm}@{}}
+\toprule
+Unit & IT & EN & Finding & Semantic comparison\\\midrule
+\entry{122}{456}{397--405}{Aligned}{The conditional maximum and signed interpretation survive the rearrangement.}
+\entry{123}{456}{407--418}{Aligned}{The first family lists the absolute index, both maxima and both normalized indices.}
+\entry{124}{457}{420--421}{Aligned}{The coordinate sum remains the first family's starting point.}
+\entry{125}{457}{422--433}{Aligned}{The second family follows the same order. The relative label changes in (85).}
+\entry{126}{457}{434--435}{Aligned}{The second family derives from a difference of ratios. See (87).}
+\entry{127}{457}{437}{Aligned}{Economic meaning is tied to empirical investigations.}
+\entry{128}{457}{439}{Aligned}{Recipients and income shares remain distinct. Note 14 gives both zero conditions.}
+\entry{129}{457}{442}{Aligned}{At fixed variability and concentration, both groups improve relatively while their sizes change oppositely. The reverse case survives.}
+\entry{130}{458}{444}{Aligned}{Preference for positive decentering retains the proviso on concentrated power and inequality.}
+\entry{131}{458}{446}{Aligned}{Preference for negative decentering retains the social protection proviso and centered comparator.}
+\entry{132}{458}{448}{Aligned}{Both judgments remain hypotheses requiring empirical support.}
+\entry{133}{458}{450}{Aligned}{The topic shifts to practical estimation.}
+\entry{134}{458}{452}{Aligned}{Class totals provide points on the curve.}
+\entry{135}{458}{454--455}{Aligned}{The cumulative shares are evaluated at upper class limits.}
+\entry{136}{458}{456}{Aligned}{The parabolic assumption remains local.}
+\entry{137}{458}{458--464}{Aligned}{Three consecutive points must span the tangency. Unit slope determines its abscissa.}
+\entry{138}{459}{467--475}{Aligned}{The three point pairs determine the coefficients in order.}
+\entry{139}{459}{477--481}{Aligned}{The fitted coordinates determine the remaining constants and allow the indices of II.9 to be calculated.}
+\entry{140}{460}{483}{Aligned}{The second annual supplementary tax declaration and March 1952 citation agree (note 15).}
+\entry{141}{460}{485}{Aligned}{National and regional class totals support three-point fitting.}
+\entry{142}{460}{487}{Aligned}{The first three columns supply data, the remainder the calculations.}
+\entry{143}{460}{489--500}{Aligned}{Coefficients and fitted coordinates $(0.6914,0.4288)$ retain printed precision.}
+\entry{144}{460}{501--506}{Aligned}{The three constants follow (94)--(96). English preserves the displayed rounded results.}
+\entry{145}{463}{569--581}{Aligned}{The worked indices follow (76)--(87). Line 578 removes a prime from the conditional maximum, consistent with (84).}
+\entry{146}{463}{582--587}{Aligned}{The shorter calculation retains the values 0.1202 and 0.0799.}
+\entry{147}{463}{589}{\flag{Clarify}}{The small positive gap is correctly interpreted. The income plot is under Fig.~9 despite the reference to Fig.~10.}
+\entry{148}{465}{641}{Aligned}{National results accompany Piedmont and Lucania.}
+\entry{149}{465}{643}{Aligned}{Piedmont is slightly positive and Lucania slightly negative.}
+\entry{150}{465}{645}{\flag{Revise}}{The comparison and both welfare claims survive. Replace \emph{column 3} by \emph{group (3), last and third-to-last rows} in the stacked English table.}
+\entry{151}{465}{647}{Aligned}{The author treats the application as preliminary and defers further analysis.}
+\bottomrule\end{tabular}\endgroup
+\clearpage\normalsize\pdfbookmark[0]{Equations 1--32}{Equations0}
+\heading{EQUATIONS \quad / \quad 1--32}{Curve geometry and the first index}
+\normalsize IT gives the printed page. EN gives the line in \texttt{main.tex}. Edited flags a change to the expression. Tag refers to numbering alone.\par
+\begingroup\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}r r r l >{\raggedright\arraybackslash}p{112mm}@{}}
+\toprule
+Eq. & IT & EN & Finding & Mathematical comparison\\\midrule
+\entry{1}{432}{60}{Match}{Both integrals start at $c_1$. Only the second weights by $z/A$.}
+\entry{2}{432}{62}{Match}{Both upper limits are $c_2$, giving unity and $A$.}
+\entry{3}{433}{67}{Match}{The derivative reduces to $xf(x)/(Af(x))=x/A$.}
+\entry{4}{433}{71}{Match}{The minus sign precedes barred $q$.}
+\entry{5}{433}{73}{Match}{Both derivative forms end at zero with the same sign.}
+\entry{6}{433}{79}{Match}{Evaluation at $p_a$ retains $x/A=1$.}
+\entry{7}{434}{86}{Match}{The subtraction includes the full term $(g(p)-1)/2$.}
+\entry{8}{434}{88}{Match}{$S_A/(2A)$ equals both the gap and $-\bar q_a$.}
+\entry{9}{434}{90}{Match}{The median subscript and rank $1/2$ agree.}
+\entry{10}{434}{102}{Match}{The ordinate complements the abscissa.}
+\entry{11}{434}{104}{\flag{Edited}}{The scan joins two products with $+$. English uses $=$. Since $g(p_h)=x_h/A$, the products coincide. Adding them doubles the result of (7) and contradicts (12).}
+\entry{12}{435}{106}{Match}{The outer half multiplies the ratio plus unity, with divisor $x_h+A$.}
+\entry{13}{435}{113}{Match}{$OC_1$ equals the sum and $\sqrt2$ times $OG_1$.}
+\entry{14}{435}{115}{Match}{The sum divided by $\sqrt2$ gives the horizontal projection.}
+\entry{15}{435}{117}{Match}{The difference uses $H_1H'_1$ and $\sqrt2 H_1G_1$.}
+\entry{16}{435}{119}{Match}{The vertical projection divides the difference by $\sqrt2$.}
+\entry{17}{440}{181}{Match}{The frequency integral ends at $A$, starting at $c_1$.}
+\entry{18}{440}{182}{Match}{Weighted and rank integrals retain their respective bounds.}
+\entry{19}{441}{190}{Match}{$q_a=1-p_a$ in the centered case.}
+\entry{20}{442}{194}{Match}{First relative index equals the sum minus one.}
+\entry{21}{443}{196}{Match}{$AH'$ subtracts the complement of $p_a$ from $q_a$.}
+\entry{22}{443}{198}{Match}{$AH''$ subtracts the complement of $q_a$ from $p_a$.}
+\entry{23}{443}{202}{\flag{Caution}}{The half-diagonal is reproduced. The radical yields a magnitude, so the final signed equality requires the positive branch or an orientation convention.}
+\entry{24}{443}{204}{Match}{The scale factor is $\sqrt2$ with direction supplied by the prose.}
+\entry{25}{444}{225}{Match}{Both coordinate offsets have factor two.}
+\entry{26}{444}{229}{\flag{Edited}}{The last parenthesis for $q_0$ is malformed in print. English gives $(1-S_A/(2A))/2$, as required by $1-p_0$.}
+\entry{27}{444}{231}{Match}{Both branches divide by $2A$. The signs of $S_A$ are minus then plus.}
+\entry{28}{445}{233}{Match}{The two numerators of (27) stand alone without primes.}
+\entry{29}{445}{237}{Match}{The absolute index is divided by its maximum.}
+\entry{30}{445}{243}{Match}{All four lengths equal $S_A/(2A)$.}
+\entry{31}{446}{248}{Match}{The two denominators are $H_0D'$ and $H_0S'$.}
+\entry{32}{446}{252}{Match}{The unconditioned index repeats (24).}
+\bottomrule\end{tabular}\endgroup
+\clearpage\normalsize\pdfbookmark[0]{Equations 33--64}{Equations32}
+\heading{EQUATIONS \quad / \quad 33--64}{Normalization and group means}
+\normalsize IT gives the printed page. EN gives the line in \texttt{main.tex}. Edited flags a change to the expression. Tag refers to numbering alone.\par
+\begingroup\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}r r r l >{\raggedright\arraybackslash}p{112mm}@{}}
+\toprule
+Eq. & IT & EN & Finding & Mathematical comparison\\\midrule
+\entry{33}{446}{254}{Match}{Cancellation of the square roots leaves $1-S_A/(2A)$.}
+\entry{34}{446}{256}{Match}{The maximum is $2q_0=2(1-p_0)$.}
+\entry{35}{446}{258}{Match}{Both lengths are doubled before division by the relative maximum.}
+\entry{36}{446}{262}{Match}{Both coordinate forms repeat the signs and divisors of (27).}
+\entry{37}{446}{264}{Match}{The offsets divide by $1-p_0$ and $q_0$, then by the common scale $2A-S_A$ in expanded form.}
+\entry{38}{447}{266}{Match}{Unprimed absolute index over conditional maximum.}
+\entry{39}{447}{270}{Match}{The conditional ratio precedes the simple index.}
+\entry{40}{447}{272}{Match}{$\sqrt2$ cancels to give $H_0A/GC$.}
+\entry{41}{447}{276}{\flag{Edited}}{The numerator is $E'\widehat{G}G'$ in print. English uses a segment in place of the angle, consistent with the length $E'G'$ and $CG'=1$.}
+\entry{42}{447}{277}{\flag{Edited}}{The intermediate $F''G'$ becomes $F'G'$, matching the intersection and final segment.}
+\entry{43}{448}{282}{Match}{Multipliers are $2A$ and $2A-S_A$, respectively.}
+\entry{44}{448}{291}{Match}{$DC/BC$ reduces to $d$.}
+\entry{45}{448}{297}{Match}{$SC/OC$ reduces to $s$.}
+\entry{46}{451}{306}{Match}{Both inequalities are strict, between zero and $d$.}
+\entry{47}{451}{308}{Match}{The second relative index uses $d-s$ in that order.}
+\entry{48}{452}{325}{Match}{The component difference is $DC-SC$.}
+\entry{49}{452}{331}{Match}{Substituting $S''C$ gives $DS''$.}
+\entry{50}{452}{333}{Match}{Substituting $D''C$ gives $-SD''$.}
+\entry{51}{452}{337}{Match}{$AP/OP=DC/OC$ gives the tangent of $\alpha$.}
+\entry{52}{452}{338}{Match}{$AQ/BQ=SC/BC$ gives the tangent of $\beta$.}
+\entry{53}{452}{340}{Match}{$q_a/p_a$ corresponds to $d$.}
+\entry{54}{452}{341}{\flag{Tag}}{The second printed [45] becomes (54). The ratio $(1-p_a)/(1-q_a)=s$ is unchanged.}
+\entry{55}{453}{343}{Match}{The second ratio subtracts the complementary shares in the correct order.}
+\entry{56}{453}{346}{Match}{The integral of $g$ runs from zero to $p_a$.}
+\entry{57}{453}{348}{Match}{The lower integral divides by $p_a$.}
+\entry{58}{453}{349}{Match}{The complement becomes the upper integral divided by $1-p_a$.}
+\entry{59}{453}{351}{Match}{Lower-group mean $A_s$ is scaled by $1/A$.}
+\entry{60}{453}{352}{Match}{Upper-group mean $A_d$ is scaled by $1/A$.}
+\entry{61}{453}{356}{Match}{The second term is inverted, giving $A_s/A-A/A_d$.}
+\entry{62}{454}{358}{Match}{Positive square root of the product gives $G=A$.}
+\entry{63}{454}{365}{Match}{The outer divisor $A$ covers the full difference.}
+\entry{64}{454}{367}{Match}{The absolute difference has divisor $A_d$ after combination.}
+\bottomrule\end{tabular}\endgroup
+\clearpage\normalsize\pdfbookmark[0]{Equations 65--96}{Equations64}
+\heading{EQUATIONS \quad / \quad 65--96}{Conditional indices and interpolation}
+\normalsize IT gives the printed page. EN gives the line in \texttt{main.tex}. Edited flags a change to the expression. Tag refers to numbering alone.\par
+\begingroup\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}r r r l >{\raggedright\arraybackslash}p{112mm}@{}}
+\toprule
+Eq. & IT & EN & Finding & Mathematical comparison\\\midrule
+\entry{65}{454}{373}{\flag{Edited}}{The last divisor changes from $A-A_d$ to $AA_d$. Substituting $G^2=A_sA_d$ leaves the preceding denominator intact and the ratio dimensionless.}
+\entry{66}{454}{375}{Match}{The sign precedes the squared index with category $2'$. Both differences are squared-scale quantities.}
+\entry{67}{454}{379}{Match}{Both square roots include absolute values and an external sign.}
+\entry{68}{455}{382}{\flag{Edited}}{Print has $ {}_{2'}S$ as in (67). English adds a prime to $S$, yielding $ {}_{2'}S'$. Both omit absolute values inside the radicals. For $A_sA_d<A^2$ neither radical is real.}
+\entry{69}{455}{387}{Match}{The three equal lengths end in $S_A/(2A)$.}
+\entry{70}{455}{389}{Match}{The three branches give zero, $DS''$ and $D'C$. The last equals $1-S_A/(2A)$.}
+\entry{71}{455}{393}{Match}{$DS''/D'C$ divides the difference of ratios by $1-S_A/(2A)$.}
+\entry{72}{456}{398}{Match}{The inner quotient divides by $A_d$, the outer by $A-S_A/2$.}
+\entry{73}{456}{400}{Match}{The numerator of (72) is the second absolute index.}
+\entry{74}{456}{402}{Match}{The second conditional maximum subtracts half the deviation.}
+\entry{75}{456}{404}{Match}{The last denominator groups $A_d(A-S_A/2)$.}
+\entry{76}{456}{410}{Match}{Both branches repeat (28) with the same opposing signs.}
+\entry{77}{456}{412}{Match}{The first unrestricted maximum is twice the mean.}
+\entry{78}{456}{414}{Match}{The restricted maximum subtracts the full deviation from $2A$.}
+\entry{79}{456}{416}{Match}{Both numerators in (76) divide by $2A$.}
+\entry{80}{456}{418}{Match}{Both branches use $2A-S_A$ and carry the conditional label.}
+\entry{81}{457}{421}{Match}{The coordinate sum minus one repeats (20).}
+\entry{82}{457}{425}{Match}{The second absolute index repeats (64), with $A_d$ below.}
+\entry{83}{457}{427}{Match}{The unrestricted second maximum is $A$.}
+\entry{84}{457}{429}{Match}{The restricted second maximum is $A-S_A/2$.}
+\entry{85}{457}{431}{\flag{Edited}}{Printed $ {}_1S'$ becomes $ {}_2S'$. The numerator and maximum already belong to family 2.}
+\entry{86}{457}{433}{Match}{The conditional ratio retains the grouped divisor from (75).}
+\entry{87}{457}{435}{\flag{Edited}}{Printed $ {}_2S'_{S_A}$ loses the conditional subscript. The right side agrees with the simple index (55).}
+\entry{88}{458}{455}{Match}{Both sums run from 1 to $i$ over totals to $n$, with $f_k$ for cases and $S_k$ for amounts.}
+\entry{89}{458}{459}{Match}{The local quadratic retains constant, linear and squared terms.}
+\entry{90}{459}{461}{Match}{Differentiation gives $c_1+2c_2p=1$.}
+\entry{91}{459}{463}{Match}{The abscissa is $(1-c_1)/(2c_2)$.}
+\entry{92}{459}{468}{Match}{All three rows pair $p_i$ and $p_i^2$ with the corresponding $q_i$.}
+\entry{93}{459}{470}{Match}{All three determinant ratios match. The first numerator alternates $+,-,+$, the second uses differences of squares and the third uses adjacent increments. All retain $(p_3-p_2)(p_2-p_1)(p_3-p_1)$.}
+\entry{94}{459}{478}{Match}{Twice the mean multiplies the gap $p_a-q_a$.}
+\entry{95}{459}{479}{Match}{The lower mean uses $Aq_a/p_a$.}
+\entry{96}{459}{480}{Match}{The upper mean uses $A(1-q_a)/(1-p_a)$.}
+\bottomrule\end{tabular}\endgroup
+\end{document}
