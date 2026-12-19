@@ -4,13 +4,15 @@
 
 The [translation review](../translation_review.pdf) compares 151 prose units and all 96 numbered equations against the Italian facsimile. The report distinguishes semantic judgments from the lexical measures below. Its [LaTeX source](../../src/translation_review.tex) contains the individual findings. Compile twice with pdfLaTeX.
 
+The review records the [pre-revision edition](https://github.com/ozsp12/zanardi_index/tree/f0c3aa90). Version 1.0.0 addresses the six clarifications and two revisions at source lines 66, 97, 211, 228, 278, 384, 589 and 645. The editorial notes now document the readings of (11), (41) and (68) and the sign convention in (23). The 96 numbered displays are unchanged. The lexical scores below refer to the revised edition.
+
 The comparison uses 21 blocks covering printed pages 431–465. The blocks follow the Italian pagination, with adjustments for figure captions and sentences crossing page boundaries. They approximate the original layout. The English file omits the translator's notes and the added bibliography. It retains mathematical expressions in TeX notation.
 
 | Measure | Result | Interpretation |
 | --- | ---: | --- |
-| Italian term coverage | 94.50% | 1,133 of 1,199 glossary occurrences have a possible English equivalent in the same block. |
-| Symmetric term overlap | 91.96% | Twice the paired count divided by the sum of 1,199 Italian and 1,265 English occurrences. |
-| Literal token overlap | 18.03% | The ordered matches total 1,491 across 7,857 Italian and 8,683 English tokens. |
+| Italian term coverage | 93.91% | 1,126 of 1,199 glossary occurrences have a possible English equivalent in the same block. |
+| Symmetric term overlap | 91.58% | Twice the paired count divided by the sum of 1,199 Italian and 1,260 English occurrences. |
+| Literal token overlap | 18.05% | The ordered matches total 1,491 across 7,857 Italian and 8,665 English tokens. |
 
 These scores describe lexical overlap. They cannot establish semantic accuracy, correct negation or mathematical equivalence. The [68 glossary groups](../../src/terms.csv) were chosen for this paper and cover only a subset of the text. An English term anywhere within a block can count toward an Italian occurrence even if it appears in a different sentence. Each pair of counts contributes its smaller count. This prevents counting the same occurrence twice. The table of pairs includes unmatched counts in both directions. Capitals are ignored only for this glossary calculation.
 

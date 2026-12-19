@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "Cite this software for the computational reconstruction. Cite Zanardi (1964) separately for the original indices."
+type: software
+title: "Zanardi's indices of asymmetry for concentration curves"
+version: "1.0.0"
+authors:
+  - family-names: Santos-Pereira
+    given-names: Osvaldo L.
+repository-code: "https://github.com/ozsp12/zanardi_index"
+abstract: "Python implementation of Giampaolo Zanardi's decentering indices and numerical reconstruction of his national and regional examples. Osvaldo L. Santos-Pereira prepared the accompanying English edition and geometric reconstructions."
+keywords:
+  - concentration curves
+  - economic inequality
+  - decentering
+  - Lorenz curves
+references:
+  - type: article
+    authors:
+      - family-names: Zanardi
+        given-names: Giampaolo
+    title: "Della asimmetria condizionata delle curve di concentrazione. Lo scentramento"
+    journal: "Rivista Italiana di Economia, Demografia e Statistica"
+    volume: 18
+    issue: "3-4"
+    year: 1964
+    start: 431
+    end: 466

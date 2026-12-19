@@ -63,7 +63,7 @@ with
 where $A$ is the arithmetic mean.
 
 % Original page 433
-Denoting by $q=c(p)$ the equation of the concentration curve obtained from \R{1} by eliminating the parameter $x$, one passes to the equation of the tangent to that curve by differentiating $c(p)$ with respect to $p$. Denoting by $g(p)$ the equation of the tangent at the general point $p$, we may write
+Eliminating $x$ from \R{1} gives the concentration curve $q=c(p)$. Differentiating with respect to $p$ gives the slope $g(p)$ of the tangent at abscissa $p$, so that
 \E{3}{g(p)=c'(p)=\frac{\dd q}{\dd p}=\frac{\frac{1}{A}xf(x)}{f(x)}=\frac{x}{A},}
 that is, $g(p)$, defined on the interval from 0 to 1, expresses the gradation function of the relative magnitudes of the variable $x$.
 
@@ -94,7 +94,7 @@ Pietra reached analogous results by a different route in 1914, and was thus able
 
 ``The ratio of the mean absolute deviation from the arithmetic mean to twice the latter is equal to the difference between the abscissa and the ordinate of the point of tangency to the concentration curve of the line parallel to the axis of equal distribution'';
 
-``The ratio of the mean absolute deviation from the median to twice the arithmetic mean is equal to the difference between the abscissa and the ordinate of the midpoint of the concentration curve.''\footnote{G. Pietra~\cite{Pietra1915}, ``Delle relazioni tra gli indici di variabilità e di concentrazione,'' \textit{Atti del R. Istituto Veneto S.L.A.}, academic year 1914--1915, vol. LXXIV, Part II (Venice, Ferrari, 1915), reproduced in \textit{Studi di Statistica metodologica}, Milan, Dott. A. Giuffrè, 1948, p. 79 et seq.}
+``The ratio of the mean absolute deviation from the median to twice the arithmetic mean is equal to the difference between the abscissa and the ordinate of the midpoint [$p=1/2$] of the concentration curve.''\footnote{G. Pietra~\cite{Pietra1915}, ``Delle relazioni tra gli indici di variabilità e di concentrazione,'' \textit{Atti del R. Istituto Veneto S.L.A.}, academic year 1914--1915, vol. LXXIV, Part II (Venice, Ferrari, 1915), reproduced in \textit{Studi di Statistica metodologica}, Milan, Dott. A. Giuffrè, 1948, p. 79 et seq.}
 
 In Fig.~\ref{fig:3} the values $S_A/2A$ and $S_M/2A$ are given respectively by the segments $AA'$ and $MG$.
 
@@ -208,7 +208,7 @@ There will be maximum positive (or rightward) decentering when $A$ tends to poin
 
 There will be zero decentering, that is, the concentration curve will be centered, when point $A$ belongs to the axis $CG$. In this case $H_0A=0$ and hence $S'=0$.
 
-There will be maximum negative (or leftward) decentering when point $A$ tends to point $O$. In this case the directed segment is $-\sqrt2/2$, and hence $\idx{1}'=-\sqrt2\sqrt2/2=-1$.
+There will be maximum negative (or leftward) decentering when point $A$ tends to point $O$. In this case $\overleftarrow{AH_0}=OG=-\sqrt2/2$, and hence $\idx{1}'=-\sqrt2\sqrt2/2=-1$.
 
 There will be intermediate positive or negative decentering in all other cases.
 
@@ -225,7 +225,7 @@ In every case, therefore, $\idx{1}'$ lies between $-1$ and $+1$ or, at most, equ
 \E{25}{\idx{1}'=p_a+q_a-1=2(p_a-p_0)=2(q_a-q_0),}
 where $p_0$ and $q_0$ are the coordinates of point $H_0$ (see Fig.~\ref{fig:4}).
 
-It can easily be observed that these coordinates depend exclusively on the value of the mean absolute deviation from the arithmetic mean. Indeed,
+For a given arithmetic mean $A$, these coordinates depend only on the mean absolute deviation from $A$. Indeed,
 \E{26}{\begin{aligned}p_0&=\frac12+\frac12\frac{S_A}{2A}=\frac12\left(1+\frac{S_A}{2A}\right),\\ q_0&=1-p_0=1-\frac12-\frac12\frac{S_A}{2A}=\frac12\left(1-\frac{S_A}{2A}\right).\end{aligned}}
 Substituting these values in \R{25}, we obtain
 \E{27}{\idx{1}'=\begin{cases}2(p_a-p_0)=2p_a-\left(1+\dfrac{S_A}{2A}\right)=\dfrac{2A(2p_a-1)-S_A}{2A},\\[1ex]2(q_a-q_0)=2q_a-\left(1-\dfrac{S_A}{2A}\right)=\dfrac{2A(2q_a-1)+S_A}{2A}.\end{cases}}
@@ -275,7 +275,7 @@ Consider Fig.~\ref{fig:4} again. Starting from point $G$, draw on the line $OB$ 
 Denoting by $\gamma$ and $\delta$, respectively, the angles $\angle ECG=\angle E'CG'$ and $\angle FCG=\angle F'CG'$, we have
 \E{41}{\tan\gamma=\frac{EG}{CG}=\frac{H_0A}{CG}=\frac{E'G'}{CG'}=E'G'=\idx{1}',}
 \E{42}{\tan\delta=\frac{FG}{CG}=\frac{H_0A}{H_0C}=\frac{F'G'}{CG'}=F'G'=\idx{1}'_{S_A},}
-since by construction $CG'=1$. Consequently the lengths of the directed segments $G'E'$ and $G'F'$ directly provide the simple relative decentering index $\idx{1}'$ and the conditional relative index $\idx{1}'_{S_A}$ of the concentration curve.
+since by construction $CG'=1$. Consequently the signed lengths of the segments $G'E'$ and $G'F'$ directly provide the simple relative decentering index $\idx{1}'$ and the conditional relative index $\idx{1}'_{S_A}$ of the concentration curve.
 
 % Original pages 448--449
 Multiplying the lengths of these segments, $\idx{1}'$ and $\idx{1}'_{S_A}$, by $2A$ and by $2A-S_A$, respectively, we evidently obtain the absolute decentering index
@@ -381,7 +381,7 @@ If we wish to give this latter index the same units of measurement as the variab
 It will thus be possible to define a new relative decentering index, which will therefore take the form
 \E{68}{\idx{2'}'=\pm\sqrt{\frac{A_sA_d-A^2}{AA_d}}=\pm\sqrt{\frac{G^2-A^2}{AA_d}}.}
 
-\para{8} Consider now Fig.~\ref{fig:9}. Let $OAB$ represent a decentered concentration curve. Draw from $A$ the line $D'S'$ parallel to the line of equal distribution. Then construct the other two concentration curves $OH_0B$ and $OD'B$.
+\para{8} Consider now Fig.~\ref{fig:9} [drawing under Fig.~\ref{fig:10}]. Let $OAB$ represent a decentered concentration curve. Draw from $A$ the line $D'S'$ parallel to the line of equal distribution. Then construct the other two concentration curves $OH_0B$ and $OD'B$.
 
 Evidently these three concentration curves are unequally decentered, but they have the common characteristic of equality of the mean absolute deviations from the arithmetic mean, since
 \E{69}{AA'=H_0H_0'=D'B=\frac{S_A}{2A}.}
@@ -586,7 +586,7 @@ or more simply,
 \end{align*}
 in agreement with the preceding results.
 
-The results obtained indicate a slight positive decentering of the concentration curve. This means that the fraction of income recipients with incomes not exceeding the mean is slightly greater than the fraction of income possessed by the fraction of income recipients with incomes above the mean (see Fig.~\ref{fig:10}).
+The results obtained indicate a slight positive decentering of the concentration curve. This means that the fraction of income recipients with incomes not exceeding the mean is slightly greater than the fraction of income possessed by the fraction of income recipients with incomes above the mean (see Fig.~\ref{fig:10} [drawing under Fig.~\ref{fig:9}]).
 \Fig{10}{Decentering of the concentration curve relating to the income distribution in Table~\ref{tab:1}.}
 
 % Original pages 464--465
@@ -642,7 +642,7 @@ In Table~\ref{tab:2}, together with the national results, we give the results re
 
 For the regional distributions in question, too, a slight decentering is observed; but whereas for Piedmont it is positive, for Lucania it is negative.
 
-Strictly speaking, the territorial decentering indices that admit comparisons are the conditional relative indices, indicated in the last and third-to-last rows of column 3, insofar as they disregard both the absolute magnitude and the relative variability of the phenomenon. Considering only the regional data, in passing from Piedmont to Lucania a decrease in the conditional relative indices is observed. Negative spatial variations of the indices signify a relative deterioration in the situation of the better-off, with an increase in their number, and a relative deterioration in the situation of the less well-off, with a decrease in their number.
+Strictly speaking, the territorial decentering indices that admit comparisons are the conditional relative indices, indicated in the last and third-to-last rows of group (3) in Table~\ref{tab:2}, insofar as they disregard both the absolute magnitude and the relative variability of the phenomenon. Considering only the regional data, in passing from Piedmont to Lucania a decrease in the conditional relative indices is observed. Negative spatial variations of the indices signify a relative deterioration in the situation of the better-off, with an increase in their number, and a relative deterioration in the situation of the less well-off, with a decrease in their number.
 
 The applications made are merely indicative. We propose to return to the subject of applications as soon as we have completed the work concerning the statistical and mathematical asymmetry of the concentration curve.
 
@@ -650,24 +650,25 @@ The applications made are merely indicative. We propose to return to the subject
 \pdfbookmark[1]{Editorial notes on the translation}{notes}
 \section*{Editorial notes on the translation}\label{ednote}
 \setlength{\parskip}{0pt}
-\noindent These notes are not part of Zanardi's paper. The translation preserves the historical terminology, the two-chapter structure, the original author and source references, and the numerical results as printed. Decimal commas and thousands separators have been converted to English conventions. Page references in the original correspond to printed pages 431--465, not to the page numbers of this edition. The bibliography on printed page 430 is from the preceding article by Gaetano Panizzon and has been excluded. Both tables have been re-typeset in English and are included as editable LaTeX.
+\noindent Giampaolo Zanardi wrote the Italian article. Osvaldo L. Santos-Pereira prepared this English edition, the reconstructed figures and the computational study with AI assistance. These notes and the bracketed clarifications belong to the English edition. The source covers pp.~431--465. Page~430 closes the preceding article. The two tables retain the printed values with English decimal and thousands separators.
 
-\medskip\noindent\textit{Figures.} The TikZ drawings follow the original numbering and captions. Straight lines, projections and circular arcs follow the geometric constructions. Smooth curves approximate the printed profiles. In Fig.~\ref{fig:4}, the angle labels $\gamma$ and $\delta$ follow \R{41} and \R{42}.
+\medskip\noindent\textit{Terminology and layout.} In \R{3} the original's expression for the tangent denotes its slope. Pietra's midpoint in paragraph I.2 means the point at rank $1/2$. The dependence in \R{26} is on $S_A/(2A)$, hence on $S_A$ alone at fixed $A$. The segments following \R{42} have signed lengths. Column~3 on p.~465 corresponds to group~(3) in the rearranged Table~\ref{tab:2}.
 
-\medskip\noindent On p.~462 the two drawings appear to have been interchanged. Fig.~\ref{fig:9} shows the income data discussed in paragraph~12, while Fig.~\ref{fig:10} shows the construction for the conditional index in paragraph~8. The latter drawing retains the printed $S'$ on both axes. The point on $BC$ corresponds to $S''$ in \R{70} and \R{71}.
+\medskip\noindent\textit{Figures.} The TikZ drawings reconstruct the geometry and approximate the smooth profiles. The original captions and numbers are retained. On p.~462 the drawings appear interchanged. Fig.~\ref{fig:9} shows the income data of II.12 and Fig.~\ref{fig:10} the construction of II.8. The latter repeats $S'$ on both axes. The point on $BC$ is $S''$ in \R{70} and \R{71}.
 
-\medskip\noindent\textit{Equations and tables.} The following notes record editorial corrections and apparent inconsistencies in the original.
-\begin{itemize}
-\item In equation \R{26}, the final expression for $q_0$ is printed inconsistently with the preceding equality. It is rendered as $\frac12(1-S_A/2A)$, as follows directly from $q_0=1-p_0$.
-\item Equation \R{54} is printed as [45] on p. 452; the sequential numbering has been restored.
-\item In equation \R{42}, the segment in the intermediate quotient is rendered as $F'G'$, consistent with the final expression and the geometrical construction.
-\item In equation \R{65}, the last denominator appears as $A-A_d$ in the scan. It is rendered as $AA_d$, consistent with the preceding fraction and the definition of $G$.
-\item In equation \R{68}, the radicands are printed without absolute-value bars. The formula is retained as printed, notwithstanding the need for absolute values for a real signed square-root index in the negative case.
-\item The relative index in equation \R{85} is printed with the first-category subscript, and equation \R{87} with a conditional subscript $S_A$. Both labels are rendered as $\idx{2}'$, consistently with equations \R{55} and \R{61}.
-\item In the numerical calculation on p. 463, the conditional maximum $\idx{2}_{S_A}$ is printed with a prime on $S$. This label is rendered without the prime as in equation \R{84}.
-\item In Table~\ref{tab:2}, the three national mean values in the second group are printed as 843.088 rather than 843.418. The Piedmont conditional maximum $\idx{1}_{S_A}$ is printed as 1,433.130, although $2A-S_A$ from the same table gives 1,171.717. The printed values and the associated reported index 0.0897 are retained for fidelity to the source.
+\medskip\noindent\textit{Equations and tables.} The following readings distinguish corrections from difficulties retained in the printed argument.
+\begin{itemize}\setlength{\itemsep}{2pt}\setlength{\parskip}{0pt}
+\item In \R{11} an equality replaces the printed plus between the products. They coincide by $g(p_h)=x_h/A$. Adding them doubles the value obtained from \R{7}.
+\item The radical in \R{23} gives a magnitude. The last equality applies on the positive branch. In \R{24} the direction of the segment supplies the sign.
+\item In \R{26} the last expression for $q_0$ reads $(1-S_A/(2A))/2$ by $q_0=1-p_0$.
+\item In the intermediate quotients of \R{41} and \R{42}, the printed angle $E'\widehat{G}G'$ and segment $F''G'$ become $E'G'$ and $F'G'$, respectively, as in Fig.~\ref{fig:4}.
+\item The second [45] on p.~452 is numbered \R{54}.
+\item In \R{65} the last divisor reads $AA_d$ in place of $A-A_d$, since replacing $A_sA_d$ by $G^2$ leaves the denominator unchanged.
+\item In \R{68} a prime on $S$ distinguishes the relative index from \R{67}. Both radicals retain the printed omission of absolute values. When $A_sA_d<A^2$ the roots are nonreal despite the external sign.
+\item In \R{85} the printed first-family subscript becomes 2. In \R{87} the conditional subscript is removed. Both expressions give $\idx{2}'$ by \R{55} and \R{61}. The worked maximum on p.~463 loses a prime on $S$ to agree with \R{84}.
+\item Table~\ref{tab:2} retains 843.088 in three national entries where group (1) gives 843.418. The Piedmont maximum is printed as 1,433.130 with index 0.0897. The tabulated inputs instead yield $2A-S_A=1{,}171.717$.
 \end{itemize}
-\noindent The equations and numerical results have not been independently validated.
+\noindent The accompanying translation review compares the 96 numbered displays with the scan. The separate numerical report compares computations with the printed tables.
 \clearpage
 \begingroup
 \renewcommand{\refname}{Bibliography of the English edition}

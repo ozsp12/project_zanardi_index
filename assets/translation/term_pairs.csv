@@ -33,7 +33,7 @@ pages,italian,english,it_count,en_count,paired,it_unpaired,en_unpaired
 431-432,calcolo|calcoli,calculation|calculations,1,1,1,0,0
 431-432,capitolo|capitoli,chapter|chapters,1,0,0,1,0
 433,concentrazione,concentration,4,4,4,0,0
-433,curva|curve,curve|curves,7,7,7,0,0
+433,curva|curve,curve|curves,7,6,6,1,0
 433,distribuzione|distribuzioni,distribution|distributions,0,3,0,0,3
 433,relativo|relativa|relativi|relative,relative,1,1,1,0,0
 433,aritmetica|aritmetiche|aritmetico,arithmetic,1,1,1,0,0
@@ -44,16 +44,17 @@ pages,italian,english,it_count,en_count,paired,it_unpaired,en_unpaired
 433,variabile|variabili,variable|variables,2,4,2,0,2
 433,funzione|funzioni,function|functions,1,1,1,0,0
 433,coordinata|coordinate,coordinate|coordinates,1,1,1,0,0
+433,ascissa|ascisse,abscissa|abscissas|abscissae,0,1,0,0,1
 433,ordinata|ordinate,ordinate|ordinates,1,1,1,0,0
-433,punto|punti,point|points,4,4,4,0,0
-433,tangente|tangenti,tangent|tangents,4,4,4,0,0
+433,punto|punti,point|points,4,3,3,1,0
+433,tangente|tangenti,tangent|tangents,4,3,3,1,0
 433,segmento|segmenti,segment|segments,1,1,1,0,0
 433,retta|rette,line|lines,2,2,2,0,0
 433,asse|assi,axis|axes,1,1,1,0,0
 433,parallela|parallele|parallelo|paralleli,parallel,2,2,2,0,0
-433,equazione|equazioni,equation|equations,3,3,3,0,0
+433,equazione|equazioni,equation|equations,3,0,0,3,0
 433,derivata|derivate,derivative|derivatives,1,1,1,0,0
-433,parametro|parametri,parameter|parameters,1,1,1,0,0
+433,parametro|parametri,parameter|parameters,1,0,0,1,0
 433,figura|figure|fig,figure|figures|fig|figs,1,1,1,0,0
 434,asimmetria|asimmetrie,asymmetry|asymmetries,0,1,0,0,1
 434,concentrazione,concentration,4,4,4,0,0
@@ -178,7 +179,7 @@ pages,italian,english,it_count,en_count,paired,it_unpaired,en_unpaired
 442-443,intensità,magnitude|magnitudes|intensity|intensities,1,1,1,0,0
 442-443,coordinata|coordinate,coordinate|coordinates,1,1,1,0,0
 442-443,punto|punti,point|points,5,5,5,0,0
-442-443,segmento|segmenti,segment|segments,1,2,1,0,1
+442-443,segmento|segmenti,segment|segments,1,1,1,0,0
 442-443,asse|assi,axis|axes,1,1,1,0,0
 442-443,positivo|positiva|positivi|positive,positive,2,2,2,0,0
 442-443,negativo|negativa|negativi|negative,negative,2,2,2,0,0
@@ -197,7 +198,7 @@ pages,italian,english,it_count,en_count,paired,it_unpaired,en_unpaired
 444-445,media|medie,mean|means|average|averages,3,4,3,0,1
 444-445,scarto|scarti|scostamento|scostamenti,deviation|deviations,3,2,2,1,0
 444-445,massimo|massimi|massima|massime,maximum|maxima,2,2,2,0,0
-444-445,valore|valori,value|values,3,3,3,0,0
+444-445,valore|valori,value|values,3,2,2,1,0
 444-445,coordinata|coordinate,coordinate|coordinates,2,2,2,0,0
 444-445,punto|punti,point|points,3,3,3,0,0
 444-445,segmento|segmenti,segment|segments,1,1,1,0,0
@@ -302,7 +303,7 @@ pages,italian,english,it_count,en_count,paired,it_unpaired,en_unpaired
 455,valore|valori,value|values,1,1,1,0,0
 455,retta|rette,line|lines,1,2,1,0,1
 455,parallela|parallele|parallelo|paralleli,parallel,1,1,1,0,0
-455,figura|figure|fig,figure|figures|fig|figs,1,1,1,0,0
+455,figura|figure|fig,figure|figures|fig|figs,1,2,1,0,1
 456,scentramento|scentramenti,decentering,1,1,1,0,0
 456,concentrazione,concentration,1,1,1,0,0
 456,curva|curve,curve|curves,1,1,1,0,0
@@ -399,7 +400,7 @@ pages,italian,english,it_count,en_count,paired,it_unpaired,en_unpaired
 462-463,formula|formule,formula|formulas|formulae,1,1,1,0,0
 462-463,positivo|positiva|positivi|positive,positive,1,1,1,0,0
 462-463,reddito|redditi,income|incomes,4,6,4,0,2
-462-463,figura|figure|fig,figure|figures|fig|figs,3,3,3,0,0
+462-463,figura|figure|fig,figure|figures|fig|figs,3,4,3,0,1
 462-463,tabella|tabelle|tab,table|tables,1,1,1,0,0
 464-465,asimmetria|asimmetrie,asymmetry|asymmetries,1,1,1,0,0
 464-465,scentramento|scentramenti,decentering,3,3,3,0,0
@@ -429,4 +430,4 @@ pages,italian,english,it_count,en_count,paired,it_unpaired,en_unpaired
 464-465,piemonte,piedmont,7,5,5,2,0
 464-465,lucania,lucania,6,5,5,1,0
 464-465,fenomeno|fenomeni,phenomenon|phenomena,1,1,1,0,0
-464-465,tabella|tabelle|tab,table|tables,2,1,1,1,0
+464-465,tabella|tabelle|tab,table|tables,2,2,2,0,0

@@ -1,6 +1,6 @@
 # Zanardi’s indices of asymmetry for concentration curves
 
-[Italian original](paper_original/Zanardi_1964.pdf) · [English translation](paper_translated/main.pdf) · [LaTeX source](paper_translated/main.tex) · [BibTeX](paper_translated/references.bib)
+[Italian original](paper_original/Zanardi_1964.pdf) · [English translation](paper_translated/main.pdf) · [Translation review](assets/translation_review.pdf) · [LaTeX source](paper_translated/main.tex) · [BibTeX](paper_translated/references.bib)
 
 In 1964, Giampaolo Zanardi proposed two families of indices to measure what he called *scentramento*, translated here as *decentering*. He showed how two distributions can have the same mean absolute deviation relative to the mean while attaining their greatest vertical distance from the line of equality at different population shares. The distinction matters when comparing populations with similar levels of inequality.
 
@@ -22,7 +22,7 @@ The [Python implementation](src/README.md) reconstructs [Tables 1 and 2](assets/
 
 ## The edition
 
-The [original paper](paper_original/) preserves the Italian scan. The [translated paper](paper_translated/) contains the English text, 96 numbered equations, two tables and [ten figures](paper_translated/figures/). Each figure pairs an editable TikZ source with a grayscale TIFF at 1,200 dpi. The PDF uses the vector drawings directly. [Individual vector PDFs and 600 dpi PNGs](assets/README.md#figures) are available for reuse. The editorial notes discuss the apparent interchange of Figures 9 and 10 on page 462 and other discrepancies in the printed text. The [Italian text](paper_original_text/italian.txt) and [English text](paper_translated/english.txt) support a [comparison of terminology and literal token overlap](assets/translation/README.md) by source page. The [bibliography](paper_translated/references.bib) includes the source article and the eleven works cited in its footnotes. The translated notes retain Zanardi’s page references. The bibliography on page 430 belongs to the preceding article by Gaetano Panizzon.
+The [original paper](paper_original/) preserves the Italian scan. The [translated paper](paper_translated/) contains the English text, 96 numbered equations, two tables and [ten figures](paper_translated/figures/). Each figure pairs an editable TikZ source with a grayscale TIFF at 1,200 dpi. The PDF uses the vector drawings directly. [Individual vector PDFs and 600 dpi PNGs](assets/README.md#figures) are available for inspection. The editorial notes discuss the apparent interchange of Figures 9 and 10 on page 462 and other discrepancies in the printed text. The [Italian text](paper_original_text/italian.txt) and [English text](paper_translated/english.txt) support a [comparison of terminology and literal token overlap](assets/translation/README.md) by source page. The [bibliography](paper_translated/references.bib) includes the source article and the eleven works cited in its footnotes. The translated notes retain Zanardi’s page references. The bibliography on page 430 belongs to the preceding article by Gaetano Panizzon.
 
 <details>
 <summary>Compiling the translation and exporting the figures</summary>
@@ -40,6 +40,10 @@ pdflatex main.tex
 To regenerate the ten TIFF files, run `sh export_tiff.sh` from the same directory with a TIFF-enabled version of Poppler’s `pdftoppm`. To obtain one vector drawing per page, run `pdflatex plates.tex`.
 
 </details>
+
+## Citation and rights
+
+Giampaolo Zanardi introduced the indices in 1964. Cite the article below for their definition and the [software record](CITATION.cff) for the computational reconstruction by Osvaldo L. Santos-Pereira, who also prepared the English edition and the TikZ drawings with AI assistance. The [MIT license](src/LICENSE) applies only to the Python files in `src/`. It grants no rights to the original article, its transcription, the translation, the figures, tables, reports or other editorial material. No permission to redistribute the historical material is asserted here.
 
 ## Original publication
 

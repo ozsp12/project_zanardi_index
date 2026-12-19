@@ -29,7 +29,7 @@ with
 where $A$ is the arithmetic mean.
 
 === 433 ===
-Denoting by $q=c(p)$ the equation of the concentration curve obtained from (1) by eliminating the parameter $x$, one passes to the equation of the tangent to that curve by differentiating $c(p)$ with respect to $p$. Denoting by $g(p)$ the equation of the tangent at the general point $p$, we may write
+Eliminating $x$ from (1) gives the concentration curve $q=c(p)$. Differentiating with respect to $p$ gives the slope $g(p)$ of the tangent at abscissa $p$, so that
 [3] g(p)=c'(p)=\frac{\dd q}{\dd p}=\frac{\frac{1}{A}xf(x)}{f(x)}=\frac{x}{A},
 that is, $g(p)$, defined on the interval from 0 to 1, expresses the gradation function of the relative magnitudes of the variable $x$.
 
@@ -60,7 +60,7 @@ Pietra reached analogous results by a different route in 1914, and was thus able
 
 “The ratio of the mean absolute deviation from the arithmetic mean to twice the latter is equal to the difference between the abscissa and the ordinate of the point of tangency to the concentration curve of the line parallel to the axis of equal distribution'';
 
-“The ratio of the mean absolute deviation from the median to twice the arithmetic mean is equal to the difference between the abscissa and the ordinate of the midpoint of the concentration curve.'' [G. Pietra, “Delle relazioni tra gli indici di variabilità e di concentrazione,'' Atti del R. Istituto Veneto S.L.A., academic year 1914--1915, vol. LXXIV, Part II (Venice, Ferrari, 1915), reproduced in Studi di Statistica metodologica, Milan, Dott. A. Giuffrè, 1948, p. 79 et seq.]
+“The ratio of the mean absolute deviation from the median to twice the arithmetic mean is equal to the difference between the abscissa and the ordinate of the midpoint [$p=1/2$] of the concentration curve.'' [G. Pietra, “Delle relazioni tra gli indici di variabilità e di concentrazione,'' Atti del R. Istituto Veneto S.L.A., academic year 1914--1915, vol. LXXIV, Part II (Venice, Ferrari, 1915), reproduced in Studi di Statistica metodologica, Milan, Dott. A. Giuffrè, 1948, p. 79 et seq.]
 
 In Fig. (3) the values $S_A/2A$ and $S_M/2A$ are given respectively by the segments $AA'$ and $MG$.
 
@@ -177,7 +177,7 @@ There will be maximum positive (or rightward) decentering when $A$ tends to poin
 
 There will be zero decentering, that is, the concentration curve will be centered, when point $A$ belongs to the axis $CG$. In this case $H_0A=0$ and hence $S'=0$.
 
-There will be maximum negative (or leftward) decentering when point $A$ tends to point $O$. In this case the directed segment is $-\sqrt2/2$, and hence $₁S'=-\sqrt2\sqrt2/2=-1$.
+There will be maximum negative (or leftward) decentering when point $A$ tends to point $O$. In this case $\overleftarrow{AH_0}=OG=-\sqrt2/2$, and hence $₁S'=-\sqrt2\sqrt2/2=-1$.
 
 There will be intermediate positive or negative decentering in all other cases.
 
@@ -194,7 +194,7 @@ In every case, therefore, $₁S'$ lies between $-1$ and $+1$ or, at most, equals
 [25] ₁S'=p_a+q_a-1=2(p_a-p_0)=2(q_a-q_0),
 where $p_0$ and $q_0$ are the coordinates of point $H_0$ (see Fig. (4)).
 
-It can easily be observed that these coordinates depend exclusively on the value of the mean absolute deviation from the arithmetic mean. Indeed,
+For a given arithmetic mean $A$, these coordinates depend only on the mean absolute deviation from $A$. Indeed,
 [26] \begin{aligned}p_0&=\frac12+\frac12\frac{S_A}{2A}=\frac12\left(1+\frac{S_A}{2A}\right),\\ q_0&=1-p_0=1-\frac12-\frac12\frac{S_A}{2A}=\frac12\left(1-\frac{S_A}{2A}\right).\end{aligned}
 Substituting these values in (25), we obtain
 [27] ₁S'=\begin{cases}2(p_a-p_0)=2p_a-\left(1+\dfrac{S_A}{2A}\right)=\dfrac{2A(2p_a-1)-S_A}{2A},\\[1ex]2(q_a-q_0)=2q_a-\left(1-\dfrac{S_A}{2A}\right)=\dfrac{2A(2q_a-1)+S_A}{2A}.\end{cases}
@@ -244,7 +244,7 @@ Consider Fig. (4) again. Starting from point $G$, draw on the line $OB$ the segm
 Denoting by $\gamma$ and $\delta$, respectively, the angles $\angle ECG=\angle E'CG'$ and $\angle FCG=\angle F'CG'$, we have
 [41] \tan\gamma=\frac{EG}{CG}=\frac{H_0A}{CG}=\frac{E'G'}{CG'}=E'G'=₁S',
 [42] \tan\delta=\frac{FG}{CG}=\frac{H_0A}{H_0C}=\frac{F'G'}{CG'}=F'G'=₁S'_{S_A},
-since by construction $CG'=1$. Consequently the lengths of the directed segments $G'E'$ and $G'F'$ directly provide the simple relative decentering index $₁S'$ and the conditional relative index $₁S'_{S_A}$ of the concentration curve.
+since by construction $CG'=1$. Consequently the signed lengths of the segments $G'E'$ and $G'F'$ directly provide the simple relative decentering index $₁S'$ and the conditional relative index $₁S'_{S_A}$ of the concentration curve.
 
 === 448-449 ===
 Multiplying the lengths of these segments, $₁S'$ and $₁S'_{S_A}$, by $2A$ and by $2A-S_A$, respectively, we evidently obtain the absolute decentering index
@@ -351,7 +351,7 @@ If we wish to give this latter index the same units of measurement as the variab
 It will thus be possible to define a new relative decentering index, which will therefore take the form
 [68] \idx{2'}'=\pm\sqrt{\frac{A_sA_d-A^2}{AA_d}}=\pm\sqrt{\frac{G^2-A^2}{AA_d}}.
 
-8. Consider now Fig. (9). Let $OAB$ represent a decentered concentration curve. Draw from $A$ the line $D'S'$ parallel to the line of equal distribution. Then construct the other two concentration curves $OH_0B$ and $OD'B$.
+8. Consider now Fig. (9) [drawing under Fig. (10)]. Let $OAB$ represent a decentered concentration curve. Draw from $A$ the line $D'S'$ parallel to the line of equal distribution. Then construct the other two concentration curves $OH_0B$ and $OD'B$.
 
 Evidently these three concentration curves are unequally decentered, but they have the common characteristic of equality of the mean absolute deviations from the arithmetic mean, since
 [69] AA'=H_0H_0'=D'B=\frac{S_A}{2A}.
@@ -544,7 +544,7 @@ or more simply,
 
 in agreement with the preceding results.
 
-The results obtained indicate a slight positive decentering of the concentration curve. This means that the fraction of income recipients with incomes not exceeding the mean is slightly greater than the fraction of income possessed by the fraction of income recipients with incomes above the mean (see Fig. (10)).
+The results obtained indicate a slight positive decentering of the concentration curve. This means that the fraction of income recipients with incomes not exceeding the mean is slightly greater than the fraction of income possessed by the fraction of income recipients with incomes above the mean (see Fig. (10) [drawing under Fig. (9)]).
 Figure 10. Decentering of the concentration curve relating to the income distribution in Table (1).
 
 === 464-465 ===
@@ -592,6 +592,6 @@ In Table (2), together with the national results, we give the results relating t
 
 For the regional distributions in question, too, a slight decentering is observed; but whereas for Piedmont it is positive, for Lucania it is negative.
 
-Strictly speaking, the territorial decentering indices that admit comparisons are the conditional relative indices, indicated in the last and third-to-last rows of column 3, insofar as they disregard both the absolute magnitude and the relative variability of the phenomenon. Considering only the regional data, in passing from Piedmont to Lucania a decrease in the conditional relative indices is observed. Negative spatial variations of the indices signify a relative deterioration in the situation of the better-off, with an increase in their number, and a relative deterioration in the situation of the less well-off, with a decrease in their number.
+Strictly speaking, the territorial decentering indices that admit comparisons are the conditional relative indices, indicated in the last and third-to-last rows of group (3) in Table (2), insofar as they disregard both the absolute magnitude and the relative variability of the phenomenon. Considering only the regional data, in passing from Piedmont to Lucania a decrease in the conditional relative indices is observed. Negative spatial variations of the indices signify a relative deterioration in the situation of the better-off, with an increase in their number, and a relative deterioration in the situation of the less well-off, with a decrease in their number.
 
 The applications made are merely indicative. We propose to return to the subject of applications as soon as we have completed the work concerning the statistical and mathematical asymmetry of the concentration curve.
