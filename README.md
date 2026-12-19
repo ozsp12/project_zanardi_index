@@ -1,6 +1,6 @@
 # Zanardi’s indices of asymmetry for concentration curves
 
-[Population study](assets/distributions.pdf) · [Italian original](paper_original/Zanardi_1964.pdf) · [English translation](paper_translated/main.pdf) · [Translation review](assets/translation_review.pdf) · [LaTeX source](paper_translated/main.tex) · [BibTeX](paper_translated/references.bib)
+[Sharp bounds](bounds/zanardi_bounds.pdf) · [Literature review](review/zanardi_review.pdf) · [Population study](assets/distributions.pdf) · [Italian original](paper_original/Zanardi_1964.pdf) · [English translation](paper_translated/main.pdf) · [Translation review](assets/translation_review.pdf) · [LaTeX source](paper_translated/main.tex) · [BibTeX](paper_translated/references.bib)
 
 In 1964, Giampaolo Zanardi proposed two families of indices to measure what he called *scentramento*, translated here as *decentering*. He showed how two distributions can have the same mean absolute deviation relative to the mean while attaining their greatest vertical distance from the line of equality at different population shares. The distinction matters when comparing populations with similar levels of inequality.
 
@@ -18,7 +18,13 @@ The first compares the population share below or at the mean with the income sha
 
 ## Population distributions
 
-The [analytical note](assets/distributions.pdf) derives both families of indices for uniform, exponential, lognormal, Pareto type I and gamma distributions. Reflection across the line $p+q=1$ preserves the Gini and Pietra coefficients and reverses the signs of both relative indices. A uniform law on $[0,2]$ and a Pareto law with minimum $1/2$ and exponent $2$ illustrate the result. Both have mean one, Gini $1/3$ and Pietra $1/4$, yet the first Zanardi index changes from $-1/4$ to $1/4$ and the second from $-1/6$ to $1/6$. The [comparison tables and field definitions](assets/distributions/) and [numerical checks](assets/distributions/absolute_errors.csv) accompany the [implementation](src/README.md#population-distributions). The [historical release](https://github.com/ozsp12/zanardi_index/releases/tag/v1.0.0) remains available separately.
+The [analytical note](assets/distributions.pdf) derives both families of indices for uniform, exponential, lognormal, Pareto type I and gamma distributions. Reflection across the line $p+q=1$ preserves the Gini and Pietra coefficients and reverses the signs of both relative indices. A uniform law on $[0,2]$ and a Pareto law with minimum $1/2$ and exponent $2$ illustrate the result. Both have mean one, Gini $1/3$ and Pietra $1/4$, yet the first Zanardi index changes from $-1/4$ to $1/4$ and the second from $-1/6$ to $1/6$. The [comparison tables and field definitions](assets/distributions/) and [numerical checks](assets/distributions/absolute_errors.csv) accompany the [implementation](src/README.md#population-distributions). The [historical release](https://github.com/ozsp12/project_zanardi_index/releases/tag/v1.0.0) remains available separately.
+
+## What grouped incomes identify
+
+Zanardi estimated the point of maximum separation from the equality line by interpolation. The [literature review](review/) asks how much of that estimate follows from the published classes alone. Its counterexample preserves all eleven national class frequencies and income totals, as well as the Gini and Pietra coefficients, while reversing the signs of both indices. The two hypothetical populations illustrate the information lost when a class straddles the mean. An interpolation rule selects one location for the split within that class.
+
+The [mathematical note](bounds/) characterizes every attainable pair for finite populations with real incomes and exact class totals. At fixed Pietra, both indices increase with the number of people below the mean in the class containing it. The minimum feasible Gini varies linearly with this count, while the supremum is independent of it. In the Italian example, the two hypothetical auxiliary coefficients leave 95,719 distinct pairs, with both signs represented. The note gives constructive proofs of sharpness and specifies which endpoints are attainable. These results extend the computational reconstruction. The [version history](CHANGELOG.md) records the scope of the final release, v1.2.0.
 
 ## Numerical reproduction
 
