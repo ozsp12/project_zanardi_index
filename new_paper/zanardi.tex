@@ -1,0 +1,528 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,microtype,tikz,fancyhdr,xurl}
+\usepackage[margin=25mm,headheight=15pt]{geometry}
+\usepackage[hidelinks,pdftitle={Can Grouped Incomes Identify Lorenz Asymmetry?},pdfauthor={Osvaldo L. Santos-Pereira}]{hyperref}
+\pagestyle{fancy}\fancyhf{}
+\renewcommand{\sectionmark}[1]{\markboth{\thesection\quad #1}{\thesection\quad #1}}
+\fancyhead[L]{\small\nouppercase{\rightmark}}\renewcommand{\subsectionmark}[1]{}\fancyfoot[C]{\thepage}
+\renewcommand{\footrulewidth}{.4pt}
+\newcommand{\E}{\mathbb E}
+\newcommand{\dd}{\,\mathrm{d}}
+\newcommand{\be}{\begin{equation}}
+\newcommand{\ee}{\end{equation}}
+\newcommand{\contact}{\thanks{E-mail: \href{mailto:olsp@if.ufrj.br}{olsp@if.ufrj.br}\quad ORCID: \href{https://orcid.org/0000-0003-2231-517X}{0000-0003-2231-517X}}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newtheorem{corollary}{Corollary}
+\newtheorem{proposition}{Proposition}
+\raggedbottom
+\setlength{\emergencystretch}{2em}
+\title{Can Grouped Incomes Identify Lorenz Asymmetry?\\[4pt]\large Sharp Bounds for Zanardi's Decentering Indices}
+\author{Osvaldo L. Santos-Pereira\contact\\[3pt]\small Physics Institute, Universidade Federal do Rio de Janeiro (UFRJ), Brazil}
+\date{}
+\begin{document}
+\maketitle
+\begin{abstract}
+An income table reports how many people fall in each class and how much income they receive together. If the mean lies inside a class, these observations can leave even the direction of Lorenz asymmetry undetermined. We characterize the joint identified set of Zanardi's two signed indices for finite populations with real incomes and exact class totals. The unknowns reduce to an integer count and the aggregate shortfall below the mean in a single class. A known Pietra coefficient fixes the shortfall. At that shortfall, the minimum feasible Gini coefficient is affine in the count, whereas its supremum is independent of the count. We construct populations attaining the bounds or approaching excluded endpoints. For Zanardi's eleven Italian income classes, a hypothetical pair of Gini and Pietra coefficients leaves 95,719 distinct index pairs, including both signs but excluding zero. Five population families illustrate how the location of the maximum Lorenz gap varies at comparable levels of inequality. For gamma incomes we derive a strict bound and a monotonicity result for normalized decentering.
+\end{abstract}
+\noindent\textbf{Keywords}\quad Lorenz curve, grouped incomes, partial identification, Gini coefficient, Pietra coefficient, decentering.
+
+\section{Introduction}
+A tax authority publishes the number of declarations in each income bracket and the sum of the declared incomes. These figures determine the mean exactly. They may leave unanswered a seemingly simpler question. What fraction of taxpayers earn less than that mean? A single bracket can contain the missing information. This matters for the geometry of inequality because that fraction locates the point of greatest vertical separation between the Lorenz curve and the line of equality.
+
+Zanardi \cite{Zanardi1964} called the displacement of this point from the descending diagonal \emph{scentramento}, or decentering. His national example assigns a positive sign to both measures after interpolation. We ask whether every population consistent with his published counts and totals must have that sign. To make the question more demanding, we also consider an observer who knows the Gini coefficient and the relative mean absolute deviation about the mean, scaled by one half, usually called the Pietra coefficient \cite{Pietra1915}. These statistics measure the area and height of the Lorenz gap. The position of the gap imposes a separate constraint.
+
+The same location appears in the Lorenz asymmetry coefficient of Damgaard and Weiner \cite{DW}. Shao and Krause \cite{sk} study the population and income shares at the mean, and Shao \cite{shao} examines their sum for parametric families. Chen et al.\ \cite{chen} express the location in rotated coordinates. We use the point-based definitions in equations (20) and (55) of Zanardi's article throughout. In particular, the sign describes the position of a maximum. It does not classify every aspect of the shape of the Lorenz curve.
+
+Classical work on grouping bounds asks how much inequality can be concealed within observed classes \cite{gast,shi}. We invert this question by imposing a value of inequality and asking which positions remain feasible. The method retains integer frequencies throughout. A finite block with prescribed total can usually place all but one of its members at its endpoints in the closure. The residual member matters for the exact bound. We show why the dependence on the count nevertheless cancels from the upper Gini limit. We then apply the count test to the historical table, exhibit two explicit completions, and examine the population geometry in five distribution families. The underlying data and preliminary calculations are archived in version 1.2.0 of the companion project \cite{release}.
+
+\section{The location of the maximum Lorenz gap}
+Let $X$ be a nonconstant nonnegative income with distribution function $F_X$, mean $0<\mu<\infty$ and generalized quantile $Q$. Define the Lorenz curve and the gap by
+\be
+ L(u)=\mu^{-1}\int_0^u Q(v)\dd v,\qquad D(u)=u-L(u),\qquad 0\le u\le1 .
+\ee
+Write $v_+=\max(v,0)$. The integrand of $D$ is positive where $Q<\mu$, zero where $Q=\mu$ and negative where $Q>\mu$. Thus the entire maximizing set is $[F_X(\mu-),F_X(\mu)]$. Take $p$ in this set and write $q=L(p)$. Unless stated otherwise the set is a singleton. With $Y$ an independent copy of $X$ and $\bar F_X=1-F_X$, the two measures of inequality satisfy
+\begin{align}
+ H&=p-q=\frac{\E(\mu-X)_+}{\mu}=\frac{\E|X-\mu|}{2\mu}
+   =\frac{1}{\mu}\int_0^\mu F_X(x)\dd x,\\
+ G&=2\int_0^1D(u)\dd u=\frac{\E|X-Y|}{2\mu}
+   =1-\frac{1}{\mu}\int_0^\infty\bar F_X(x)^2\dd x .
+\end{align}
+Indeed, integration up to $p$ sums precisely the positive deficits. Mean deviations have expectation zero, and integrating the indicator of $X\le x$ up to $\mu$ proves the first line. For the second, the minimum of two independent uniform ranks has density $2(1-u)$. Monotonicity of $Q$ and interchange of the integrals yield
+\be
+ \E\min(X,Y)=2\int_0^1(1-u)Q(u)\dd u=2\mu\int_0^1 L(u)\dd u .
+\ee
+Now use $|X-Y|=X+Y-2\min(X,Y)$ and integrate the survival function of the minimum. These arguments apply equally to empirical distributions.
+
+\subsection{Decentering and recovery of the mean point}
+For the empirical version of the problem, consider $N$ nonnegative real incomes $x_i$ in ordered, nonoverlapping classes with known positive integer frequencies $f_j$ and exact totals $S_j$. Assume the table is feasible, has total $T>0$, and admits a nonconstant completion. Put $\mu=T/N$. Initially exclude ties at $\mu$. Assume one class with endpoints $\ell<\mu<u$ contains the mean. All other classes lie strictly on one side. Each finite endpoint may be included or excluded as recorded. An unbounded last class of size $r$, sum $s$ and lower endpoint $l$ may be capped at $s-(r-1)l$ inclusively by summing the other lower bounds. A larger finite cap is equally valid.
+
+For the empirical Lorenz polygon $L$, let $p$ be the fraction strictly below $\mu$ and $q=L(p)$ their income share. Each segment has slope $x_{(i)}/\mu$, so $p-L(p)$ is maximal at this split. Use the uncorrected population conventions
+\begin{equation}
+ H=p-q=\frac{\sum_i(\mu-x_i)_+}{T},\qquad
+ G=\frac{1}{NT}\sum_{i<j}|x_i-x_j|.\label{b1}
+\end{equation}
+Both expressions follow by assigning probability $1/N$ to each observation and counting each unordered pair twice in the expectation. In the notation of Zanardi \cite{Zanardi1964}, extended to the empirical corner, write
+\begin{equation}
+ Z_1=p+q-1=2p-1-H,\qquad
+ Z_2=\frac qp-\frac{1-p}{1-q}=\frac{H(2p-1-H)}{p(1-p+H)} .\label{b2}
+\end{equation}
+Here $Z_1$ and $Z_2$ denote the two relative indices. Thus both signs agree since $H>0$ and $0<p<1$.  We study the signed indices before any further normalization. An identified set contains every value realized by some admissible completion. Its sharp bounds are its infimum and supremum. Values between these bounds may be infeasible.
+
+\begin{proposition}[Recovery away from centering]
+For a feasible pair with $Z_1\ne0$, the two indices determine $H$ and the maximizing point. When both indices vanish, $H$ need not be identified.
+\end{proposition}
+\begin{proof}
+Expanding $q(1-q)-p(1-p)$ gives $H Z_1$. Solving the two linear equations for $p,q$ and putting $z=Z_1$ gives
+\be
+ (p,q)=\tfrac12(1+H+z,1-H+z),\qquad Z_2=\frac{4Hz}{(1+H)^2-z^2}.
+\ee
+Since $q\ge0$ and $p<1$, $|z|\le1-H$. For $z\ne0$, differentiation at fixed $z$ gives
+\be
+ \frac{\partial}{\partial H}\frac{Z_2}{z}
+ =\frac{4(1-H^2-z^2)}{[(1+H)^2-z^2]^2}>0 ,
+\ee
+because the numerator in parentheses is at least $2H(1-H)$. Hence at most one feasible $H$ can produce the observed ratio. At zero, the lognormal calculation below supplies every $H$ strictly between zero and one.
+\end{proof}
+The coefficient of Damgaard and Weiner is $p+q=1+Z_1$ under the same split. For comparison with Zanardi's equations (76)--(87), the absolute and conditionally normalized indices are
+\be
+ {}_1S=2\mu Z_1,\qquad {}_2S=\mu Z_2,\qquad
+ Z_{j\mid H}=Z_j/(1-H),\quad j=1,2 .
+\ee
+The first absolute scale follows from twice the difference between income below the mean per population member and the mean times the upper population fraction. The second is the lower conditional mean minus the squared overall mean divided by the upper conditional mean. At fixed $H$, $H\le p<1$ and both indices increase with $p$ by \eqref{b11} below. At $p=H$ both equal $H-1$, and as $p$ tends to one both approach $1-H$. These limits are sharp across distributions since masses $p,1-p$ at $\mu(1-H/p)$ and $\mu(1+H/(1-p))$ realize each such split. This explains the common normalizing factor.
+
+\subsection{What Pietra alone implies about Gini}
+The marginal bounds at fixed Pietra are known \cite{melot}. A short proof clarifies which restrictions come from grouping. For $0<H<1$,
+\be
+ H\le G<2H-H^2 .
+\ee
+Indeed, $D$ is concave, so the triangle with vertices $(0,0),(p,H),(1,0)$ lies under its graph on the two subintervals. Twice its area is $H$. Equality requires linearity on each subinterval by continuity, hence two constant quantile blocks. For the other direction put $U=\min(X,\mu)$ and $V=\min(Y,\mu)$. Pointwise $\min(X,Y)\ge UV/\mu$, strictly so on the event that both incomes exceed $\mu$, which has positive probability. Since $\E U=\mu(1-H)$, independence proves the strict upper inequality.
+
+To see sharpness, normalize the mean to one and assign probabilities $H,1-H-\varepsilon,\varepsilon$ to $0,1,1+H/\varepsilon$, respectively, with $0<\varepsilon<1-H$. The deficit equals $H$ and the expected minimum is $(1-H)^2+\varepsilon H$. Thus the Gini coefficient approaches the stated supremum. This construction allows ties. To remove them, replace the middle value by $1+\delta$, reduce the last value by $(1-H-\varepsilon)\delta/\varepsilon$ and take $0<\delta<H/(1-H)$ tending to zero first. The mean and total deficit remain unchanged. A fixed table can rule out these transfers, which motivates the block calculation below.
+
+\section{Identification from a grouped table}
+A completion assigns individual incomes to the observed classes and preserves every class count and total. We first characterize all such assignments as far as the two indices are concerned. We then impose each additional statistic as an exact constraint.
+\subsection{Feasibility within the mean class}
+Let $C,A$ denote the cumulative count and income strictly before the mean class, whose count and total are $f,S$. Define
+\begin{equation}
+ a=\mu-\ell,\quad b=u-\mu,\quad E=S-f\mu,\quad K=C\mu-A .\label{b3}
+\end{equation}
+Let $n$ members of that class fall below $\mu$, with total deficit $d$. The remaining $m=f-n$ members have total excess $e=d+E$, by conservation of income. For $w>0$, let $J_r(w)$ be $\{0\}$ if $r=0$, and $(0,rw]$ if $r>0$, removing $rw$ when the corresponding outer class endpoint is excluded.
+
+\begin{theorem}[Reduction to one class]
+For $n=0,\ldots,f$ define the interval, possibly empty or a singleton,
+\begin{equation}
+ I_n=J_n(a)\cap\bigl(J_{f-n}(b)-E\bigr),\qquad
+ p_n=\frac{C+n}{N},\quad h(d)=\frac{K+d}{T}.\label{b4}
+\end{equation}
+Let $F(p,h)$ denote the pair on the right of \eqref{b2}, with $H=h$. The exact joint identified set is
+\begin{equation}
+ \mathcal Z=\bigcup_{n:I_n\ne\varnothing}\{F(p_n,h(d)):d\in I_n\}.\label{b5}
+\end{equation}
+\end{theorem}
+\begin{proof} Summing bounds on deficits and excesses proves necessity. For sufficiency, set each nonempty lower and upper block respectively to
+\begin{equation}
+ x_-=\mu-d/n,\qquad x_+=\mu+(d+E)/m .\label{b6}
+\end{equation}
+Omit terms with zero denominators. Membership in \eqref{b4} places these values inside their prescribed intervals. All other classes may be constant at their class means. This preserves every class sum, and $q=(A+n\mu-d)/T=p_n-h(d)$. Substituting in \eqref{b2} gives \eqref{b5}.\end{proof}
+
+\begin{corollary}[Sharp marginal bounds from the table]
+At each feasible $n$ evaluate both coordinates at the two endpoints of $h(I_n)$, including limits. For $Z_2$ add the following candidate if it belongs to the closed interval,
+\begin{equation}
+ h_*(p_n)=\sqrt{p_n(1-p_n)}+p_n-1 .\label{b7}
+\end{equation}
+The smallest and largest candidates for each coordinate are its sharp bounds. A bound is attained exactly when at least one optimizing candidate is feasible.
+ 
+\end{corollary}
+\begin{proof} At fixed $p$, the first coordinate decreases linearly. For the second use
+\begin{equation}
+ F_2(p,h)=\frac{h}{1-p+h}-\frac hp,\quad
+ \partial_h F_2=\frac{1-p}{(1-p+h)^2}-\frac1p,\quad
+ \partial_h^2 F_2=\frac{-2(1-p)}{(1-p+h)^3}<0 .\label{b8}
+\end{equation}
+The unique possible stationary point therefore has $h=\sqrt{p(1-p)}+p-1$. Continuity and \eqref{b6} give sequences approaching excluded endpoints. The union is finite, so no tighter bound is possible.\end{proof}
+
+\subsection{Conditioning on Pietra}
+\begin{theorem}[Exact count bounds and sign identification]
+An observed $H=h>0$ fixes $d=Th-K$ and $e=d+E$. The feasible counts form the integer interval $\mathcal N_h=\{n:d\in I_n\}$. When $d,e>0$ and both outer endpoints are included, its limits are
+\begin{equation}
+ n_-=\lceil d/a\rceil,\qquad n_+=f-\lceil e/b\rceil .\label{b9}
+\end{equation}
+For an excluded outer endpoint replace the corresponding ceiling of $v$ by $\lfloor v\rfloor+1$. Negative deficits or excesses imply infeasibility. If $d=0$, require $n=0$, and if $e=0$, require $n=f$, always checking \eqref{b4}. Empty sets reject the supplied observations. Otherwise let $n_-,n_+$ denote the actual first and last counts. For $i=1,2$,
+\begin{equation}
+ \boxed{\min Z_i=F_i(p_{n_-},h),\qquad \max Z_i=F_i(p_{n_+},h).}\label{b10}
+\end{equation}
+Both minima occur together, as do both maxima. The joint set has $n_+-n_-+1$ elements, with first coordinates spaced $2/N$ apart.
+
+\end{theorem}
+\begin{proof} The inequalities $d\le na$ and $e\le(f-n)b$ with the specified strictness give \eqref{b9}. Zero cases follow from exclusion of ties. At fixed $h>0$,
+\begin{equation}
+ \partial_p F_1=2,\qquad
+ \partial_p F_2=h\left(\frac{1}{p^2}+\frac{1}{(1-p+h)^2}\right)>0 .\label{b11}
+\end{equation}
+The count increases $p$ by $1/N$ per step. The constructions in \eqref{b6} attain both endpoints.\end{proof}
+
+\subsection{A threshold for the direction of asymmetry}
+For any nonempty feasible count set at fixed $h$, including after imposing the Gini restriction below, put
+\begin{equation}
+ \tau(h)=\frac{N(1+h)}2-C,\qquad
+ Z_1=\frac{2}{N}\bigl(n-\tau(h)\bigr).\label{b12}
+\end{equation}
+By \eqref{b2}, every completion has positive indices precisely when $n_->\tau$, and every completion has negative indices precisely when $n_+<\tau$. Both strict signs occur exactly when $n_-<\tau<n_+$. Zero is feasible precisely when $\tau$ itself is an admissible integer. In particular, a range of values enclosing zero need not contain a centered empirical distribution.
+
+
+Replacing a class by its mean preserves cross-class differences in aggregate. It destroys the dispersion within that class. We therefore need the full range of within-class differences compatible with a fixed sum. The next lemma retains integer multiplicities and records exactly which boundary values can be used. This addresses a finite-population inverse question related to classical grouped Gini bounds \cite{gast,shi}.
+
+\section{Dispersion within classes and the Gini restriction}
+\begin{lemma}[Exact capacity of a finite block]
+Translate or reflect a block of $r$ observations into coordinates $0\le y_i\le w$ with $w>0$, fixed sum $s$ and prescribed open or closed endpoints. Assume feasibility. Write $k=\lfloor s/w\rfloor$, $v=s-kw$, and define
+\begin{equation}
+ P_w(s)=k^2w+(2k+1)v,\qquad M(r,s,w)=rs-P_w(s).\label{b13}
+\end{equation}
+Then the unordered pair sum $W=\sum_{i<j}|y_i-y_j|$ ranges from zero to the sharp supremum $M$. The supremum is attained exactly when the vector with $k$ copies of $w$, one copy of $v$ if $v>0$, and zeros in all remaining positions respects every endpoint restriction. Empty or constant fixed blocks contribute zero.
+
+\end{lemma}
+\begin{proof} Sort the observations increasingly. In this order,
+\begin{equation}
+ W=\sum_{i=1}^r(2i-r-1)y_i .\label{b14}
+\end{equation}
+On the closed feasible set a maximum exists by compactness. If two coordinates are interior, decrease the first interior coordinate and increase the last by the same sufficiently small positive amount. This preserves order and the sum and strictly increases \eqref{b14}, since its coefficients increase strictly. Thus at most one interior coordinate remains at a maximum. The sum fixes the sorted maximizer uniquely. Counting pairs gives $k(r-k)w$ when $v=0$. For $v>0$ it gives
+\begin{equation}
+ k(r-k-1)w+k(w-v)+(r-k-1)v=rs-P_w(s).\label{b15}
+\end{equation}
+The constant vector $c=(s/r,\ldots,s/r)$ is feasible whenever the original block is nonempty and feasible, by convexity of its interval. It gives zero. With $y^*$ the closed maximizer, set
+\begin{equation}
+ y(t)=(1-t)c+t y^*,\qquad W(y(t))=t M,\quad 0\le t\le1 .\label{b16}
+\end{equation}
+For $t<1$ all excluded endpoints are avoided. At $t=1$ the preceding uniqueness argument is necessary as well as sufficient for the stated endpoint test. This proves the full range and its sharpness.\end{proof}
+
+\subsection{The contribution of all other classes}
+Write $l_j,u_j$ for the finite effective endpoints. The pair sum across distinct original classes and the supremum of within-class sums outside the mean class $c$ are respectively
+\begin{equation}
+ B=\sum_{i<j}(f_iS_j-f_jS_i),\qquad
+ R=\sum_{j\ne c}M(f_j,S_j-f_jl_j,u_j-l_j).\label{b17}
+\end{equation}
+Indeed, every difference across ordered classes equals the later income minus the earlier one. Fixed singleton intervals use zero capacity. The split inside class $c$ is handled separately.
+
+\subsection{Joint feasibility}
+\begin{theorem}[A common upper bound and a linear count test]
+For any feasible $(n,d)$ define $e=d+E$ and the unnormalized Gini $g=NTG$. The exact range of $g$ has lower and upper limits
+\begin{align}
+ g_-(n,d)&=B+fd+nE,\label{b18}\\
+ g_+(d)&=B+R+f(d+e)-P_a(d)-P_b(e).\label{b19}
+\end{align}
+The lower limit is attained. The upper limit is attained exactly when all block maximizers of Lemma 1 are allowed. Every intermediate value is attained. In particular the upper limit is independent of $n$ at fixed $H$.
+
+\end{theorem}
+\begin{proof} Inside the mean class, measure lower incomes by deficits and upper incomes by excesses. Their sums are $d,e$ and their widths are $a,b$. Every cross pair contributes its deficit plus its excess. The cross sum is $md+ne=fd+nE$, giving \eqref{b18} at constant block values. The largest additional pair sum in the closure is
+\begin{equation}
+ R+nd-P_a(d)+me-P_b(e).\label{b20}
+\end{equation}
+Adding the cross sum to the two within-block contributions cancels all dependence on $n$, proving \eqref{b19}. For a positive gap $g_+-g_-$ use the same $t=(g-g_-)/(g_+-g_-)$ in \eqref{b16} in every block and transform the coordinates back to incomes. Each block sum stays fixed, hence all cross sums stay fixed. This realizes the target whenever $t<1$. Equality at the top requires every block to attain its own supremum. A zero gap gives only the constant-block value.\end{proof}
+
+\begin{corollary}[Optimal conditional bounds]
+At fixed $h$ and observed $g$, discard all counts if $g>g_+(d)$. Otherwise retain precisely the counts in $\mathcal N_h$ satisfying the following inequality and, at upper equality, the endpoint test of Theorem 3. The smallest and largest retained counts give the sharp bounds in \eqref{b10} whenever any count survives. The count inequality is
+\begin{equation}
+ nE\le g-B-fd .\label{b21}
+\end{equation}
+\end{corollary}
+\begin{proof}
+For $E>0$ this caps $n$ at $\lfloor(g-B-fd)/E\rfloor$. For $E<0$ it raises the lower limit to $\lceil(g-B-fd)/E\rceil$. For $E=0$ test the right side for nonnegativity. If $g=g_+$ also apply the endpoint test. With no ties, the maximizing deficits and excesses cannot contain zeros, which forces $n=\lceil d/a\rceil$ and $m=\lceil e/b\rceil$, including empty blocks. Check the outer endpoints as well. On the surviving set, \eqref{b10} and \eqref{b12} apply with its actual extremes by \eqref{b11} and Theorem 3. The inequality follows by subtracting $B+fd$ from the lower feasibility condition. For upper equality, Lemma 1 places precisely $\lceil d/a\rceil$ deficits and $\lceil e/b\rceil$ excesses away from zero. This proves the extra count requirement.\end{proof}
+
+\subsection{If only Gini is supplied}
+For each $n$ cut $I_n$ at multiples of $a$ and at $kb-E$ for integers $k$ in range. On each open piece both \eqref{b18} and \eqref{b19} are affine in $d$. Intersect with $g_-\le g\le g_+$, testing upper equality as above. The endpoint pattern is constant inside each piece. Test cut points separately. Corollary 1 on the resulting finite union gives sharp bounds.
+
+
+\subsection{Ties at the mean}
+Continue to exclude constant populations. A segment of slope one makes the maximizing Lorenz point set-valued. For a strict split $x<\mu$, assign ties to the upper block by allowing zero excess in that block. For $x\le\mu$ allow zero deficit in the lower block instead. Replace the corresponding $J_r$ by its version containing zero, retaining any outer endpoint restrictions. The constant constructions and Lemma 1 remain valid. At upper equality in Theorem 3 use the actual allowed endpoints in place of the no-zero count shortcut.
+
+For a fixed fractional convention, let $n,t,m$ count strictly lower, tied and strictly higher observations in the mean class, with $n+t+m=f$. Assign a fraction $\lambda\in[0,1]$ of the tied mass to the left. In \eqref{b4} replace $f-n$ by $m$ and use
+\begin{equation}
+ p=\frac{C+n+\lambda t}{N},\qquad q=p-h(d).\label{b28}
+\end{equation}
+The tied block contributes no internal variation. Its additional cross differences are $t(d+e)$, so the cross sum within the mean class becomes
+\begin{equation}
+ (m+t)d+(n+t)e .\label{b29}
+\end{equation}
+Adding $nd+me-P_a(d)-P_b(e)$ again gives \eqref{b19} after including $B+R$. Thus enumeration of $(n,t)$ with \eqref{b29} replacing $fd+nE$ gives the exact test. For an unrestricted choice on the maximizing segment, \eqref{b11} puts its extremes at $\lambda=0,1$.
+
+\subsection{Boundary cases}
+If the mean lies between classes and ties are excluded, the cumulative split is fixed and \eqref{b2} gives point identification whenever the remaining constraints are compatible. The proofs assume real-valued incomes with integer frequencies. A monetary grid can make the interpolated values in \eqref{b16} inadmissible. Rounded totals require taking the union over feasible true totals, recomputing the mean and split for each table. The numerical bounds here apply to exact printed totals only.
+\section{The Italian national income table}
+Zanardi's interpolation gives population and income shares of $0.6914$ and $0.4288$ in his national example, hence $Z_1=0.1202$ at the printed precision. Recomputing the interpolation with unrounded cumulative shares yields $0.1228$ \cite{release}. Both estimates are positive. We now examine whether positivity follows from the grouped observations themselves.
+\subsection{Observations and bounds}
+
+We use the eleven rows of Zanardi's Table 1 on p.~461 \cite{Zanardi1964,release} with amounts in thousands of lire. We treat printed class sums as exact, allow real incomes, take finite class endpoints as open and exclude ties at the mean. For the computational illustration,
+\begin{align}
+ N&=1{,}137{,}533, & T&=959{,}416{,}177, & \mu&=T/N,\label{b22}\\
+ C&=694{,}183, & A&=339{,}358{,}773, & f&=206{,}653,\label{b23}\\
+ S&=176{,}265{,}502, & (\ell,u)&=(750,1000), & E&=S-f\mu>0 .\label{b24}
+\end{align}
+
+\begin{table}[htbp]
+\centering
+\caption{National declarations in Zanardi's Table 1 \cite{Zanardi1964}. Class limits and aggregate incomes are in thousands of lire. The last column is calculated from the two preceding columns.}
+\label{input}\small
+\begin{tabular}{lrrr}
+\toprule
+Income class & Declarations & Aggregate income & Class mean\\\midrule
+240--500 & 376,252 & 142,559,296 & 378.893\\
+500--750 & 317,931 & 196,799,477 & 619.001\\
+750--1000 & 206,653 & 176,265,502 & 852.954\\
+1000--2000 & 188,513 & 249,361,488 & 1,322.781\\
+2000--5000 & 40,510 & 114,573,199 & 2,828.270\\
+5000--10000 & 5,661 & 37,918,778 & 6,698.247\\
+10000--50000 & 1,918 & 32,729,423 & 17,064.350\\
+50000--100000 & 76 & 5,227,894 & 68,788.079\\
+100000--200000 & 11 & 1,538,091 & 139,826.455\\
+200000--500000 & 7 & 1,866,929 & 266,704.143\\
+500000 and over & 1 & 576,100 & 576,100.000\\
+\midrule
+Total & 1,137,533 & 959,416,177 & 843.418\\
+\bottomrule
+\end{tabular}
+\end{table}
+Table~\ref{input} gives the data needed for the construction. In particular, the national mean is $843.418325$ to six decimals, below the third class mean. For the conditional analysis we choose $d_0=400{,}000$ and define the auxiliary observations exactly by
+\begin{equation}
+ h_0=\frac{K+d_0}{T}\simeq0.25695615,\qquad
+ G_0=\frac{B+fd_0+100{,}000E}{NT}\simeq0.35381203 .\label{b25}
+\end{equation}
+The cross-class sum is $B=385{,}859{,}250{,}854$. The auxiliary coefficients are hypothetical values selected to test identification. The table supplies neither individual incomes nor the auxiliary values in \eqref{b25}.
+
+\begin{table}[htbp]\centering\small
+\caption{Sharp marginal bounds for the national example. The two suprema in the first row are excluded. All other endpoints are attained.}\label{sharp}
+\renewcommand{\arraystretch}{1.26}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+Information & Count range & $\inf Z_1$ & $\sup Z_1$ & $\inf Z_2$ & $\sup Z_2$\\\midrule
+Table & $0$--$194{,}068$ & $-.03603310$ & $.30517546$ & $-.02343800$ & $.21077305$\\
+Table, $h_0$ & $4{,}282$--$191{,}513$ & $-.02892145$ & $.30026636$ & $-.01882473$ & $.20715904$\\
+Table, $h_0,G_0$ & $4{,}282$--$100{,}000$ & $-.02892145$ & $.13936905$ & $-.01882473$ & $.09179466$\\
+\bottomrule
+\end{tabular*}
+\end{table}
+For the first row of Table~\ref{sharp}, $n=0$ forces $d=0$. For $n>0$, \eqref{b4} gives $0<d<\min(na,mb-E)$. Since $K/T>1/4$ and $h_*(p)\le(\sqrt2-1)/2$ by Cauchy--Schwarz applied to $(2p-1,2\sqrt{p(1-p)})$, both coordinates decrease with $d$. For an analytic lower bound let $p_0=C/N$, $h_b=K/T$ and $c=a/\mu<1/4$. From $d\le na$ we have $h\le \bar h(p)=h_b+c(p-p_0)$. Both coordinates increase along this upper line. The first has slope $2-c$ and the second has slope
+\begin{equation}
+ \frac{\bar h-cp}{p^2}+\frac{\bar h+c(1-p)}{(1-p+\bar h)^2}>0
+ \qquad (\bar h-cp=h_b-cp_0>0).\label{b26}
+\end{equation}
+Thus both minima occur at $n=0$. For the opposite bound use $h\ge h_b$ and \eqref{b11}. Both suprema occur as $d\downarrow0$ at $n=194{,}068$ and are excluded. In the conditional rows all four extrema are attained.
+
+For the last row $g_+/(NT)\simeq0.37628516>G_0$. Equation \eqref{b21} gives $n\le100{,}000$. Figure~\ref{counts} shows the truncation. Thus $95{,}719$ distinct pairs remain. The threshold $\tau(h_0)\simeq20{,}731.5517$ separates negative from positive pairs. Neither index can equal zero. A completion at the upper count uses constant blocks. At the lower count split the first class into $r=188{,}126$ and $s=188{,}126$ observations around its mean $\bar x_1$, with values
+\begin{equation}
+ \bar x_1-\frac{s\delta}{r+s},\quad \bar x_1+\frac{r\delta}{r+s},\qquad
+ \delta=\frac{(100{,}000-4{,}282)E}{rs}\simeq5.32953 .\label{b27}
+\end{equation}
+These lie in $(240,500)$ and restore precisely $rs\delta$ of pair dispersion without changing any class total or the Pietra coefficient.
+
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[x=0.065cm,y=1cm,font=\small]
+\draw[->] (0,0)--(204,0) node[right] {$n/1000$};
+\foreach \x in {0,50,100,150,200} \draw (\x,.06)--(\x,-.06) node[below]{\x};
+\draw[densely dotted] (20.73155,0)--(20.73155,3.35) node[above] {$\tau/1000$};
+\foreach \y/\l/\r/\lab in {2.8/4.282/191.513/{Pietra fixed},1.4/4.282/100/{Pietra and Gini fixed}}{
+\draw[very thick,dashed] (\l,\y)--(20.73155,\y);
+\draw[very thick] (20.73155,\y)--(\r,\y);
+\fill (\l,\y) circle(1.7pt) node[below]{4.282};
+\fill (\r,\y) circle(1.7pt) node[below]{\r};
+\node[above right] at (32,\y) {\lab};
+}
+\draw[thin] (100,0)--(100,.85);
+\node at (12,.55) {$-$};
+\node at (60,.55) {$+$};
+\end{tikzpicture}
+\caption{Feasible counts in the third class, in thousands. The dashed portions yield negative decentering and the solid portions positive decentering. Each segment represents consecutive integers in the original units. The vertical threshold falls between two integers. Imposing the hypothetical Gini removes 91,513 counts on the positive side.}
+\label{counts}
+\end{figure}
+\subsection{Opposite signs with identical grouped observations}
+To exhibit the ambiguity while changing only one class, keep the other ten classes constant at their respective means and use $d_0$ as the shortfall. Write $x$ and $y$ for the two averages in \eqref{b6}. Take $n_A=10{,}000$ and $n_B=100{,}000$. In B both subgroups are constant. In A divide the upper subgroup into $r=98{,}000$ and $m-r$ observations, at $y-(m-r)\delta/m$ and $y+r\delta/m$, where $\delta=(n_B-n_A)E/[r(m-r)]$. Tables~\ref{construction} and \ref{indices} give the incomes and resulting indices, rounded only for display.
+
+\begin{table}[htbp]\centering\caption{Third-class multiplicities and incomes in thousands of lire.}\label{construction}\small\renewcommand{\arraystretch}{1.14}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+Completion & Below mean & Upper block 1 & Upper block 2\\\midrule
+A & $10{,}000\times803.418325$ & $98{,}000\times846.270370$ & $98{,}653\times864.614584$\\
+B & $100{,}000\times839.418325$ & $106{,}653\times865.645313$ & ---\\\bottomrule
+\end{tabular*}
+\end{table}
+The displayed values lie strictly inside the required intervals, with the nearest upper value exceeding the mean by more than 2.8 thousand lire. The weighted deviations from $y$ cancel because the two opposite contributions have magnitude $r(m-r)\delta/m$. The two completions have identical class totals. Their Pietra coefficients coincide since $p=(C+n)/N$, $q=(A+n\mu-d_0)/T$ and $H=(C\mu-A+d_0)/T$. For the uncorrected empirical Gini, sum all unordered absolute pair differences and divide by $NT$. Pairs in distinct classes contribute the same amount because the classes are ordered and their totals fixed. The cross-subgroup contribution in the third class is $nm(y-x)=fd_0+nE$. The split in A adds $r(m-r)\delta=(n_B-n_A)E$, exactly offsetting the difference.
+
+\begin{table}[htbp]\centering\caption{Two hypothetical completions of the same eleven classes.}\label{indices}\small\renewcommand{\arraystretch}{1.18}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\toprule
+ & $G$ & $H$ & $p$ & $q$ & $Z_1$ & $Z_2$\\\midrule
+A & .35381203 & .25695615 & .619044 & .362088 & $-.018868$ & $-.012277$\\
+B & .35381203 & .25695615 & .698163 & .441206 & $+.139369$ & $+.091795$\\\bottomrule
+\end{tabular*}
+\end{table}
+
+The table and the auxiliary coefficients therefore admit both signs even if all within-class variation is confined to the third class. This is an existence argument. Neither constructed population purports to recover the original declarations.
+\section{Distributional benchmarks}
+For comparison we now consider continuous populations with a positive density near the mean. There is a unique maximizing rank $p=F_X(\mu)$ and the derivative $L'(p)=Q(p)/\mu$ equals one. The share $q$ is the truncated first moment divided by the mean. Multiplication of incomes by a positive constant leaves $L$ unchanged because both quantile and mean scale by that constant. We use this fact to compare laws at unit mean.
+\subsection{Uniform income on a finite interval}
+For $X\sim U[a,b]$ with $0\leq a<b$, put $d=(b-a)/(a+b)$. Then $\mu=(a+b)/2$ and $Q(u)=a+(b-a)u$. Integration and evaluation at the mean give
+\begin{align}
+ L(u)&=(1-d)u+du^2,\qquad p=\tfrac12,\quad q=\tfrac12-\tfrac d4,\\
+ H&=\tfrac d4,\qquad G=2d\int_0^1u(1-u)\dd u=\tfrac d3,\\
+ Z_1&=-\tfrac d4,\qquad Z_2=-\frac{d^2}{2(2+d)} .
+\end{align}
+The density is symmetric about the mean. The Lorenz curve nevertheless has negative decentering because $q<1/2$ at the median rank. Adding the same positive amount to every income decreases $d$, whereas multiplying all incomes by the same positive factor leaves $d$ unchanged.
+
+\subsection{Exponential income}
+For rate $\lambda>0$, the mean is $1/\lambda$ and $Q(u)=-\log(1-u)/\lambda$. Integrating the quantile gives $L(u)=u+(1-u)\log(1-u)$. With $t=e^{-1}$ the mean cuts the distribution at
+\begin{align}
+ p&=1-t,\qquad q=1-2t,\qquad H=t,\qquad
+ G=1-\lambda\int_0^\infty e^{-2\lambda x}\dd x=\tfrac12,\\
+ Z_1&=1-3t,\qquad Z_2=\frac{1-3t}{2(1-t)} .
+\end{align}
+The rate changes the unit of income. The four dimensionless measures therefore have a single value each across this family.
+
+\subsection{Lognormal income}
+Write $X=\exp(m+\sigma N)$, where $N$ is standard normal with density $\phi$ and distribution function $\Phi$, $m\in\mathbb R$ and $\sigma>0$. Completing the square gives $e^{m+\sigma z}\phi(z)=\mu\phi(z-\sigma)$ with $\mu=e^{m+\sigma^2/2}$. Consequently
+\begin{align}
+ L(u)&=\Phi(\Phi^{-1}(u)-\sigma),\qquad
+ p=\Phi(\sigma/2),\quad q=\Phi(-\sigma/2),\\
+ H&=2\Phi(\sigma/2)-1,\qquad Z_1=Z_2=0 .
+\end{align}
+For independent standard normals $N_1,N_2$, integrating $L$ gives the probability that $N_2\leq N_1-\sigma$. Since their difference has variance two,
+\begin{equation}
+ G=1-2\Pr(N_1-N_2\geq\sigma)=2\Phi(\sigma/\sqrt2)-1.
+\end{equation}
+Both $H$ and $G$ approach one as $\sigma$ increases without bound. The point $(p,q)$ stays on $p+q=1$ throughout. Thus even extreme inequality is compatible with exact centering. The limiting point mass at $\sigma=0$ has no unique unit-slope point.
+
+
+\subsection{Pareto type I}
+Let $\bar F_X(x)=(x_m/x)^\alpha$ on $x\geq x_m>0$ and $\bar F_X(x)=1$ below $x_m$. Require $\alpha>1$ for a finite mean. Write $r=(\alpha-1)/\alpha$ and $v=r^{\alpha-1}$. The mean is $x_m/r$. Integration of $Q(u)=x_m(1-u)^{-1/\alpha}$ gives
+\begin{align}
+ L(u)&=1-(1-u)^r,\qquad p=1-rv,\qquad q=1-v,\\
+ H&=(1-r)v,\qquad G=1-2\left(1-\frac{1}{1+r}\right)=\frac{1}{2\alpha-1},\\
+ Z_1&=1-(1+r)v,\qquad Z_2=\frac{(1-r)[1-(1+r)v]}{1-rv}.
+\end{align}
+Both indices are positive. Indeed $\log(1+r)<r$ and $\log r<r-1$ imply $\log[(1+r)v]=\log(1+r)+r\log(r)/(1-r)<0$. This includes the infinite-variance range $1<\alpha\leq2$.
+
+\subsection{Gamma income}
+For shape $k>0$ and scale $\theta>0$, $X/\theta$ has density $t^{k-1}e^{-t}/\Gamma(k)$ and $\mu=k\theta$. For $s>0$ define the regularized lower incomplete gamma function by
+\be
+ P(s,x)=\frac{1}{\Gamma(s)}\int_0^x t^{s-1}e^{-t}\dd t .
+\ee Weighting the density by $X/\mu$ increases the shape by one. Integration by parts then gives
+\begin{align}
+ p&=P(k,k),\qquad q=P(k+1,k),\qquad H=\frac{k^ke^{-k}}{\Gamma(k+1)},\\
+ Z_1&=2P(k,k)-1-H,\qquad
+ Z_2=\frac{H[2P(k,k)-1-H]}{P(k,k)[1-P(k,k)+H]}.
+\end{align}
+Integrating the derivative of $t^k e^{-t}$ gives $P(k+1,x)=P(k,x)-x^k e^{-x}/\Gamma(k+1)$, which yields the stated $H$.
+
+For independent gamma draws $X,Y$, changing variables to $X+Y$ and $B=X/(X+Y)$ factors the joint density into independent gamma and beta densities, with $B\sim\mathrm{Beta}(k,k)$. The absolute Jacobian of the inverse transformation is $X+Y$, so the joint kernel in sum $s$ and fraction $b$ is $s^{2k-1}e^{-s/\theta}[b(1-b)]^{k-1}$. Since $\E(X+Y)=2\mu$, the pairwise definition gives \cite{KK}
+\begin{equation}
+ G=\E|2B-1|=\frac{2}{\mathrm B(k,k)}\int_{1/2}^1 (2b-1)[b(1-b)]^{k-1}\dd b
+ =\frac{2}{k4^k\mathrm B(k,k)}
+ =\frac{\Gamma(k+1/2)}{\sqrt\pi\,\Gamma(k+1)} .
+\end{equation}
+
+The antiderivative follows from differentiating $[b(1-b)]^k$. The final equality follows from the beta integral by substituting $u=2b-1$ and then $v=u^2$, giving $\mathrm B(k,k)=2^{1-2k}\mathrm B(1/2,k)$.
+\subsection{A strict bound for the gamma family}
+The negative sign has a quantitative refinement. The function used in the proof is the real extension of Ramanujan's function studied by Berg and Pedersen \cite{berg}. We give the argument on the positive real axis to make the dependence on the shape explicit.
+
+\begin{proposition}
+For gamma shape $k>0$ the ratio $Z_1/H$ decreases strictly from zero to $-1/3$ as $k$ increases from zero to infinity. In particular,
+\be
+ -H/3<Z_1<0,\qquad Z_2<0 .
+\ee
+\end{proposition}
+\begin{proof}
+Set $\vartheta(k)=(P(k,k)-1/2)/H$, so that $Z_1/H=2\vartheta(k)-1$. The density of $X/\mu$ at $t>0$ is $kH\exp[-k\psi(t)]/t$, where $\psi(t)=t-1-\log t$. For $y>0$ let $a<1<b$ be the roots of $\psi(t)=y$. Subtracting the upper probability from the lower and using $|\dd t/\dd y|=t/|t-1|$ on the two branches gives
+\begin{align}
+ 2\vartheta(k)&=\int_0^\infty e^{-s}\,\xi(s/k)\dd s,\\
+ \xi(y)&=\frac{1}{1-a}-\frac{1}{b-1},\qquad
+ \xi'(y)=\frac{b}{(b-1)^3}-\frac{a}{(1-a)^3}.
+\end{align}
+To determine the sign, put $w=(b-a)/2$. Equality of the two values of $\psi$ gives $\log(b/a)=2w$, whence $a=w(\coth w-1)$ and $b=w(\coth w+1)$. With $z=\coth w-1/w$ we have $1-a=w(1-z)$ and $b-1=w(1+z)$. It follows that
+\be
+ \xi'(y)>0\ \Longleftrightarrow\
+ \frac{1+z}{1-z}<e^{2w/3}\ \Longleftrightarrow\
+ z<\tanh(w/3).
+\ee
+Multiplying by the positive denominators and putting $x=2w/3$ reduces the last inequality to
+\be
+ 3x\cosh x<\sinh(2x)+\sinh x.
+\ee
+In the difference, the coefficient of $x^{2j+1}/(2j+1)!$ is $2^{2j+1}+1-3(2j+1)$. It vanishes for $j=0,1$ and increases strictly thereafter, since consecutive differences are $3\cdot 2^{2j+1}-6$. This proves strict positivity. As $w\downarrow0$, $z=w/3+O(w^3)$ and $\xi=2z/[w(1-z^2)]\to2/3$. As $y\to\infty$, $a\to0$ and $b\to\infty$, giving $\xi\to1$. The integral therefore decreases strictly with $k$, with limits one and $2/3$ by dominated convergence. Subtraction of one and the common sign property finish the proof.
+\end{proof}
+\subsection{Reflection and matched comparisons}
+For a strictly increasing continuous Lorenz curve with a unique maximum gap, reflection across $u+v=1$ maps a graph point $(u,L(u))$ to $(1-L(u),1-u)$. Its reflected curve is increasing and convex because $L^{-1}$ is concave. Where the slope is positive and finite, reflection takes its reciprocal. Thus
+\begin{equation}
+ L^\ast(u)=1-L^{-1}(1-u),\qquad (p^\ast,q^\ast)=(1-q,1-p).
+\end{equation}
+Reflection preserves area and the vertical difference $u-v$ at corresponding points. It also preserves $p(1-q)$. The invariance of area and maximum gap under this symmetry is discussed in \cite{jekl}. Since the reflected coordinate sum is $2-p-q$, the identities for the indices give
+\begin{equation}
+ G^\ast=G,\quad H^\ast=H,\quad Z_j^\ast=-Z_j,\quad
+ Z_{j\mid H}^\ast=-Z_{j\mid H}\qquad (j=1,2).
+\end{equation}
+For the uniform law starting at zero, $L(u)=u^2$. Its reflection is the Pareto curve $1-\sqrt{1-u}$ with $\alpha=2$. Choosing the scale of each distribution to make the mean one also makes the absolute indices equal in magnitude and opposite in sign.
+\begin{figure}[htbp]\centering
+\begin{tikzpicture}[x=7.3cm,y=7.3cm,font=\small]
+\draw[->] (0,0)--(1.06,0) node[right] {$u$};
+\draw[->] (0,0)--(0,1.06) node[above] {$L(u)$};
+\foreach \x/\v in {0.25/{.25},0.5/{.50},0.75/{.75},1/{1}}{
+\draw (\x,0)--++(0,-.013)node[below]{\v};
+\draw (0,\x)--++(-.013,0)node[left]{\v};}
+\draw[black!40] (0,0)--(1,1);
+\draw[black!55,densely dotted] (0,1)--(1,0);
+\draw[black!60,dashed] (.25,0)--(1,.75);
+\draw[black,very thick,domain=0:1,samples=110] plot (\x,{\x*\x});
+\draw[black,very thick,dash pattern=on 4pt off 1.7pt,domain=0:1,samples=110] plot ({1-(1-\x)^2},\x);
+\fill[black] (.5,.25) circle (2pt) node[below right] {$U$};
+\fill[black] (.75,.5) circle (2pt) node[above left=5pt,fill=white,inner sep=1pt] {$P$};
+\draw[black,very thick] (1.15,.87)--(1.29,.87) node[right,black]{Uniform};
+\draw[black,very thick,dashed] (1.15,.76)--(1.29,.76) node[right,black]{Pareto I};
+\draw[black!55,densely dotted] (1.15,.65)--(1.29,.65) node[right,black]{Reflection axis};
+\draw[black!60,dashed] (1.15,.54)--(1.29,.54) node[right,black]{Common tangent};
+\draw[black!40] (1.15,.43)--(1.29,.43) node[right,black]{Equality};
+\end{tikzpicture}
+\caption{The tangent $v=u-1/4$ touches the uniform curve at $U=(1/2,1/4)$ and the Pareto curve at $P=(3/4,1/2)$. The dotted line is the reflection axis.}\label{reflection}\end{figure}
+Even joint knowledge of $G$ and $H$ leaves the direction of decentering undetermined. Conversely, the lognormal family illustrates how identical zero decentering can accompany different levels of both inequality measures.
+The comparisons in Figure~\ref{reflection} and Table~\ref{matched} use the same definitions as the finite example. The first two panels of Table~\ref{matched} hold one measure fixed at its value for $U[0,2]$. All means equal one. The lognormal location is $-\sigma^2/2$, the gamma scale is $1/k$ and the Pareto minimum is $(\alpha-1)/\alpha$. The exponential law cannot attain either target by changing its rate. The last panel compares it with a Pareto law at $G=1/2$.
+
+\begin{table}[!htbp]\centering\caption{Matched population comparisons. Parameters and coefficients are rounded after matching.}\label{matched}\small\renewcommand{\arraystretch}{1.16}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrrr@{}}
+\toprule
+Family & Parameter & $G$ & $H$ & $Z_1$ & $Z_2$ & $Z_{1\mid H}$ & $Z_{2\mid H}$\\
+\midrule\multicolumn{8}{l}{\textbf{A.\quad Common Gini coefficient $G=1/3$}}\\
+Uniform & $b=2$ & .33333 & .25000 & $-.25000$ & $-.16667$ & $-.33333$ & $-.22222$\\
+Lognormal & $\sigma=.60914$ & .33333 & .23931 & 0 & 0 & 0 & 0\\
+Pareto I & $\alpha=2$ & .33333 & .25000 & .25000 & .16667 & .33333 & .22222\\
+Gamma & $k=2.60402$ & .33333 & .23947 & $-.07462$ & $-.04669$ & $-.09811$ & $-.06140$\\
+\midrule\multicolumn{8}{l}{\textbf{B.\quad Common Pietra coefficient $H=1/4$}}\\
+Uniform & $b=2$ & .33333 & .25000 & $-.25000$ & $-.16667$ & $-.33333$ & $-.22222$\\
+Lognormal & $\sigma=.63728$ & .34774 & .25000 & 0 & 0 & 0 & 0\\
+Pareto I & $\alpha=2$ & .33333 & .25000 & .25000 & .16667 & .33333 & .22222\\
+Gamma & $k=2.37483$ & .34746 & .25000 & $-.07740$ & $-.04973$ & $-.10320$ & $-.06630$\\
+\midrule\multicolumn{8}{l}{\textbf{C.\quad Common Gini coefficient $G=1/2$}}\\
+Exponential & $\lambda=1$ & .50000 & .36788 & $-.10364$ & $-.08198$ & $-.16395$ & $-.12969$\\
+Pareto I & $\alpha=1.5$ & .50000 & .38490 & .23020 & .19004 & .37425 & .30896\\
+\bottomrule
+\end{tabular*}
+\end{table}
+At a common Gini of $1/3$, the gamma and lognormal Pietra coefficients differ by less than $0.00017$. Their first Zanardi indices differ by about $0.07462$. In panel B, conditioning multiplies both indices by $4/3$, preserving their rankings.
+
+\subsection{Numerical verification}
+The Python implementation evaluates the expressions and solves the matching equations with 50 decimal digits of working precision. SciPy independently integrates the density, truncated first moment, cumulative distribution and squared survival function. The original Python module computes the indices from these inputs. Across 12 cases and 11 quantities per case the largest absolute discrepancy was $6.52\times10^{-15}$ to three significant figures. The checks include the exponential special case $k=1$ and a gamma density singular at zero, $k=1/2$. These are population comparisons. No sample correction or grouped-data interpolation enters the calculations.
+\section{Discussion and conclusions}
+The identification problem has two distinct sources of variation. Moving the split within the mean class changes the population share and the corresponding income share. Redistributing income within either side of that split preserves these shares while changing the Gini coefficient. The capacity calculation quantifies how far such redistribution can go. At fixed Pietra, this freedom has an asymmetric effect on admissible counts. When the mean of the central class exceeds the overall mean, a prescribed Gini can truncate the high counts. When it lies below the overall mean the truncation occurs at the low end. If the two means coincide, the minimum and supremum of Gini are both independent of the count, although endpoint attainability still requires inspection.
+
+For statistical publication the distinction suggests a simple remedy. An agency already reporting Pietra can identify the two signed measures by reporting the count below the mean under a declared convention for ties. Without Pietra the corresponding income total also suffices together with that count. In the absence of these disclosures, the sign test can be applied before selecting an interpolation method. A sign shared by all admissible completions follows from the tabulation itself. A sign that changes across them rests on supplementary assumptions.
+
+The Italian example is a finite-population identification exercise. Its bounds describe logical compatibility with fixed observations and carry no sampling probability. In particular, the 95,719 attainable pairs have no implied probability weights. Introducing a currency grid restricts the possible transfers within a block. Rounding the published sums can also change which bracket contains the mean. Both issues require a different specification of the feasible population before applying the method to administrative data.
+
+\subsection*{Data and computational reproducibility}
+The \href{https://github.com/ozsp12/project_zanardi_index/tree/v1.2.0}{versioned archive} \cite{release} includes the Italian facsimile, an English translation, the transcribed class totals and the verification programs. The two scripts \texttt{review/zanardi\_witness.py} and \texttt{bounds/zanardi\_bounds.py} use integer and rational arithmetic. The former computes Gini independently from pair differences and polygonal area. The latter checks the dispersion formula on small grids and evaluates the constructed endpoints. The distributional comparisons use \texttt{src/compare\_distributions.py}. All computations use aggregate or constructed data.
+
+\subsection*{Use of artificial intelligence}
+OpenAI ChatGPT assisted with manuscript drafting, algebraic derivations, bibliographic searches, programming and numerical verification.
+\markboth{References}{References}\small
+\bibliographystyle{unsrt}
+\bibliography{zanardi}
+\end{document}
