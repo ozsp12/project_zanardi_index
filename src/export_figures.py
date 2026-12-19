@@ -6,7 +6,7 @@ from tempfile import TemporaryDirectory
 from shutil import copyfile
 
 ROOT = Path(__file__).resolve().parents[1]
-PAPER = ROOT / "translated_paper"
+PAPER = ROOT / "paper_translated"
 OUT = ROOT / "assets" / "figures"
 
 

@@ -1,14 +1,12 @@
 # Zanardi’s indices of asymmetry for concentration curves
 
-[Italian original](original_paper/Zanardi_1964.pdf) · [English translation](translated_paper/main.pdf) · [LaTeX source](translated_paper/main.tex) · [BibTeX](translated_paper/references.bib)
+[Italian original](paper_original/Zanardi_1964.pdf) · [English translation](paper_translated/main.pdf) · [LaTeX source](paper_translated/main.tex) · [BibTeX](paper_translated/references.bib)
 
 In 1964, Giampaolo Zanardi proposed two families of indices to measure what he called *scentramento*, translated here as *decentering*. He showed how two distributions can have the same mean absolute deviation relative to the mean while attaining their greatest vertical distance from the line of equality at different population shares. The distinction matters when comparing populations with similar levels of inequality.
 
 ## The geometry of decentering
 
-Let $q=L(p)$ denote the Lorenz curve of a continuous income distribution with positive mean. At the point $A=(p_a,q_a)$ where the tangent is parallel to the line of equality, $p_a$ is the proportion of recipients whose income does not exceed the mean and $q_a$ is their share of total income. The curve is centered in Zanardi’s sense when $A$ lies on the line $p+q=1$.
-
-Zanardi’s two relative indices, given in equations (20) and (55), are
+Let $q=L(p)$ denote the Lorenz curve of a continuous income distribution with positive mean. At the point $A=(p_a,q_a)$ where the tangent is parallel to the line of equality, $p_a$ is the proportion of recipients whose income does not exceed the mean and $q_a$ is their share of total income. The curve is centered in Zanardi’s sense when $A$ lies on the line $p+q=1$. Zanardi’s two relative indices, given in equations (20) and (55), are
 
 $$
 {}_{1}S' = p_a+q_a-1,
@@ -16,21 +14,15 @@ $$
 {}_{2}S' = \frac{q_a}{p_a}-\frac{1-p_a}{1-q_a}.
 $$
 
-The first compares the population share below or at the mean with the income share above it. The second compares the slopes of the two chords meeting at $A$, taking the reciprocal of the slope of the upper chord. Both indices vanish under the centering condition. The conditional indices measure the observed displacement relative to its maximum at a fixed ratio of mean absolute deviation to twice the mean.
-
-In the national example in Table 2, recipients with income at or below the mean account for 69.14% of the population and receive 42.88% of total income. The first index is therefore $0.6914+0.4288-1=0.1202$. Both indices are positive for Piedmont and negative for Lucania.
+The first compares the population share below or at the mean with the income share above it. The second compares the slopes of the two chords meeting at $A$, taking the reciprocal of the slope of the upper chord. Both indices vanish under the centering condition. The conditional indices measure the observed displacement relative to its maximum at a fixed ratio of mean absolute deviation to twice the mean. In the national example in Table 2, recipients with income at or below the mean account for 69.14% of the population and receive 42.88% of total income. The first index is therefore $0.6914+0.4288-1=0.1202$. Both indices are positive for Piedmont and negative for Lucania.
 
 ## Numerical reproduction
 
-The [Python implementation](src/README.md) reconstructs [Tables 1 and 2](assets/reproduction.pdf) from the published Italian income data. The eleven national classes give relative indices of 0.1228 and 0.0813 when the calculation retains full precision. Using the printed cumulative shares and rounding intermediate results reproduces Zanardi’s 0.1202 and 0.0799. The [comparison files](assets/README.md) trace the differences and identify the inputs available for Piedmont and Lucania.
-
-Run `python src/reproduce.py` from the repository root to regenerate the CSV tables with Python 3.10 or later.
+The [Python implementation](src/README.md) reconstructs [Tables 1 and 2](assets/reproduction.pdf) from the published Italian income data. The eleven national classes give relative indices of 0.1228 and 0.0813 when the calculation retains full precision. Using the printed cumulative shares and rounding intermediate results reproduces Zanardi’s 0.1202 and 0.0799. The [comparison files](assets/README.md) trace the differences and identify the inputs available for Piedmont and Lucania. Run `python src/reproduce.py` from the repository root to regenerate the CSV tables with Python 3.10 or later.
 
 ## The edition
 
-The [original paper](original_paper/) preserves the Italian scan. The [translated paper](translated_paper/) contains the English text, 96 numbered equations, two tables and [ten figures](translated_paper/figures/). Each figure pairs an editable TikZ source with a grayscale TIFF at 1,200 dpi. The PDF uses the vector drawings directly. [Individual vector PDFs and 600 dpi PNGs](assets/README.md#figures) are available for reuse. The editorial notes discuss the apparent interchange of Figures 9 and 10 on page 462 and other discrepancies in the printed text.
-
-The [bibliography](translated_paper/references.bib) includes the source article and the eleven works cited in its footnotes. The translated notes retain Zanardi’s page references. The bibliography on page 430 belongs to the preceding article by Gaetano Panizzon.
+The [original paper](paper_original/) preserves the Italian scan. The [translated paper](paper_translated/) contains the English text, 96 numbered equations, two tables and [ten figures](paper_translated/figures/). Each figure pairs an editable TikZ source with a grayscale TIFF at 1,200 dpi. The PDF uses the vector drawings directly. [Individual vector PDFs and 600 dpi PNGs](assets/README.md#figures) are available for reuse. The editorial notes discuss the apparent interchange of Figures 9 and 10 on page 462 and other discrepancies in the printed text. The [bibliography](paper_translated/references.bib) includes the source article and the eleven works cited in its footnotes. The translated notes retain Zanardi’s page references. The bibliography on page 430 belongs to the preceding article by Gaetano Panizzon.
 
 <details>
 <summary>Compiling the translation and exporting the figures</summary>
@@ -38,7 +30,7 @@ The [bibliography](translated_paper/references.bib) includes the source article 
 Run these commands from the repository root with a standard TeX Live installation.
 
 ```sh
-cd translated_paper
+cd paper_translated
 pdflatex main.tex
 bibtex main
 pdflatex main.tex
@@ -51,14 +43,12 @@ To regenerate the ten TIFF files, run `sh export_tiff.sh` from the same director
 
 ## Original publication
 
-Zanardi, G. (1964). [Della asimmetria condizionata delle curve di concentrazione. Lo scentramento](original_paper/Zanardi_1964.pdf). *Rivista Italiana di Economia, Demografia e Statistica*, **18**(3–4), 431–466. The page range follows a [later bibliographic citation](https://pmc.ncbi.nlm.nih.gov/articles/PMC7614289/). The archived copy ends on page 465.
+Zanardi, G. (1964). [Della asimmetria condizionata delle curve di concentrazione. Lo scentramento](paper_original/Zanardi_1964.pdf). *Rivista Italiana di Economia, Demografia e Statistica*, **18**(3–4), 431–466. The page range follows a [later bibliographic citation](https://pmc.ncbi.nlm.nih.gov/articles/PMC7614289/). The archived copy ends on page 465.
 
 ## About the Author
 
 **Dr. Osvaldo L. Santos-Pereira**  
-Repository maintainer for the English edition.
-
-Physics Institute, Universidade Federal do Rio de Janeiro (UFRJ), Rio de Janeiro, Brazil.
+Repository maintainer for the English edition. Physics Institute, Universidade Federal do Rio de Janeiro (UFRJ), Rio de Janeiro, Brazil.
 
 <a href="mailto:olsp@if.ufrj.br">✉</a> **E-mail** [olsp@if.ufrj.br](mailto:olsp@if.ufrj.br)  
 <a href="https://ozsp12.github.io/">🌐</a> **Academic website** [https://ozsp12.github.io/](https://ozsp12.github.io/)  

@@ -39,4 +39,4 @@ python src/report.py
 python src/export_figures.py
 ```
 
-The first command typesets the historical comparison using [report.tex](report.tex). The annotations in this template discuss the 1952 example. The second compiles [plates.tex](../translated_paper/plates.tex), separates the vector pages with `pdfseparate` and renders the PNGs with `pdftoppm` at 600 dpi. Both commands use temporary build directories.
+The first command typesets the historical comparison using [report.tex](report.tex). The annotations in this template discuss the 1952 example. The second compiles [plates.tex](../paper_translated/plates.tex), separates the vector pages with `pdfseparate` and renders the PNGs with `pdftoppm` at 600 dpi. Both commands use temporary build directories.

@@ -2,7 +2,7 @@
 
 [Comparison PDF](reproduction.pdf) · [Relative indices](indices.csv) · [Figures](figures/) · [Reproduction instructions](../src/README.md)
 
-The reference is [Zanardi (1964)](../original_paper/Zanardi_1964.pdf), pp. 460–464. Income amounts and class boundaries are in thousands of lire. The transcription uses decimal points and retains trailing zeros and apparent inconsistencies.
+The reference is [Zanardi (1964)](../paper_original/Zanardi_1964.pdf), pp. 460–464. Income amounts and class boundaries are in thousands of lire. The transcription uses decimal points and retains trailing zeros and apparent inconsistencies.
 
 | Numerical material | Printed values | Calculated values | Cell comparisons |
 | --- | --- | --- | --- |
@@ -39,17 +39,17 @@ For Lucania, equation (96) applied to the printed tangent gives 1,126.150 for th
 
 ## Figures
 
-The PDFs retain the paths and mathematical labels of the TikZ drawings. The PNGs are raster exports at 600 dpi. The [sources and 1,200 dpi TIFFs](../translated_paper/figures/) remain with the English edition.
+The PDFs retain the paths and mathematical labels of the TikZ drawings. The PNGs are raster exports at 600 dpi. The [sources and 1,200 dpi TIFFs](../paper_translated/figures/) remain with the English edition.
 
 | Figure | Vector PDF | PNG | TikZ |
 | --- | --- | --- | --- |
-| 1 | [fig1.pdf](figures/fig1.pdf) | [fig1.png](figures/fig1.png) | [fig1.tex](../translated_paper/figures/fig1.tex) |
-| 2 | [fig2.pdf](figures/fig2.pdf) | [fig2.png](figures/fig2.png) | [fig2.tex](../translated_paper/figures/fig2.tex) |
-| 3 | [fig3.pdf](figures/fig3.pdf) | [fig3.png](figures/fig3.png) | [fig3.tex](../translated_paper/figures/fig3.tex) |
-| 4 | [fig4.pdf](figures/fig4.pdf) | [fig4.png](figures/fig4.png) | [fig4.tex](../translated_paper/figures/fig4.tex) |
-| 5 | [fig5.pdf](figures/fig5.pdf) | [fig5.png](figures/fig5.png) | [fig5.tex](../translated_paper/figures/fig5.tex) |
-| 6 | [fig6.pdf](figures/fig6.pdf) | [fig6.png](figures/fig6.png) | [fig6.tex](../translated_paper/figures/fig6.tex) |
-| 7 | [fig7.pdf](figures/fig7.pdf) | [fig7.png](figures/fig7.png) | [fig7.tex](../translated_paper/figures/fig7.tex) |
-| 8 | [fig8.pdf](figures/fig8.pdf) | [fig8.png](figures/fig8.png) | [fig8.tex](../translated_paper/figures/fig8.tex) |
-| 9 | [fig9.pdf](figures/fig9.pdf) | [fig9.png](figures/fig9.png) | [fig9.tex](../translated_paper/figures/fig9.tex) |
-| 10 | [fig10.pdf](figures/fig10.pdf) | [fig10.png](figures/fig10.png) | [fig10.tex](../translated_paper/figures/fig10.tex) |
+| 1 | [fig1.pdf](figures/fig1.pdf) | [fig1.png](figures/fig1.png) | [fig1.tex](../paper_translated/figures/fig1.tex) |
+| 2 | [fig2.pdf](figures/fig2.pdf) | [fig2.png](figures/fig2.png) | [fig2.tex](../paper_translated/figures/fig2.tex) |
+| 3 | [fig3.pdf](figures/fig3.pdf) | [fig3.png](figures/fig3.png) | [fig3.tex](../paper_translated/figures/fig3.tex) |
+| 4 | [fig4.pdf](figures/fig4.pdf) | [fig4.png](figures/fig4.png) | [fig4.tex](../paper_translated/figures/fig4.tex) |
+| 5 | [fig5.pdf](figures/fig5.pdf) | [fig5.png](figures/fig5.png) | [fig5.tex](../paper_translated/figures/fig5.tex) |
+| 6 | [fig6.pdf](figures/fig6.pdf) | [fig6.png](figures/fig6.png) | [fig6.tex](../paper_translated/figures/fig6.tex) |
+| 7 | [fig7.pdf](figures/fig7.pdf) | [fig7.png](figures/fig7.png) | [fig7.tex](../paper_translated/figures/fig7.tex) |
+| 8 | [fig8.pdf](figures/fig8.pdf) | [fig8.png](figures/fig8.png) | [fig8.tex](../paper_translated/figures/fig8.tex) |
+| 9 | [fig9.pdf](figures/fig9.pdf) | [fig9.png](figures/fig9.png) | [fig9.tex](../paper_translated/figures/fig9.tex) |
+| 10 | [fig10.pdf](figures/fig10.pdf) | [fig10.png](figures/fig10.png) | [fig10.tex](../paper_translated/figures/fig10.tex) |
