@@ -1,0 +1,195 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,booktabs,microtype,tikz,fancyhdr}
+\usepackage[margin=22mm,top=24mm,bottom=23mm,headheight=15pt]{geometry}
+\usepackage[hidelinks,pdftitle={Zanardi indices for five income distributions},pdfauthor={Osvaldo L. Santos-Pereira}]{hyperref}
+\definecolor{ink}{HTML}{172D3E}
+\definecolor{blue}{HTML}{126474}
+\definecolor{rust}{HTML}{963F23}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\small\color{blue}ZANARDI INDICES\quad / \quad ANALYTICAL NOTE}
+\fancyhead[R]{\sffamily\small\color{blue}1.1.0\quad / \quad DEVELOPMENT}
+\fancyfoot[L]{\small\color{blue}O. L. Santos-Pereira\quad$\cdot$\quad Population measures}
+\fancyfoot[R]{\thepage}
+\newcommand{\topic}[1]{\par\medskip\noindent{\large\bfseries\color{blue}#1}\par\nobreak}
+\newcommand{\page}[1]{\clearpage\pdfbookmark[0]{#1}{p\thepage}{\LARGE\bfseries #1\par}\medskip}
+\newcommand{\E}{\mathbb E}
+\newcommand{\dd}{\,\mathrm{d}}
+\newcommand{\Z}{\mathcal Z}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+\begin{document}\color{ink}
+\pdfbookmark[0]{Population measures}{intro}
+{\LARGE\bfseries Zanardi indices for five income distributions\par}
+{\large A comparison with the Gini and Pietra coefficients\par}
+\medskip
+\textbf{Osvaldo L. Santos-Pereira}\quad Institute of Physics, UFRJ, Brazil
+
+\topic{What the tangent identifies}
+The uniform distribution on $[0,2]$ and the Pareto law with minimum $1/2$ and exponent $2$ both have mean one, Gini coefficient $1/3$ and Pietra coefficient $1/4$. Yet their maximal vertical gaps from equality occur at population ranks $1/2$ and $3/4$. Zanardi's indices distinguish the two positions \cite{Zanardi1964}. We derive this example and compare it with the exponential, lognormal and gamma families.
+
+Let $X\geq0$ have a continuous distribution $F$, finite positive mean $\mu$, and positive density near $\mu$. Write $Q$ for the quantile function. The Lorenz curve $L$ and its unique unit-slope point $(p,q)$ satisfy
+\begin{align}
+ L(u)&=\frac{1}{\mu}\int_0^u Q(v)\dd v,\qquad L'(p)=Q(p)/\mu=1,\\
+ p&=F(\mu),\qquad q=L(p)=\frac{1}{\mu}\int_0^\mu x\dd F(x).
+\end{align}
+Since $u-L(u)$ increases until $Q(u)=\mu$ and decreases thereafter, its maximum is the Pietra coefficient $H$ \cite{Pietra1915}. The Gini coefficient $G$ integrates the gap. For an independent copy $Y$ of $X$ and survival function $\bar F=1-F$,
+\begin{align}
+ H&=p-q=\frac{\E|X-\mu|}{2\mu}=\frac1\mu\int_0^\mu F(x)\dd x,\\
+ G&=2\int_0^1[u-L(u)]\dd u
+ =\frac{\E|X-Y|}{2\mu}=1-\frac1\mu\int_0^\infty\bar F(x)^2\dd x.
+\end{align}
+The last identity follows from $\Pr(\min(X,Y)>x)=\bar F(x)^2$. We use $G$ for Gini throughout. Zanardi's two relative indices (20) and (55) become
+\begin{align}
+ Z_1&=p+q-1,\qquad
+ Z_2=\frac qp-\frac{1-p}{1-q}=\frac{H Z_1}{p(1-q)},\\
+ (p,q)&=\tfrac12(1+H+Z_1,\,1-H+Z_1),\qquad
+ Z_2=\frac{4HZ_1}{(1+H)^2-Z_1^2}.
+\end{align}
+Expanding $q(1-q)-p(1-p)$ gives the factorization in (5). Thus the two indices always agree in sign. The pair $(H,Z_1)$ recovers the tangent point and $Z_2$. In continuous populations the Lorenz asymmetry coefficient of Damgaard and Weiner \cite{DW} equals $1+Z_1$. The absolute and conditional relative indices in Zanardi's (76)--(87) follow for every family below from
+\begin{equation}
+ {}_1S=2\mu Z_1,\quad {}_2S=\mu Z_2,\qquad
+ Z_{j\mid H}=\frac{Z_j}{1-H},\quad j=1,2 .
+\end{equation}
+Indeed $S_A=2\mu H$, so the two conditional maxima are $2\mu(1-H)$ and $\mu(1-H)$.
+
+\page{Uniform, exponential and lognormal laws}
+\topic{Uniform income on a finite interval}
+For $X\sim U[a,b]$ with $0\leq a<b$, put $d=(b-a)/(a+b)$. Then $\mu=(a+b)/2$ and $Q(u)=a+(b-a)u$. Integration and evaluation at the mean give
+\begin{align}
+ L(u)&=(1-d)u+du^2,\qquad p=\tfrac12,\quad q=\tfrac12-\tfrac d4,\\
+ H&=\tfrac d4,\qquad G=2d\int_0^1u(1-u)\dd u=\tfrac d3,\\
+ Z_1&=-\tfrac d4,\qquad Z_2=-\frac{d^2}{2(2+d)} .
+\end{align}
+The density is symmetric about the mean. The Lorenz curve nevertheless has negative decentering because $q<1/2$ at the median rank. Adding the same positive amount to every income decreases $d$, whereas multiplying all incomes by the same positive factor leaves $d$ unchanged.
+
+\topic{Exponential income}
+For rate $\lambda>0$, the mean is $1/\lambda$ and $Q(u)=-\log(1-u)/\lambda$. Integrating the quantile gives $L(u)=u+(1-u)\log(1-u)$. With $t=e^{-1}$ the mean cuts the distribution at
+\begin{align}
+ p&=1-t,\qquad q=1-2t,\qquad H=t,\qquad
+ G=1-\lambda\int_0^\infty e^{-2\lambda x}\dd x=\tfrac12,\\
+ Z_1&=1-3t,\qquad Z_2=\frac{1-3t}{2(1-t)} .
+\end{align}
+The rate changes the unit of income. The four dimensionless measures therefore have a single value each across this family.
+
+\topic{Lognormal income}
+Write $X=\exp(m+\sigma N)$, where $N$ is standard normal with density $\phi$ and distribution function $\Phi$, $m\in\mathbb R$ and $\sigma>0$. Completing the square gives $e^{m+\sigma z}\phi(z)=\mu\phi(z-\sigma)$ with $\mu=e^{m+\sigma^2/2}$. Consequently
+\begin{align}
+ L(u)&=\Phi(\Phi^{-1}(u)-\sigma),\qquad
+ p=\Phi(\sigma/2),\quad q=\Phi(-\sigma/2),\\
+ H&=2\Phi(\sigma/2)-1,\qquad Z_1=Z_2=0 .
+\end{align}
+For independent standard normals $N_1,N_2$, integrating $L$ gives the probability that $N_2\leq N_1-\sigma$. Since their difference has variance two,
+\begin{equation}
+ G=1-2\Pr(N_1-N_2\geq\sigma)=2\Phi(\sigma/\sqrt2)-1.
+\end{equation}
+Both $H$ and $G$ approach one as $\sigma$ increases without bound. The point $(p,q)$ stays on $p+q=1$ throughout. Thus even extreme inequality is compatible with exact centering. The limiting point mass at $\sigma=0$ has no unique unit-slope point.
+
+\page{Pareto and gamma laws}
+\topic{Pareto type I}
+Let $\bar F(x)=(x_m/x)^\alpha$ on $x\geq x_m>0$ and $\bar F(x)=1$ below $x_m$. Require $\alpha>1$ for a finite mean. Write $r=(\alpha-1)/\alpha$ and $v=r^{\alpha-1}$. The mean is $x_m/r$. Integration of $Q(u)=x_m(1-u)^{-1/\alpha}$ gives
+\begin{align}
+ L(u)&=1-(1-u)^r,\qquad p=1-rv,\qquad q=1-v,\\
+ H&=(1-r)v,\qquad G=1-2\left(1-\frac{1}{1+r}\right)=\frac{1}{2\alpha-1},\\
+ Z_1&=1-(1+r)v,\qquad Z_2=\frac{(1-r)[1-(1+r)v]}{1-rv}.
+\end{align}
+Both indices are positive. Indeed $\log(1+r)<r$ and $\log r<r-1$ imply $\log[(1+r)v]=\log(1+r)+r\log(r)/(1-r)<0$. This includes the infinite-variance range $1<\alpha\leq2$.
+
+\topic{Gamma income}
+For shape $k>0$ and scale $\theta>0$, $X/\theta$ has density $t^{k-1}e^{-t}/\Gamma(k)$ and $\mu=k\theta$. Denote the regularized lower incomplete gamma function by $P(s,x)$. Weighting the density by $X/\mu$ increases the shape by one. Integration by parts then gives
+\begin{align}
+ p&=P(k,k),\qquad q=P(k+1,k),\qquad H=\frac{k^ke^{-k}}{\Gamma(k+1)},\\
+ Z_1&=2P(k,k)-1-H,\qquad
+ Z_2=\frac{H[2P(k,k)-1-H]}{P(k,k)[1-P(k,k)+H]}.
+\end{align}
+For independent gamma draws $X,Y$, changing variables to $X+Y$ and $B=X/(X+Y)$ factors the joint density into independent gamma and beta densities, with $B\sim\mathrm{Beta}(k,k)$. Since $\E(X+Y)=2\mu$, equation (4) gives \cite{KK}
+\begin{equation}
+ G=\E|2B-1|=\frac{2}{\mathrm B(k,k)}\int_{1/2}^1 (2b-1)[b(1-b)]^{k-1}\dd b
+ =\frac{2}{k4^k\mathrm B(k,k)}
+ =\frac{\Gamma(k+1/2)}{\sqrt\pi\,\Gamma(k+1)} .
+\end{equation}
+
+\topic{Why the gamma sign is negative for every shape}
+Set $T=X/\mu$ and $y=t-1-\log t$. Twice $Z_1$ is the integral of $(1+t)f_T(t)$ below one minus its integral above one. For $y>0$ denote the two inverse branches by $a<1<b$. Using $|\dd t/\dd y|=t/|t-1|$ gives
+\begin{equation}
+ 2Z_1=\frac{k^ke^{-k}}{\Gamma(k)}\int_0^\infty e^{-ky}
+ \left(\frac{1+a}{1-a}-\frac{1+b}{b-1}\right)\dd y .
+\end{equation}
+For $a=e^{-w}$ with $w>0$, $y(1/a)-y(a)=2(\sinh w-w)>0$. The upper branch is increasing, so $b<1/a$. The bracket has numerator $2(ab-1)<0$ over a positive denominator. Hence $Z_1,Z_2<0$ for all $k>0$. At $k=1$ the exponential formulas follow.
+
+\page{Equal Gini and Pietra, opposite decentering}
+For a strictly increasing continuous Lorenz curve with the regularity assumed above, reflection across $u+v=1$ maps a graph point $(u,L(u))$ to $(1-L(u),1-u)$. Its reflected curve is increasing and convex because $L^{-1}$ is concave. Where the slope is positive and finite, reflection takes its reciprocal. Thus
+\begin{equation}
+ L^\ast(u)=1-L^{-1}(1-u),\qquad (p^\ast,q^\ast)=(1-q,1-p).
+\end{equation}
+Reflection preserves area and the vertical difference $u-v$ at corresponding points. It also preserves $p(1-q)$. Equations (3)--(7) therefore imply
+\begin{equation}
+ G^\ast=G,\quad H^\ast=H,\quad Z_j^\ast=-Z_j,\quad
+ Z_{j\mid H}^\ast=-Z_{j\mid H}\qquad (j=1,2).
+\end{equation}
+For the uniform law starting at zero, $L(u)=u^2$. Its reflection is the Pareto curve $1-\sqrt{1-u}$ from (16) with $\alpha=2$. Choosing the scale of each distribution to make the mean one also makes the absolute indices equal in magnitude and opposite in sign.
+
+\begin{center}
+\begin{tikzpicture}[x=7.3cm,y=7.3cm,font=\small]
+\draw[->] (0,0)--(1.06,0) node[right] {$u$};
+\draw[->] (0,0)--(0,1.06) node[above] {$L(u)$};
+\foreach \x/\v in {0.25/{.25},0.5/{.50},0.75/{.75},1/{1}}{
+\draw (\x,0)--++(0,-.013)node[below]{\v};
+\draw (0,\x)--++(-.013,0)node[left]{\v};}
+\draw[black!40] (0,0)--(1,1);
+\draw[black!55,densely dotted] (0,1)--(1,0);
+\draw[black!60,dashed] (.25,0)--(1,.75);
+\draw[blue,very thick,domain=0:1,samples=110] plot (\x,{\x*\x});
+\draw[rust,very thick,dash pattern=on 4pt off 1.7pt,domain=0:1,samples=110] plot ({1-(1-\x)^2},\x);
+\fill[blue] (.5,.25) circle (2pt) node[below right] {$U$};
+\fill[rust] (.75,.5) circle (2pt) node[above left=5pt,fill=white,inner sep=1pt] {$P$};
+\draw[blue,very thick] (1.15,.87)--(1.29,.87) node[right,ink]{Uniform};
+\draw[rust,very thick,dashed] (1.15,.76)--(1.29,.76) node[right,ink]{Pareto I};
+\draw[black!55,densely dotted] (1.15,.65)--(1.29,.65) node[right,ink]{Reflection axis};
+\draw[black!60,dashed] (1.15,.54)--(1.29,.54) node[right,ink]{Common tangent};
+\draw[black!40] (1.15,.43)--(1.29,.43) node[right,ink]{Equality};
+\end{tikzpicture}
+
+\small\textbf{Figure 1.} The tangent $v=u-1/4$ touches the uniform curve at $U=(1/2,1/4)$ and the Pareto curve at $P=(3/4,1/2)$. The two curves cross inside the unit square.
+\end{center}
+\begin{center}\renewcommand{\arraystretch}{1.4}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lcccccc}
+\toprule
+Distribution & $G$ & $H$ & $Z_1$ & $Z_2$ & $Z_{1\mid H}$ & $Z_{2\mid H}$\\\midrule
+Uniform $[0,2]$ & $1/3$ & $1/4$ & $-1/4$ & $-1/6$ & $-1/3$ & $-2/9$\\
+Pareto I $(x_m=1/2,\alpha=2)$ & $1/3$ & $1/4$ & $1/4$ & $1/6$ & $1/3$ & $2/9$\\\bottomrule
+\end{tabular*}\end{center}
+Even joint knowledge of $G$ and $H$ leaves the direction of decentering undetermined. Conversely, the lognormal family illustrates how identical zero decentering can accompany different levels of both inequality measures.
+
+\page{Comparisons at common inequality levels}
+The first two panels hold one measure fixed at its value for $U[0,2]$. All means equal one. The lognormal location is $-\sigma^2/2$, the gamma scale is $1/k$ and the Pareto minimum is $(\alpha-1)/\alpha$. The exponential law cannot attain either target by changing its rate. The last panel compares it with a Pareto law at $G=1/2$.
+
+\begin{center}\small\renewcommand{\arraystretch}{1.16}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrrr@{}}
+\toprule
+Family & Parameter & $G$ & $H$ & $Z_1$ & $Z_2$ & $Z_{1\mid H}$ & $Z_{2\mid H}$\\
+\midrule\multicolumn{8}{l}{\textbf{A.\quad Common Gini coefficient $G=1/3$}}\\
+Uniform & $b=2$ & .33333 & .25000 & $-.25000$ & $-.16667$ & $-.33333$ & $-.22222$\\
+Lognormal & $\sigma=.60914$ & .33333 & .23931 & 0 & 0 & 0 & 0\\
+Pareto I & $\alpha=2$ & .33333 & .25000 & .25000 & .16667 & .33333 & .22222\\
+Gamma & $k=2.60402$ & .33333 & .23947 & $-.07462$ & $-.04669$ & $-.09811$ & $-.06140$\\
+\midrule\multicolumn{8}{l}{\textbf{B.\quad Common Pietra coefficient $H=1/4$}}\\
+Uniform & $b=2$ & .33333 & .25000 & $-.25000$ & $-.16667$ & $-.33333$ & $-.22222$\\
+Lognormal & $\sigma=.63728$ & .34774 & .25000 & 0 & 0 & 0 & 0\\
+Pareto I & $\alpha=2$ & .33333 & .25000 & .25000 & .16667 & .33333 & .22222\\
+Gamma & $k=2.37483$ & .34746 & .25000 & $-.07740$ & $-.04973$ & $-.10320$ & $-.06630$\\
+\midrule\multicolumn{8}{l}{\textbf{C.\quad Common Gini coefficient $G=1/2$}}\\
+Exponential & $\lambda=1$ & .50000 & .36788 & $-.10364$ & $-.08198$ & $-.16395$ & $-.12969$\\
+Pareto I & $\alpha=1.5$ & .50000 & .38490 & .23020 & .19004 & .37425 & .30896\\
+\bottomrule
+\end{tabular*}
+\end{center}
+At a common Gini of $1/3$, the gamma and lognormal Pietra coefficients differ by less than $0.00017$. Their first Zanardi indices differ by about $0.07462$. In panel B, conditioning multiplies both indices by $4/3$, preserving their rankings.
+
+\topic{Numerical verification}
+The Python implementation evaluates the expressions and solves the matching equations with 50 decimal digits of working precision. SciPy independently integrates the density, truncated first moment, cumulative distribution and squared survival function. The original Python module computes the indices from these inputs. Across 12 cases and 11 quantities per case the largest absolute discrepancy was below $10^{-12}$. The checks include the exponential special case $k=1$ and a gamma density singular at zero, $k=1/2$. These are population comparisons. No sample correction or grouped-data interpolation enters the calculations.
+
+{\small\textit{Reproducibility.} Run \texttt{python src/compare\_distributions.py} from the repository root. The two CSV files in \texttt{assets/distributions/} contain the estimates and absolute errors. This analytical note was prepared with AI assistance and is separate from the historical translation.}
+\begingroup\footnotesize\setlength{\parskip}{0pt}\setlength{\itemsep}{0pt}\renewcommand{\refname}{References}
+\bibliographystyle{unsrt}\bibliography{distributions}
+\endgroup
+\end{document}

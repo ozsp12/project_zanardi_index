@@ -1,6 +1,6 @@
 # Computing Zanardi’s indices
 
-Run the numerical reconstruction from the repository root with Python 3.10 or later. The calculations and tests use only the standard library.
+Run the numerical reconstruction from the repository root with Python 3.10 or later. The historical reconstruction and its original tests use only the standard library. The separate population extension has additional dependencies.
 
 ```sh
 python src/reproduce.py
@@ -40,3 +40,17 @@ python src/export_figures.py
 ```
 
 The first command typesets the historical comparison using [report.tex](report.tex). The annotations in this template discuss the 1952 example. The second compiles [plates.tex](../paper_translated/plates.tex), separates the vector pages with `pdfseparate` and renders the PNGs with `pdftoppm` at 600 dpi. Both commands use temporary build directories.
+
+## Population distributions
+
+[distributions.py](distributions.py) evaluates the closed forms in the [analytical note](../assets/distributions.pdf). Use Python 3.10 or later and install mpmath for the formulas and SciPy for the independent numerical checks. From the repository root run
+
+```sh
+python -m pip install mpmath scipy
+python src/compare_distributions.py
+python -m unittest discover -s src
+```
+
+The functions are `uniform(a,b)`, `exponential(rate)`, `lognormal(sigma,location)`, `pareto(alpha,minimum)` and `gamma(k,scale)`. The lognormal location and standard deviation refer to log income. Pareto type I requires a finite mean. The returned keys include mean, tangent coordinates p and q, Gini G, Pietra H, relative Z1 and Z2, conditional Z1_cond and Z2_cond and signed absolute S1 and S2. Use `mp.workdps(50)` for the precision of the comparison script. Increase precision near degenerate limits. The closed forms assume a unique interior unit-slope point.
+
+To compile the note, run `pdflatex distributions.tex`, `bibtex distributions` and two further pdfLaTeX passes inside this directory. Copy the PDF to `assets/`. The TikZ figure is embedded in the source. Numerical values in the typeset table are rounded to five decimal places from the CSV.

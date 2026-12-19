@@ -53,3 +53,7 @@ The PDFs retain the paths and mathematical labels of the TikZ drawings. The PNGs
 | 8 | [fig8.pdf](figures/fig8.pdf) | [fig8.png](figures/fig8.png) | [fig8.tex](../paper_translated/figures/fig8.tex) |
 | 9 | [fig9.pdf](figures/fig9.pdf) | [fig9.png](figures/fig9.png) | [fig9.tex](../paper_translated/figures/fig9.tex) |
 | 10 | [fig10.pdf](figures/fig10.pdf) | [fig10.png](figures/fig10.png) | [fig10.tex](../paper_translated/figures/fig10.tex) |
+
+## Population comparisons
+
+The [analytical note](distributions.pdf) uses continuous models with mean one. In [comparison.csv](distributions/comparison.csv), G and H in the match column denote common Gini (1/3) and common Pietra (1/4). Reference rows include the exponential and Pareto pair with Gini 1/2 and two additional gamma checks. The parameter is the upper bound for a uniform distribution starting at zero, the exponential rate, the lognormal log standard deviation, the Pareto exponent or the gamma shape. The [errors](distributions/absolute_errors.csv) give absolute discrepancies in the same column order. See the [reproduction instructions](../src/README.md#population-distributions).
